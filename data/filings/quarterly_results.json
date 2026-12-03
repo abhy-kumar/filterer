@@ -101,7 +101,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:52:45+00:00",
+  "fetched_at": "2026-12-03T17:02:47+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -623,7 +623,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:52:51+00:00",
+  "fetched_at": "2026-12-03T17:02:53+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -898,7 +898,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:52:57+00:00",
+  "fetched_at": "2026-12-03T17:02:59+00:00",
   "quarters": [
    {
     "depreciation": 97.4,
@@ -1173,7 +1173,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T12:53:03+00:00",
+  "fetched_at": "2026-12-03T17:03:05+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -1462,7 +1462,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T12:53:09+00:00",
+  "fetched_at": "2026-12-03T17:03:11+00:00",
   "quarters": [
    {
     "depreciation": 32.92,
@@ -1751,7 +1751,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:53:21+00:00",
+  "fetched_at": "2026-12-03T17:03:23+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -1970,7 +1970,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:53:27+00:00",
+  "fetched_at": "2026-12-03T17:03:29+00:00",
   "quarters": [
    {
     "depreciation": 18.77,
@@ -2627,7 +2627,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:53:33+00:00",
+  "fetched_at": "2026-12-03T17:03:35+00:00",
   "quarters": [
    {
     "depreciation": 61.17,
@@ -2874,7 +2874,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:53:39+00:00",
+  "fetched_at": "2026-12-03T17:03:41+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -3135,7 +3135,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:53:45+00:00",
+  "fetched_at": "2026-12-03T17:03:47+00:00",
   "quarters": [
    {
     "depreciation": 235.23,
@@ -3438,7 +3438,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:53:51+00:00",
+  "fetched_at": "2026-12-03T17:03:53+00:00",
   "quarters": [
    {
     "depreciation": 5.89,
@@ -3643,7 +3643,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:53:57+00:00",
+  "fetched_at": "2026-12-03T17:03:59+00:00",
   "quarters": [
    {
     "depreciation": 59.87,
@@ -3848,7 +3848,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:54:03+00:00",
+  "fetched_at": "2026-12-03T17:04:05+00:00",
   "quarters": [
    {
     "depreciation": 3.76,
@@ -4137,7 +4137,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:54:09+00:00",
+  "fetched_at": "2026-12-03T17:04:11+00:00",
   "quarters": [
    {
     "depreciation": 457.64,
@@ -4440,7 +4440,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:54:15+00:00",
+  "fetched_at": "2026-12-03T17:04:17+00:00",
   "quarters": [
    {
     "depreciation": 759.86,
@@ -4729,7 +4729,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:54:21+00:00",
+  "fetched_at": "2026-12-03T17:04:23+00:00",
   "quarters": [
    {
     "depreciation": 481.0,
@@ -5032,7 +5032,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:54:27+00:00",
+  "fetched_at": "2026-12-03T17:04:29+00:00",
   "quarters": [
    {
     "depreciation": 985.32,
@@ -5335,7 +5335,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:54:33+00:00",
+  "fetched_at": "2026-12-03T17:04:35+00:00",
   "quarters": [
    {
     "depreciation": 1002.23,
@@ -5638,7 +5638,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:54:39+00:00",
+  "fetched_at": "2026-12-03T17:04:41+00:00",
   "quarters": [
    {
     "depreciation": 34.48,
@@ -5843,7 +5843,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:54:45+00:00",
+  "fetched_at": "2026-12-03T17:04:47+00:00",
   "quarters": [
    {
     "depreciation": 31.64,
@@ -6006,7 +6006,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:54:51+00:00",
+  "fetched_at": "2026-12-03T17:04:53+00:00",
   "quarters": [
    {
     "depreciation": 10.33,
@@ -6211,7 +6211,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:54:57+00:00",
+  "fetched_at": "2026-12-03T17:04:59+00:00",
   "quarters": [
    {
     "depreciation": 119.77,
@@ -6444,7 +6444,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:55:03+00:00",
+  "fetched_at": "2026-12-03T17:05:05+00:00",
   "quarters": [
    {
     "depreciation": 18.47,
@@ -6733,7 +6733,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:55:09+00:00",
+  "fetched_at": "2026-12-03T17:05:11+00:00",
   "quarters": [
    {
     "depreciation": 26.99,
@@ -6952,7 +6952,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:55:15+00:00",
+  "fetched_at": "2026-12-03T17:05:17+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -7241,7 +7241,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:55:21+00:00",
+  "fetched_at": "2026-12-03T17:05:23+00:00",
   "quarters": [
    {
     "depreciation": 34.26,
@@ -7530,7 +7530,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:55:27+00:00",
+  "fetched_at": "2026-12-03T17:05:29+00:00",
   "quarters": [
    {
     "depreciation": 69.56,
@@ -7833,7 +7833,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:55:33+00:00",
+  "fetched_at": "2026-12-03T17:05:35+00:00",
   "quarters": [
    {
     "depreciation": 46.56,
@@ -8108,7 +8108,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:55:39+00:00",
+  "fetched_at": "2026-12-03T17:05:41+00:00",
   "quarters": [
    {
     "depreciation": 417.7,
@@ -8355,7 +8355,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:55:45+00:00",
+  "fetched_at": "2026-12-03T17:05:47+00:00",
   "quarters": [
    {
     "depreciation": 5.02,
@@ -8644,7 +8644,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:55:51+00:00",
+  "fetched_at": "2026-12-03T17:05:53+00:00",
   "quarters": [
    {
     "depreciation": 4.83,
@@ -8905,7 +8905,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:55:57+00:00",
+  "fetched_at": "2026-12-03T17:05:59+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -9096,7 +9096,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:56:03+00:00",
+  "fetched_at": "2026-12-03T17:06:05+00:00",
   "quarters": [
    {
     "depreciation": 26.45,
@@ -9273,7 +9273,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:56:09+00:00",
+  "fetched_at": "2026-12-03T17:06:11+00:00",
   "quarters": [
    {
     "depreciation": 20.43,
@@ -9562,7 +9562,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:56:15+00:00",
+  "fetched_at": "2026-12-03T17:06:17+00:00",
   "quarters": [
    {
     "depreciation": 28.84,
@@ -9865,7 +9865,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:56:21+00:00",
+  "fetched_at": "2026-12-03T17:06:23+00:00",
   "quarters": [
    {
     "depreciation": 47.08,
@@ -10168,7 +10168,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:56:27+00:00",
+  "fetched_at": "2026-12-03T17:06:29+00:00",
   "quarters": [
    {
     "depreciation": 167.0,
@@ -10471,7 +10471,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:56:33+00:00",
+  "fetched_at": "2026-12-03T17:06:35+00:00",
   "quarters": [
    {
     "depreciation": 367.62,
@@ -10718,7 +10718,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:56:39+00:00",
+  "fetched_at": "2026-12-03T17:06:41+00:00",
   "quarters": [
    {
     "depreciation": 2.4,
@@ -10993,7 +10993,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:56:45+00:00",
+  "fetched_at": "2026-12-03T17:06:47+00:00",
   "quarters": [
    {
     "depreciation": 116.43,
@@ -11296,7 +11296,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:56:51+00:00",
+  "fetched_at": "2026-12-03T17:06:53+00:00",
   "quarters": [
    {
     "depreciation": 45.59,
@@ -11571,7 +11571,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:56:57+00:00",
+  "fetched_at": "2026-12-03T17:06:59+00:00",
   "quarters": [
    {
     "depreciation": 240.92,
@@ -11874,7 +11874,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:57:03+00:00",
+  "fetched_at": "2026-12-03T17:07:05+00:00",
   "quarters": [
    {
     "depreciation": 220.35,
@@ -12177,7 +12177,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:57:09+00:00",
+  "fetched_at": "2026-12-03T17:07:11+00:00",
   "quarters": [
    {
     "depreciation": 231.54,
@@ -12480,7 +12480,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:57:15+00:00",
+  "fetched_at": "2026-12-03T17:07:17+00:00",
   "quarters": [
    {
     "depreciation": 50.1,
@@ -12769,7 +12769,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:57:21+00:00",
+  "fetched_at": "2026-12-03T17:07:23+00:00",
   "quarters": [
    {
     "depreciation": 38.6,
@@ -12974,7 +12974,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T12:57:27+00:00",
+  "fetched_at": "2026-12-03T17:07:29+00:00",
   "quarters": [
    {
     "depreciation": 45.2,
@@ -13193,7 +13193,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:57:33+00:00",
+  "fetched_at": "2026-12-03T17:07:35+00:00",
   "quarters": [
    {
     "depreciation": 53.99,
@@ -13482,7 +13482,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T12:57:39+00:00",
+  "fetched_at": "2026-12-03T17:07:41+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -13771,7 +13771,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:57:45+00:00",
+  "fetched_at": "2026-12-03T17:07:47+00:00",
   "quarters": [
    {
     "depreciation": 423.27,
@@ -14060,7 +14060,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:57:51+00:00",
+  "fetched_at": "2026-12-03T17:07:53+00:00",
   "quarters": [
    {
     "depreciation": 14.4,
@@ -14307,7 +14307,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:57:57+00:00",
+  "fetched_at": "2026-12-03T17:07:59+00:00",
   "quarters": [
    {
     "depreciation": 95.4,
@@ -14596,7 +14596,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:58:03+00:00",
+  "fetched_at": "2026-12-03T17:08:06+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -14815,7 +14815,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:58:09+00:00",
+  "fetched_at": "2026-12-03T17:08:11+00:00",
   "quarters": [
    {
     "depreciation": 5.22,
@@ -15118,7 +15118,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:58:21+00:00",
+  "fetched_at": "2026-12-03T17:08:23+00:00",
   "quarters": [
    {
     "depreciation": 92.91,
@@ -15407,7 +15407,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:58:27+00:00",
+  "fetched_at": "2026-12-03T17:08:29+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -15612,7 +15612,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T12:58:33+00:00",
+  "fetched_at": "2026-12-03T17:08:35+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -15859,7 +15859,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:58:39+00:00",
+  "fetched_at": "2026-12-03T17:08:41+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -16148,7 +16148,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:58:45+00:00",
+  "fetched_at": "2026-12-03T17:08:47+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -16437,7 +16437,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:58:51+00:00",
+  "fetched_at": "2026-12-03T17:08:54+00:00",
   "quarters": [
    {
     "depreciation": 160.85,
@@ -16741,7 +16741,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:58:57+00:00",
+  "fetched_at": "2026-12-03T17:08:59+00:00",
   "quarters": [
    {
     "depreciation": 41.97,
@@ -17030,7 +17030,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T12:59:03+00:00",
+  "fetched_at": "2026-12-03T17:09:05+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -17305,7 +17305,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:59:10+00:00",
+  "fetched_at": "2026-12-03T17:09:12+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -17580,7 +17580,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:59:15+00:00",
+  "fetched_at": "2026-12-03T17:09:18+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -17869,7 +17869,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:59:21+00:00",
+  "fetched_at": "2026-12-03T17:09:23+00:00",
   "quarters": [
    {
     "depreciation": 85.99,
@@ -18172,7 +18172,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:59:27+00:00",
+  "fetched_at": "2026-12-03T17:09:29+00:00",
   "quarters": [
    {
     "depreciation": 28.36,
@@ -18778,7 +18778,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T12:59:33+00:00",
+  "fetched_at": "2026-12-03T17:09:35+00:00",
   "quarters": [
    {
     "depreciation": 16.47,
@@ -19081,7 +19081,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:59:39+00:00",
+  "fetched_at": "2026-12-03T17:09:41+00:00",
   "quarters": [
    {
     "depreciation": 107.46,
@@ -19286,7 +19286,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:59:45+00:00",
+  "fetched_at": "2026-12-03T17:09:47+00:00",
   "quarters": [
    {
     "depreciation": 82.81,
@@ -19505,7 +19505,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:59:51+00:00",
+  "fetched_at": "2026-12-03T17:09:53+00:00",
   "quarters": [
    {
     "depreciation": 15.78,
@@ -19808,7 +19808,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T12:59:57+00:00",
+  "fetched_at": "2026-12-03T17:09:59+00:00",
   "quarters": [
    {
     "depreciation": 82.91,
@@ -19999,7 +19999,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:00:03+00:00",
+  "fetched_at": "2026-12-03T17:10:05+00:00",
   "quarters": [
    {
     "depreciation": 126.9,
@@ -20176,7 +20176,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:00:09+00:00",
+  "fetched_at": "2026-12-03T17:10:12+00:00",
   "quarters": [
    {
     "depreciation": 223.66,
@@ -20465,7 +20465,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:00:15+00:00",
+  "fetched_at": "2026-12-03T17:10:17+00:00",
   "quarters": [
    {
     "depreciation": 10074.3,
@@ -20684,7 +20684,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:00:21+00:00",
+  "fetched_at": "2026-12-03T17:10:23+00:00",
   "quarters": [
    {
     "depreciation": 459.8,
@@ -20973,7 +20973,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:00:27+00:00",
+  "fetched_at": "2026-12-03T17:10:29+00:00",
   "quarters": [
    {
     "depreciation": 60.6,
@@ -21495,7 +21495,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:00:33+00:00",
+  "fetched_at": "2026-12-03T17:10:35+00:00",
   "quarters": [
    {
     "depreciation": 414.5,
@@ -21798,7 +21798,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:00:45+00:00",
+  "fetched_at": "2026-12-03T17:10:47+00:00",
   "quarters": [
    {
     "depreciation": 6.25,
@@ -22609,7 +22609,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:00:51+00:00",
+  "fetched_at": "2026-12-03T17:10:53+00:00",
   "quarters": [
    {
     "depreciation": 23.49,
@@ -22912,7 +22912,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:00:57+00:00",
+  "fetched_at": "2026-12-03T17:10:59+00:00",
   "quarters": [
    {
     "depreciation": 117.3,
@@ -23201,7 +23201,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:01:03+00:00",
+  "fetched_at": "2026-12-03T17:11:05+00:00",
   "quarters": [
    {
     "depreciation": 1830.14,
@@ -23504,7 +23504,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:01:09+00:00",
+  "fetched_at": "2026-12-03T17:11:11+00:00",
   "quarters": [
    {
     "depreciation": 82.08,
@@ -23793,7 +23793,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:01:15+00:00",
+  "fetched_at": "2026-12-03T17:11:17+00:00",
   "quarters": [
    {
     "depreciation": 78.09,
@@ -24096,7 +24096,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:01:21+00:00",
+  "fetched_at": "2026-12-03T17:11:23+00:00",
   "quarters": [
    {
     "depreciation": 24.86,
@@ -24399,7 +24399,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:01:27+00:00",
+  "fetched_at": "2026-12-03T17:11:29+00:00",
   "quarters": [
    {
     "depreciation": 21.05,
@@ -24646,7 +24646,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:01:33+00:00",
+  "fetched_at": "2026-12-03T17:11:35+00:00",
   "quarters": [
    {
     "depreciation": 18.45,
@@ -24921,7 +24921,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:01:40+00:00",
+  "fetched_at": "2026-12-03T17:11:42+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -25196,7 +25196,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:01:45+00:00",
+  "fetched_at": "2026-12-03T17:11:47+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -25485,7 +25485,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:01:58+00:00",
+  "fetched_at": "2026-12-03T17:12:00+00:00",
   "quarters": [
    {
     "depreciation": 13.9,
@@ -25788,7 +25788,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:02:03+00:00",
+  "fetched_at": "2026-12-03T17:12:06+00:00",
   "quarters": [
    {
     "depreciation": 48.16,
@@ -26035,7 +26035,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:02:09+00:00",
+  "fetched_at": "2026-12-03T17:12:12+00:00",
   "quarters": [
    {
     "depreciation": 9.57,
@@ -26324,7 +26324,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:02:15+00:00",
+  "fetched_at": "2026-12-03T17:12:18+00:00",
   "quarters": [
    {
     "depreciation": 25.01,
@@ -26613,7 +26613,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:02:21+00:00",
+  "fetched_at": "2026-12-03T17:12:24+00:00",
   "quarters": [
    {
     "depreciation": 22.17,
@@ -26902,7 +26902,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:02:27+00:00",
+  "fetched_at": "2026-12-03T17:12:30+00:00",
   "quarters": [
    {
     "depreciation": 6.9,
@@ -27191,7 +27191,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:02:33+00:00",
+  "fetched_at": "2026-12-03T17:12:36+00:00",
   "quarters": [
    {
     "depreciation": 127.34,
@@ -27466,7 +27466,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:02:39+00:00",
+  "fetched_at": "2026-12-03T17:12:42+00:00",
   "quarters": [
    {
     "depreciation": 56.11,
@@ -27741,7 +27741,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:02:45+00:00",
+  "fetched_at": "2026-12-03T17:12:48+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -28030,7 +28030,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:02:51+00:00",
+  "fetched_at": "2026-12-03T17:12:54+00:00",
   "quarters": [
    {
     "depreciation": 303.0,
@@ -28319,7 +28319,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:02:57+00:00",
+  "fetched_at": "2026-12-03T17:13:00+00:00",
   "quarters": [
    {
     "depreciation": 25.28,
@@ -28622,7 +28622,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:03:03+00:00",
+  "fetched_at": "2026-12-03T17:13:06+00:00",
   "quarters": [
    {
     "depreciation": 23.72,
@@ -29215,7 +29215,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:03:09+00:00",
+  "fetched_at": "2026-12-03T17:13:12+00:00",
   "quarters": [
    {
     "depreciation": 79.11,
@@ -29518,7 +29518,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:03:15+00:00",
+  "fetched_at": "2026-12-03T17:13:18+00:00",
   "quarters": [
    {
     "depreciation": 151.03,
@@ -29765,7 +29765,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:03:21+00:00",
+  "fetched_at": "2026-12-03T17:13:24+00:00",
   "quarters": [
    {
     "depreciation": 1.65,
@@ -30068,7 +30068,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:03:27+00:00",
+  "fetched_at": "2026-12-03T17:13:30+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -30371,7 +30371,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:03:33+00:00",
+  "fetched_at": "2026-12-03T17:13:36+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -30660,7 +30660,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:03:39+00:00",
+  "fetched_at": "2026-12-03T17:13:42+00:00",
   "quarters": [
    {
     "depreciation": 78.09,
@@ -30963,7 +30963,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:03:45+00:00",
+  "fetched_at": "2026-12-03T17:13:48+00:00",
   "quarters": [
    {
     "depreciation": 233.43,
@@ -31210,7 +31210,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:03:51+00:00",
+  "fetched_at": "2026-12-03T17:13:54+00:00",
   "quarters": [
    {
     "depreciation": 11.31,
@@ -31401,7 +31401,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:03:57+00:00",
+  "fetched_at": "2026-12-03T17:14:00+00:00",
   "quarters": [
    {
     "depreciation": 110.97,
@@ -31480,7 +31480,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:04:03+00:00",
+  "fetched_at": "2026-12-03T17:14:06+00:00",
   "quarters": [
    {
     "depreciation": 9.49,
@@ -31657,7 +31657,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:04:09+00:00",
+  "fetched_at": "2026-12-03T17:14:12+00:00",
   "quarters": [
    {
     "depreciation": 1260.35,
@@ -31961,7 +31961,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:04:15+00:00",
+  "fetched_at": "2026-12-03T17:14:18+00:00",
   "quarters": [
    {
     "depreciation": 19.57,
@@ -32264,7 +32264,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:04:21+00:00",
+  "fetched_at": "2026-12-03T17:14:24+00:00",
   "quarters": [
    {
     "depreciation": 81.1,
@@ -32540,7 +32540,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:04:27+00:00",
+  "fetched_at": "2026-12-03T17:14:30+00:00",
   "quarters": [
    {
     "depreciation": 11.89,
@@ -32843,7 +32843,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:04:33+00:00",
+  "fetched_at": "2026-12-03T17:14:36+00:00",
   "quarters": [
    {
     "depreciation": 41.37,
@@ -33118,7 +33118,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:04:39+00:00",
+  "fetched_at": "2026-12-03T17:14:42+00:00",
   "quarters": [
    {
     "depreciation": 158.9,
@@ -33337,7 +33337,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:04:45+00:00",
+  "fetched_at": "2026-12-03T17:14:48+00:00",
   "quarters": [
    {
     "depreciation": 13.54,
@@ -33626,7 +33626,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:04:51+00:00",
+  "fetched_at": "2026-12-03T17:14:54+00:00",
   "quarters": [
    {
     "depreciation": 63.53,
@@ -33817,7 +33817,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:04:58+00:00",
+  "fetched_at": "2026-12-03T17:15:00+00:00",
   "quarters": [
    {
     "depreciation": 10.36,
@@ -33994,7 +33994,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:05:03+00:00",
+  "fetched_at": "2026-12-03T17:15:06+00:00",
   "quarters": [
    {
     "depreciation": 70.28,
@@ -34269,7 +34269,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:05:09+00:00",
+  "fetched_at": "2026-12-03T17:15:12+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -34558,7 +34558,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:05:15+00:00",
+  "fetched_at": "2026-12-03T17:15:18+00:00",
   "quarters": [
    {
     "depreciation": 25.21,
@@ -34847,7 +34847,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:05:21+00:00",
+  "fetched_at": "2026-12-03T17:15:24+00:00",
   "quarters": [
    {
     "depreciation": 32.48,
@@ -35122,7 +35122,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:05:27+00:00",
+  "fetched_at": "2026-12-03T17:15:30+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -35425,7 +35425,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:05:33+00:00",
+  "fetched_at": "2026-12-03T17:15:36+00:00",
   "quarters": [
    {
     "depreciation": 42.29,
@@ -35714,7 +35714,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:05:39+00:00",
+  "fetched_at": "2026-12-03T17:15:42+00:00",
   "quarters": [
    {
     "depreciation": 0.75,
@@ -36003,7 +36003,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:05:45+00:00",
+  "fetched_at": "2026-12-03T17:15:48+00:00",
   "quarters": [
    {
     "depreciation": 66.1,
@@ -36306,7 +36306,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:05:51+00:00",
+  "fetched_at": "2026-12-03T17:15:54+00:00",
   "quarters": [
    {
     "depreciation": 96.89,
@@ -36595,7 +36595,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:05:57+00:00",
+  "fetched_at": "2026-12-03T17:16:00+00:00",
   "quarters": [
    {
     "depreciation": 370.0,
@@ -36842,7 +36842,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:06:03+00:00",
+  "fetched_at": "2026-12-03T17:16:06+00:00",
   "quarters": [
    {
     "depreciation": 3.3,
@@ -37420,7 +37420,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:06:09+00:00",
+  "fetched_at": "2026-12-03T17:16:12+00:00",
   "quarters": [
    {
     "depreciation": 91.17,
@@ -37724,7 +37724,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:06:15+00:00",
+  "fetched_at": "2026-12-03T17:16:18+00:00",
   "quarters": [
    {
     "depreciation": 41.69,
@@ -37971,7 +37971,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:06:21+00:00",
+  "fetched_at": "2026-12-03T17:16:24+00:00",
   "quarters": [
    {
     "depreciation": 182.6,
@@ -38218,7 +38218,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:06:27+00:00",
+  "fetched_at": "2026-12-03T17:16:30+00:00",
   "quarters": [
    {
     "depreciation": 92.98,
@@ -38521,7 +38521,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:06:33+00:00",
+  "fetched_at": "2026-12-03T17:16:36+00:00",
   "quarters": [
    {
     "depreciation": 95.0,
@@ -38810,7 +38810,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:06:39+00:00",
+  "fetched_at": "2026-12-03T17:16:42+00:00",
   "quarters": [
    {
     "depreciation": 40.7,
@@ -39085,7 +39085,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:06:45+00:00",
+  "fetched_at": "2026-12-03T17:16:48+00:00",
   "quarters": [
    {
     "depreciation": 37.95,
@@ -39388,7 +39388,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:06:51+00:00",
+  "fetched_at": "2026-12-03T17:16:54+00:00",
   "quarters": [
    {
     "depreciation": 189.33,
@@ -39607,7 +39607,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:06:57+00:00",
+  "fetched_at": "2026-12-03T17:17:00+00:00",
   "quarters": [
    {
     "depreciation": 14.03,
@@ -39910,7 +39910,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:07:03+00:00",
+  "fetched_at": "2026-12-03T17:17:06+00:00",
   "quarters": [
    {
     "depreciation": 373.5,
@@ -40213,7 +40213,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:07:09+00:00",
+  "fetched_at": "2026-12-03T17:17:12+00:00",
   "quarters": [
    {
     "depreciation": 33.52,
@@ -40516,7 +40516,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:07:15+00:00",
+  "fetched_at": "2026-12-03T17:17:18+00:00",
   "quarters": [
    {
     "depreciation": 147.54,
@@ -40805,7 +40805,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:07:21+00:00",
+  "fetched_at": "2026-12-03T17:17:24+00:00",
   "quarters": [
    {
     "depreciation": 112.29,
@@ -41094,7 +41094,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:07:27+00:00",
+  "fetched_at": "2026-12-03T17:17:30+00:00",
   "quarters": [
    {
     "depreciation": 33.85,
@@ -41397,7 +41397,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:07:33+00:00",
+  "fetched_at": "2026-12-03T17:17:36+00:00",
   "quarters": [
    {
     "depreciation": 12.64,
@@ -41686,7 +41686,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:07:39+00:00",
+  "fetched_at": "2026-12-03T17:17:42+00:00",
   "quarters": [
    {
     "depreciation": 19.48,
@@ -41975,7 +41975,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:07:45+00:00",
+  "fetched_at": "2026-12-03T17:17:48+00:00",
   "quarters": [
    {
     "depreciation": 45.81,
@@ -42181,7 +42181,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:07:57+00:00",
+  "fetched_at": "2026-12-03T17:18:00+00:00",
   "quarters": [
    {
     "depreciation": 93.59,
@@ -42344,7 +42344,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:08:03+00:00",
+  "fetched_at": "2026-12-03T17:18:06+00:00",
   "quarters": [
    {
     "depreciation": 70.87,
@@ -42549,7 +42549,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:08:09+00:00",
+  "fetched_at": "2026-12-03T17:18:12+00:00",
   "quarters": [
    {
     "depreciation": 114.42,
@@ -42824,7 +42824,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:08:15+00:00",
+  "fetched_at": "2026-12-03T17:18:18+00:00",
   "quarters": [
    {
     "depreciation": 8.46,
@@ -43000,7 +43000,7 @@
  "ENRIN": {
   "annual": [],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:08:21+00:00",
+  "fetched_at": "2026-12-03T17:18:24+00:00",
   "quarters": [
    {
     "depreciation": 24.3,
@@ -43522,7 +43522,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:08:27+00:00",
+  "fetched_at": "2026-12-03T17:18:30+00:00",
   "quarters": [
    {
     "depreciation": 41.64,
@@ -43769,7 +43769,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:08:33+00:00",
+  "fetched_at": "2026-12-03T17:18:36+00:00",
   "quarters": [
    {
     "depreciation": 128.0,
@@ -44030,7 +44030,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:08:39+00:00",
+  "fetched_at": "2026-12-03T17:18:42+00:00",
   "quarters": [
    {
     "depreciation": 144.7,
@@ -44291,7 +44291,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:08:45+00:00",
+  "fetched_at": "2026-12-03T17:18:48+00:00",
   "quarters": [
    {
     "depreciation": 9.15,
@@ -44594,7 +44594,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:08:51+00:00",
+  "fetched_at": "2026-12-03T17:18:54+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -44883,7 +44883,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:08:57+00:00",
+  "fetched_at": "2026-12-03T17:19:00+00:00",
   "quarters": [
    {
     "depreciation": 10.86,
@@ -45088,7 +45088,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:09:03+00:00",
+  "fetched_at": "2026-12-03T17:19:06+00:00",
   "quarters": [
    {
     "depreciation": 95.49,
@@ -45293,7 +45293,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:09:09+00:00",
+  "fetched_at": "2026-12-03T17:19:12+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -45568,7 +45568,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:09:15+00:00",
+  "fetched_at": "2026-12-03T17:19:18+00:00",
   "quarters": [
    {
     "depreciation": 71.89,
@@ -45787,7 +45787,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:09:21+00:00",
+  "fetched_at": "2026-12-03T17:19:24+00:00",
   "quarters": [
    {
     "depreciation": 68.05,
@@ -46076,7 +46076,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:09:27+00:00",
+  "fetched_at": "2026-12-03T17:19:30+00:00",
   "quarters": [
    {
     "depreciation": 86.91,
@@ -46267,7 +46267,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:09:33+00:00",
+  "fetched_at": "2026-12-03T17:19:36+00:00",
   "quarters": [
    {
     "depreciation": 35.7,
@@ -46458,7 +46458,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:09:40+00:00",
+  "fetched_at": "2026-12-03T17:19:42+00:00",
   "quarters": [
    {
     "depreciation": 66.27,
@@ -46677,7 +46677,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:09:45+00:00",
+  "fetched_at": "2026-12-03T17:19:48+00:00",
   "quarters": [
    {
     "depreciation": 14.39,
@@ -46980,7 +46980,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:09:51+00:00",
+  "fetched_at": "2026-12-03T17:19:54+00:00",
   "quarters": [
    {
     "depreciation": 872.27,
@@ -47255,7 +47255,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:09:57+00:00",
+  "fetched_at": "2026-12-03T17:20:00+00:00",
   "quarters": [
    {
     "depreciation": 29.28,
@@ -47558,7 +47558,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:10:03+00:00",
+  "fetched_at": "2026-12-03T17:20:06+00:00",
   "quarters": [
    {
     "depreciation": 194.02,
@@ -47819,7 +47819,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:10:15+00:00",
+  "fetched_at": "2026-12-03T17:20:18+00:00",
   "quarters": [
    {
     "depreciation": 20.71,
@@ -48081,7 +48081,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:10:21+00:00",
+  "fetched_at": "2026-12-03T17:20:24+00:00",
   "quarters": [
    {
     "depreciation": 105.34,
@@ -48384,7 +48384,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:10:27+00:00",
+  "fetched_at": "2026-12-03T17:20:30+00:00",
   "quarters": [
    {
     "depreciation": 17.11,
@@ -48687,7 +48687,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:10:33+00:00",
+  "fetched_at": "2026-12-03T17:20:36+00:00",
   "quarters": [
    {
     "depreciation": 147.07,
@@ -48962,7 +48962,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:10:40+00:00",
+  "fetched_at": "2026-12-03T17:20:42+00:00",
   "quarters": [
    {
     "depreciation": 19.86,
@@ -49251,7 +49251,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:10:46+00:00",
+  "fetched_at": "2026-12-03T17:20:48+00:00",
   "quarters": [
    {
     "depreciation": 392.51,
@@ -49554,7 +49554,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:10:52+00:00",
+  "fetched_at": "2026-12-03T17:20:54+00:00",
   "quarters": [
    {
     "depreciation": 36.28,
@@ -49857,7 +49857,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:10:58+00:00",
+  "fetched_at": "2026-12-03T17:21:00+00:00",
   "quarters": [
    {
     "depreciation": 53.88,
@@ -50160,7 +50160,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:11:04+00:00",
+  "fetched_at": "2026-12-03T17:21:06+00:00",
   "quarters": [
    {
     "depreciation": 95.61,
@@ -50463,7 +50463,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:11:10+00:00",
+  "fetched_at": "2026-12-03T17:21:12+00:00",
   "quarters": [
    {
     "depreciation": 14.16,
@@ -50752,7 +50752,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:11:16+00:00",
+  "fetched_at": "2026-12-03T17:21:18+00:00",
   "quarters": [
    {
     "depreciation": 35.49,
@@ -51055,7 +51055,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:11:22+00:00",
+  "fetched_at": "2026-12-03T17:21:24+00:00",
   "quarters": [
    {
     "depreciation": 52.39,
@@ -51358,7 +51358,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:11:28+00:00",
+  "fetched_at": "2026-12-03T17:21:30+00:00",
   "quarters": [
    {
     "depreciation": 21.0,
@@ -51661,7 +51661,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:11:34+00:00",
+  "fetched_at": "2026-12-03T17:21:36+00:00",
   "quarters": [
    {
     "depreciation": 1244.43,
@@ -51950,7 +51950,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:11:40+00:00",
+  "fetched_at": "2026-12-03T17:21:42+00:00",
   "quarters": [
    {
     "depreciation": 9.02,
@@ -52141,7 +52141,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:11:46+00:00",
+  "fetched_at": "2026-12-03T17:21:48+00:00",
   "quarters": [
    {
     "depreciation": 6.8,
@@ -52332,7 +52332,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:11:52+00:00",
+  "fetched_at": "2026-12-03T17:21:54+00:00",
   "quarters": [
    {
     "depreciation": 10.44,
@@ -52635,7 +52635,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:11:58+00:00",
+  "fetched_at": "2026-12-03T17:22:00+00:00",
   "quarters": [
    {
     "depreciation": 12.38,
@@ -52924,7 +52924,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:12:04+00:00",
+  "fetched_at": "2026-12-03T17:22:06+00:00",
   "quarters": [
    {
     "depreciation": 212.17,
@@ -53227,7 +53227,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:12:10+00:00",
+  "fetched_at": "2026-12-03T17:22:12+00:00",
   "quarters": [
    {
     "depreciation": 87.66,
@@ -53502,7 +53502,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:12:18+00:00",
+  "fetched_at": "2026-12-03T17:22:18+00:00",
   "quarters": [
    {
     "depreciation": 10.84,
@@ -53792,7 +53792,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:12:22+00:00",
+  "fetched_at": "2026-12-03T17:22:24+00:00",
   "quarters": [
    {
     "depreciation": 1143.0,
@@ -53983,7 +53983,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:12:28+00:00",
+  "fetched_at": "2026-12-03T17:22:30+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -54132,7 +54132,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:12:34+00:00",
+  "fetched_at": "2026-12-03T17:22:36+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -54421,7 +54421,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:12:40+00:00",
+  "fetched_at": "2026-12-03T17:22:42+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -54885,7 +54885,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:12:54+00:00",
+  "fetched_at": "2026-12-03T17:22:54+00:00",
   "quarters": [
    {
     "depreciation": 47.39,
@@ -55061,7 +55061,7 @@
  "HEGRAPHITE": {
   "annual": [],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:42:56+00:00",
+  "fetched_at": "2026-12-03T17:52:49+00:00",
   "quarters": [
    {
     "depreciation": 49.77,
@@ -55210,7 +55210,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:12:59+00:00",
+  "fetched_at": "2026-12-03T17:23:00+00:00",
   "quarters": [
    {
     "depreciation": 193.92,
@@ -55415,7 +55415,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:13:06+00:00",
+  "fetched_at": "2026-12-03T17:23:06+00:00",
   "quarters": [
    {
     "depreciation": 76.3,
@@ -55662,7 +55662,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:13:11+00:00",
+  "fetched_at": "2026-12-03T17:23:12+00:00",
   "quarters": [
    {
     "depreciation": 19.27,
@@ -55965,7 +55965,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:13:17+00:00",
+  "fetched_at": "2026-12-03T17:23:18+00:00",
   "quarters": [
    {
     "depreciation": 1874.0,
@@ -56240,7 +56240,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:13:23+00:00",
+  "fetched_at": "2026-12-03T17:23:24+00:00",
   "quarters": [
    {
     "depreciation": 29.91,
@@ -56515,7 +56515,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:13:29+00:00",
+  "fetched_at": "2026-12-03T17:23:30+00:00",
   "quarters": [
    {
     "depreciation": 1345.44,
@@ -56818,7 +56818,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:13:36+00:00",
+  "fetched_at": "2026-12-03T17:23:36+00:00",
   "quarters": [
    {
     "depreciation": 313.0,
@@ -57065,7 +57065,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:13:42+00:00",
+  "fetched_at": "2026-12-03T17:23:42+00:00",
   "quarters": [
    {
     "depreciation": 905.0,
@@ -57326,7 +57326,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:13:47+00:00",
+  "fetched_at": "2026-12-03T17:23:48+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -57545,7 +57545,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:13:55+00:00",
+  "fetched_at": "2026-12-03T17:23:54+00:00",
   "quarters": [
    {
     "depreciation": 8.06,
@@ -57848,7 +57848,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:14:06+00:00",
+  "fetched_at": "2026-12-03T17:24:00+00:00",
   "quarters": [
    {
     "depreciation": 12.8,
@@ -58151,7 +58151,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:14:11+00:00",
+  "fetched_at": "2026-12-03T17:24:06+00:00",
   "quarters": [
    {
     "depreciation": 12.72,
@@ -58426,7 +58426,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:14:17+00:00",
+  "fetched_at": "2026-12-03T17:24:12+00:00",
   "quarters": [
    {
     "depreciation": 2.46,
@@ -58631,7 +58631,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:14:23+00:00",
+  "fetched_at": "2026-12-03T17:24:18+00:00",
   "quarters": [
    {
     "depreciation": 518.55,
@@ -58780,7 +58780,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:14:29+00:00",
+  "fetched_at": "2026-12-03T17:24:24+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -58971,7 +58971,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:14:35+00:00",
+  "fetched_at": "2026-12-03T17:24:31+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -59260,7 +59260,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:14:53+00:00",
+  "fetched_at": "2026-12-03T17:24:48+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -59549,7 +59549,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:14:59+00:00",
+  "fetched_at": "2026-12-03T17:24:54+00:00",
   "quarters": [
    {
     "depreciation": 5598.4,
@@ -59838,7 +59838,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:15:05+00:00",
+  "fetched_at": "2026-12-03T17:25:00+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -60113,7 +60113,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:15:11+00:00",
+  "fetched_at": "2026-12-03T17:25:06+00:00",
   "quarters": [
    {
     "depreciation": 5.19,
@@ -60388,7 +60388,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:15:17+00:00",
+  "fetched_at": "2026-12-03T17:25:12+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -60593,7 +60593,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:15:23+00:00",
+  "fetched_at": "2026-12-03T17:25:18+00:00",
   "quarters": [
    {
     "depreciation": 10.3,
@@ -60840,7 +60840,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:15:29+00:00",
+  "fetched_at": "2026-12-03T17:25:24+00:00",
   "quarters": [
    {
     "depreciation": 101.91,
@@ -61129,7 +61129,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:15:35+00:00",
+  "fetched_at": "2026-12-03T17:25:30+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -61334,7 +61334,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:15:41+00:00",
+  "fetched_at": "2026-12-03T17:25:36+00:00",
   "quarters": [
    {
     "depreciation": 27.76,
@@ -61772,7 +61772,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:15:47+00:00",
+  "fetched_at": "2026-12-03T17:25:42+00:00",
   "quarters": [
    {
     "depreciation": 114.31,
@@ -62061,7 +62061,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:15:53+00:00",
+  "fetched_at": "2026-12-03T17:25:48+00:00",
   "quarters": [
    {
     "depreciation": 58.07,
@@ -62336,7 +62336,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:15:59+00:00",
+  "fetched_at": "2026-12-03T17:25:54+00:00",
   "quarters": [
    {
     "depreciation": 8.4,
@@ -62625,7 +62625,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:16:05+00:00",
+  "fetched_at": "2026-12-03T17:26:00+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -62928,7 +62928,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:16:11+00:00",
+  "fetched_at": "2026-12-03T17:26:06+00:00",
   "quarters": [
    {
     "depreciation": 1665.72,
@@ -63189,7 +63189,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:16:17+00:00",
+  "fetched_at": "2026-12-03T17:26:12+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -63478,7 +63478,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:16:23+00:00",
+  "fetched_at": "2026-12-03T17:26:18+00:00",
   "quarters": [
    {
     "depreciation": 1595.7,
@@ -63767,7 +63767,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:16:29+00:00",
+  "fetched_at": "2026-12-03T17:26:24+00:00",
   "quarters": [
    {
     "depreciation": 1176.0,
@@ -63986,7 +63986,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:16:35+00:00",
+  "fetched_at": "2026-12-03T17:26:30+00:00",
   "quarters": [
    {
     "depreciation": 5.24,
@@ -64289,7 +64289,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:16:41+00:00",
+  "fetched_at": "2026-12-03T17:26:36+00:00",
   "quarters": [
    {
     "depreciation": 28.05,
@@ -64592,7 +64592,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:16:47+00:00",
+  "fetched_at": "2026-12-03T17:26:42+00:00",
   "quarters": [
    {
     "depreciation": 34.25,
@@ -64839,7 +64839,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:16:53+00:00",
+  "fetched_at": "2026-12-03T17:26:48+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -65128,7 +65128,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:16:59+00:00",
+  "fetched_at": "2026-12-03T17:26:54+00:00",
   "quarters": [
    {
     "depreciation": 4686.24,
@@ -65431,7 +65431,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:17:05+00:00",
+  "fetched_at": "2026-12-03T17:27:00+00:00",
   "quarters": [
    {
     "depreciation": 99.5,
@@ -65720,7 +65720,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:17:11+00:00",
+  "fetched_at": "2026-12-03T17:27:06+00:00",
   "quarters": [
    {
     "depreciation": 251.31,
@@ -65995,7 +65995,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:17:17+00:00",
+  "fetched_at": "2026-12-03T17:27:12+00:00",
   "quarters": [
    {
     "depreciation": 27.11,
@@ -66214,7 +66214,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:17:23+00:00",
+  "fetched_at": "2026-12-03T17:27:18+00:00",
   "quarters": [
    {
     "depreciation": 15.62,
@@ -66419,7 +66419,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:17:29+00:00",
+  "fetched_at": "2026-12-03T17:27:24+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -66680,7 +66680,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:17:35+00:00",
+  "fetched_at": "2026-12-03T17:27:30+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -66983,7 +66983,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:17:41+00:00",
+  "fetched_at": "2026-12-03T17:27:36+00:00",
   "quarters": [
    {
     "depreciation": 459.45,
@@ -67188,7 +67188,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:17:47+00:00",
+  "fetched_at": "2026-12-03T17:27:42+00:00",
   "quarters": [
    {
     "depreciation": 99.8,
@@ -67407,7 +67407,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:17:53+00:00",
+  "fetched_at": "2026-12-03T17:27:48+00:00",
   "quarters": [
    {
     "depreciation": 13.59,
@@ -67682,7 +67682,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:17:59+00:00",
+  "fetched_at": "2026-12-03T17:27:54+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -67873,7 +67873,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:18:05+00:00",
+  "fetched_at": "2026-12-03T17:28:00+00:00",
   "quarters": [
    {
     "depreciation": 3.04,
@@ -68079,7 +68079,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:18:11+00:00",
+  "fetched_at": "2026-12-03T17:28:06+00:00",
   "quarters": [
    {
     "depreciation": 42.7,
@@ -68354,7 +68354,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:18:17+00:00",
+  "fetched_at": "2026-12-03T17:28:12+00:00",
   "quarters": [
    {
     "depreciation": 148.55,
@@ -68657,7 +68657,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:18:23+00:00",
+  "fetched_at": "2026-12-03T17:28:18+00:00",
   "quarters": [
    {
     "depreciation": 635.67,
@@ -68876,7 +68876,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:18:29+00:00",
+  "fetched_at": "2026-12-03T17:28:24+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -69165,7 +69165,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:18:35+00:00",
+  "fetched_at": "2026-12-03T17:28:30+00:00",
   "quarters": [
    {
     "depreciation": 140.44,
@@ -69454,7 +69454,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:18:41+00:00",
+  "fetched_at": "2026-12-03T17:28:36+00:00",
   "quarters": [
    {
     "depreciation": 110.9,
@@ -69715,7 +69715,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:18:47+00:00",
+  "fetched_at": "2026-12-03T17:28:42+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -70018,7 +70018,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:18:53+00:00",
+  "fetched_at": "2026-12-03T17:28:48+00:00",
   "quarters": [
    {
     "depreciation": 117.23,
@@ -70293,7 +70293,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:19:00+00:00",
+  "fetched_at": "2026-12-03T17:28:54+00:00",
   "quarters": [
    {
     "depreciation": 235.53,
@@ -70484,7 +70484,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:19:05+00:00",
+  "fetched_at": "2026-12-03T17:29:00+00:00",
   "quarters": [
    {
     "depreciation": 77.93,
@@ -71006,7 +71006,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:19:11+00:00",
+  "fetched_at": "2026-12-03T17:29:06+00:00",
   "quarters": [
    {
     "depreciation": 400.06,
@@ -71225,7 +71225,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:19:17+00:00",
+  "fetched_at": "2026-12-03T17:29:12+00:00",
   "quarters": [
    {
     "depreciation": 107.58,
@@ -71528,7 +71528,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:19:23+00:00",
+  "fetched_at": "2026-12-03T17:29:18+00:00",
   "quarters": [
    {
     "depreciation": 2059.0,
@@ -71803,7 +71803,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:19:29+00:00",
+  "fetched_at": "2026-12-03T17:29:24+00:00",
   "quarters": [
    {
     "depreciation": 151.5,
@@ -72064,7 +72064,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:19:35+00:00",
+  "fetched_at": "2026-12-03T17:29:30+00:00",
   "quarters": [
    {
     "depreciation": 34.24,
@@ -72600,7 +72600,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:19:41+00:00",
+  "fetched_at": "2026-12-03T17:29:36+00:00",
   "quarters": [
    {
     "depreciation": 6.85,
@@ -72819,7 +72819,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:19:47+00:00",
+  "fetched_at": "2026-12-03T17:29:42+00:00",
   "quarters": [
    {
     "depreciation": 8.65,
@@ -73122,7 +73122,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:19:53+00:00",
+  "fetched_at": "2026-12-03T17:29:48+00:00",
   "quarters": [
    {
     "depreciation": 38.91,
@@ -73383,7 +73383,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:19:59+00:00",
+  "fetched_at": "2026-12-03T17:29:54+00:00",
   "quarters": [
    {
     "depreciation": 69.73,
@@ -73616,7 +73616,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:20:07+00:00",
+  "fetched_at": "2026-12-03T17:30:02+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -73849,7 +73849,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:20:11+00:00",
+  "fetched_at": "2026-12-03T17:30:06+00:00",
   "quarters": [
    {
     "depreciation": 5.96,
@@ -74152,7 +74152,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:20:17+00:00",
+  "fetched_at": "2026-12-03T17:30:12+00:00",
   "quarters": [
    {
     "depreciation": 48.8,
@@ -74455,7 +74455,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:20:23+00:00",
+  "fetched_at": "2026-12-03T17:30:18+00:00",
   "quarters": [
    {
     "depreciation": 15.37,
@@ -74688,7 +74688,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:20:29+00:00",
+  "fetched_at": "2026-12-03T17:30:24+00:00",
   "quarters": [
    {
     "depreciation": 13.4,
@@ -74949,7 +74949,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:20:35+00:00",
+  "fetched_at": "2026-12-03T17:30:30+00:00",
   "quarters": [
    {
     "depreciation": 35.38,
@@ -75238,7 +75238,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:20:41+00:00",
+  "fetched_at": "2026-12-03T17:30:36+00:00",
   "quarters": [
    {
     "depreciation": 20.7,
@@ -75527,7 +75527,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:20:48+00:00",
+  "fetched_at": "2026-12-03T17:30:42+00:00",
   "quarters": [
    {
     "depreciation": 31.02,
@@ -75816,7 +75816,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:20:53+00:00",
+  "fetched_at": "2026-12-03T17:30:48+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -76105,7 +76105,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:20:59+00:00",
+  "fetched_at": "2026-12-03T17:30:54+00:00",
   "quarters": [
    {
     "depreciation": 121.0,
@@ -76394,7 +76394,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:21:05+00:00",
+  "fetched_at": "2026-12-03T17:31:00+00:00",
   "quarters": [
    {
     "depreciation": 49.96,
@@ -76683,7 +76683,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:21:11+00:00",
+  "fetched_at": "2026-12-03T17:31:06+00:00",
   "quarters": [
    {
     "depreciation": 48.62,
@@ -76972,7 +76972,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:21:17+00:00",
+  "fetched_at": "2026-12-03T17:31:12+00:00",
   "quarters": [
    {
     "depreciation": 13.7,
@@ -77275,7 +77275,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:21:25+00:00",
+  "fetched_at": "2026-12-03T17:31:18+00:00",
   "quarters": [
    {
     "depreciation": 36.0,
@@ -77825,7 +77825,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:21:31+00:00",
+  "fetched_at": "2026-12-03T17:31:24+00:00",
   "quarters": [
    {
     "depreciation": 98.41,
@@ -78128,7 +78128,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:21:37+00:00",
+  "fetched_at": "2026-12-03T17:31:30+00:00",
   "quarters": [
    {
     "depreciation": 33.34,
@@ -78319,7 +78319,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:21:43+00:00",
+  "fetched_at": "2026-12-03T17:31:36+00:00",
   "quarters": [
    {
     "depreciation": 253.41,
@@ -78412,7 +78412,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:21:49+00:00",
+  "fetched_at": "2026-12-03T17:31:42+00:00",
   "quarters": [
    {
     "depreciation": 93.49,
@@ -78589,7 +78589,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:21:55+00:00",
+  "fetched_at": "2026-12-03T17:31:48+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -78850,7 +78850,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:22:07+00:00",
+  "fetched_at": "2026-12-03T17:32:00+00:00",
   "quarters": [
    {
     "depreciation": 50.62,
@@ -79069,7 +79069,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:22:13+00:00",
+  "fetched_at": "2026-12-03T17:32:06+00:00",
   "quarters": [
    {
     "depreciation": 14.7,
@@ -79330,7 +79330,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:22:19+00:00",
+  "fetched_at": "2026-12-03T17:32:12+00:00",
   "quarters": [
    {
     "depreciation": 33.3,
@@ -79633,7 +79633,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:22:26+00:00",
+  "fetched_at": "2026-12-03T17:32:19+00:00",
   "quarters": [
    {
     "depreciation": 920.75,
@@ -79908,7 +79908,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:22:31+00:00",
+  "fetched_at": "2026-12-03T17:32:24+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -80211,7 +80211,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:22:37+00:00",
+  "fetched_at": "2026-12-03T17:32:30+00:00",
   "quarters": [
    {
     "depreciation": 36.09,
@@ -80514,7 +80514,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:22:43+00:00",
+  "fetched_at": "2026-12-03T17:32:36+00:00",
   "quarters": [
    {
     "depreciation": 199.0,
@@ -80817,7 +80817,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:22:49+00:00",
+  "fetched_at": "2026-12-03T17:32:42+00:00",
   "quarters": [
    {
     "depreciation": 71.5,
@@ -81120,7 +81120,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:22:55+00:00",
+  "fetched_at": "2026-12-03T17:32:48+00:00",
   "quarters": [
    {
     "depreciation": 257.2,
@@ -81423,7 +81423,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:23:01+00:00",
+  "fetched_at": "2026-12-03T17:32:54+00:00",
   "quarters": [
    {
     "depreciation": 1122.59,
@@ -81698,7 +81698,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:23:07+00:00",
+  "fetched_at": "2026-12-03T17:33:00+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -81959,7 +81959,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:23:13+00:00",
+  "fetched_at": "2026-12-03T17:33:06+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -82248,7 +82248,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:23:19+00:00",
+  "fetched_at": "2026-12-03T17:33:12+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -82481,7 +82481,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:23:25+00:00",
+  "fetched_at": "2026-12-03T17:33:18+00:00",
   "quarters": [
    {
     "depreciation": 109.73,
@@ -83032,7 +83032,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:23:31+00:00",
+  "fetched_at": "2026-12-03T17:33:24+00:00",
   "quarters": [
    {
     "depreciation": 42.0,
@@ -83321,7 +83321,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:23:37+00:00",
+  "fetched_at": "2026-12-03T17:33:30+00:00",
   "quarters": [
    {
     "depreciation": 1301.5,
@@ -83582,7 +83582,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:23:43+00:00",
+  "fetched_at": "2026-12-03T17:33:36+00:00",
   "quarters": [
    {
     "depreciation": 60.96,
@@ -83843,7 +83843,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:23:49+00:00",
+  "fetched_at": "2026-12-03T17:33:42+00:00",
   "quarters": [
    {
     "depreciation": 20.27,
@@ -84076,7 +84076,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:24:01+00:00",
+  "fetched_at": "2026-12-03T17:33:54+00:00",
   "quarters": [
    {
     "depreciation": 43.98,
@@ -84267,7 +84267,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:24:07+00:00",
+  "fetched_at": "2026-12-03T17:34:00+00:00",
   "quarters": [
    {
     "depreciation": 10.92,
@@ -84430,7 +84430,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:24:13+00:00",
+  "fetched_at": "2026-12-03T17:34:06+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -84649,7 +84649,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:24:19+00:00",
+  "fetched_at": "2026-12-03T17:34:12+00:00",
   "quarters": [
    {
     "depreciation": 68.29,
@@ -84938,7 +84938,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:24:25+00:00",
+  "fetched_at": "2026-12-03T17:34:18+00:00",
   "quarters": [
    {
     "depreciation": 41.73,
@@ -85199,7 +85199,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:24:31+00:00",
+  "fetched_at": "2026-12-03T17:34:24+00:00",
   "quarters": [
    {
     "depreciation": 0.98,
@@ -85502,7 +85502,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:24:37+00:00",
+  "fetched_at": "2026-12-03T17:34:30+00:00",
   "quarters": [
    {
     "depreciation": 1016.38,
@@ -85791,7 +85791,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:24:44+00:00",
+  "fetched_at": "2026-12-03T17:34:38+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -86094,7 +86094,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:24:49+00:00",
+  "fetched_at": "2026-12-03T17:34:42+00:00",
   "quarters": [
    {
     "depreciation": 103.43,
@@ -86383,7 +86383,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:24:55+00:00",
+  "fetched_at": "2026-12-03T17:34:48+00:00",
   "quarters": [
    {
     "depreciation": 359.98,
@@ -86658,7 +86658,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:25:01+00:00",
+  "fetched_at": "2026-12-03T17:34:54+00:00",
   "quarters": [
    {
     "depreciation": 334.27,
@@ -86905,7 +86905,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:25:07+00:00",
+  "fetched_at": "2026-12-03T17:35:00+00:00",
   "quarters": [
    {
     "depreciation": 37.69,
@@ -87166,7 +87166,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:25:13+00:00",
+  "fetched_at": "2026-12-03T17:35:06+00:00",
   "quarters": [
    {
     "depreciation": 5.79,
@@ -87469,7 +87469,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:25:19+00:00",
+  "fetched_at": "2026-12-03T17:35:12+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -87758,7 +87758,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:25:25+00:00",
+  "fetched_at": "2026-12-03T17:35:18+00:00",
   "quarters": [
    {
     "depreciation": 6.52,
@@ -88061,7 +88061,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:25:31+00:00",
+  "fetched_at": "2026-12-03T17:35:24+00:00",
   "quarters": [
    {
     "depreciation": 44.2,
@@ -88364,7 +88364,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:25:37+00:00",
+  "fetched_at": "2026-12-03T17:35:30+00:00",
   "quarters": [
    {
     "depreciation": 153.79,
@@ -88653,7 +88653,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:25:43+00:00",
+  "fetched_at": "2026-12-03T17:35:37+00:00",
   "quarters": [
    {
     "depreciation": 25.82,
@@ -88956,7 +88956,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:25:49+00:00",
+  "fetched_at": "2026-12-03T17:35:42+00:00",
   "quarters": [
    {
     "depreciation": 80.55,
@@ -89259,7 +89259,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:25:55+00:00",
+  "fetched_at": "2026-12-03T17:35:48+00:00",
   "quarters": [
    {
     "depreciation": 24.88,
@@ -89531,38 +89531,10 @@
     "sales": 10432.64,
     "tax_pct": 25.82,
     "year": "Mar 2024"
-   },
-   {
-    "depreciation": 7.44,
-    "eps": 2.0,
-    "expenses": 11414.47,
-    "interest": 0.06,
-    "net_profit": 541.13,
-    "operating_profit": 624.1,
-    "opm_pct": 5.18,
-    "other_income": 234.42,
-    "profit_before_tax": 755.06,
-    "sales": 12038.57,
-    "tax_pct": 26.17,
-    "year": "Mar 2025"
-   },
-   {
-    "depreciation": 13.07,
-    "eps": 2.67,
-    "expenses": 12271.9,
-    "interest": 0.03,
-    "net_profit": 720.03,
-    "operating_profit": 616.72,
-    "opm_pct": 4.78,
-    "other_income": 307.27,
-    "profit_before_tax": 991.05,
-    "sales": 12888.61,
-    "tax_pct": 25.11,
-    "year": "Mar 2026"
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:26:01+00:00",
+  "fetched_at": "2026-12-03T17:35:57+00:00",
   "quarters": [
    {
     "depreciation": 1.31,
@@ -89851,7 +89823,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:26:07+00:00",
+  "fetched_at": "2026-12-03T17:36:01+00:00",
   "quarters": [
    {
     "depreciation": 53.48,
@@ -90056,7 +90028,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:26:13+00:00",
+  "fetched_at": "2026-12-03T17:36:07+00:00",
   "quarters": [
    {
     "depreciation": 121.6,
@@ -90233,7 +90205,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:26:19+00:00",
+  "fetched_at": "2026-12-03T17:36:13+00:00",
   "quarters": [
    {
     "depreciation": 1.81,
@@ -90522,7 +90494,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:26:26+00:00",
+  "fetched_at": "2026-12-03T17:36:20+00:00",
   "quarters": [
    {
     "depreciation": 15.14,
@@ -91128,7 +91100,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:26:31+00:00",
+  "fetched_at": "2026-12-03T17:36:25+00:00",
   "quarters": [
    {
     "depreciation": 63.19,
@@ -91431,7 +91403,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:26:37+00:00",
+  "fetched_at": "2026-12-03T17:36:31+00:00",
   "quarters": [
    {
     "depreciation": 296.23,
@@ -91720,7 +91692,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:26:49+00:00",
+  "fetched_at": "2026-12-03T17:36:43+00:00",
   "quarters": [
    {
     "depreciation": 446.11,
@@ -91995,7 +91967,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:26:55+00:00",
+  "fetched_at": "2026-12-03T17:36:49+00:00",
   "quarters": [
    {
     "depreciation": 88.8,
@@ -92228,7 +92200,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:27:01+00:00",
+  "fetched_at": "2026-12-03T17:36:55+00:00",
   "quarters": [
    {
     "depreciation": 225.98,
@@ -92531,7 +92503,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:27:07+00:00",
+  "fetched_at": "2026-12-03T17:37:01+00:00",
   "quarters": [
    {
     "depreciation": 4073.91,
@@ -92736,7 +92708,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:27:13+00:00",
+  "fetched_at": "2026-12-03T17:37:07+00:00",
   "quarters": [
    {
     "depreciation": 194.56,
@@ -92899,7 +92871,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:27:19+00:00",
+  "fetched_at": "2026-12-03T17:37:13+00:00",
   "quarters": [
    {
     "depreciation": 44.64,
@@ -93146,7 +93118,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:27:25+00:00",
+  "fetched_at": "2026-12-03T17:37:19+00:00",
   "quarters": [
    {
     "depreciation": 231.25,
@@ -93393,7 +93365,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:27:31+00:00",
+  "fetched_at": "2026-12-03T17:37:25+00:00",
   "quarters": [
    {
     "depreciation": 58.03,
@@ -93682,7 +93654,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:27:37+00:00",
+  "fetched_at": "2026-12-03T17:37:31+00:00",
   "quarters": [
    {
     "depreciation": 11.37,
@@ -93985,7 +93957,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:27:43+00:00",
+  "fetched_at": "2026-12-03T17:37:37+00:00",
   "quarters": [
    {
     "depreciation": 19.0,
@@ -94288,7 +94260,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:27:49+00:00",
+  "fetched_at": "2026-12-03T17:37:43+00:00",
   "quarters": [
    {
     "depreciation": 576.08,
@@ -94493,7 +94465,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:27:55+00:00",
+  "fetched_at": "2026-12-03T17:37:49+00:00",
   "quarters": [
    {
     "depreciation": 125.77,
@@ -94754,7 +94726,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:28:01+00:00",
+  "fetched_at": "2026-12-03T17:37:55+00:00",
   "quarters": [
    {
     "depreciation": 9.2,
@@ -94959,7 +94931,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:28:07+00:00",
+  "fetched_at": "2026-12-03T17:38:01+00:00",
   "quarters": [
    {
     "depreciation": 19.06,
@@ -95207,7 +95179,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:28:13+00:00",
+  "fetched_at": "2026-12-03T17:38:07+00:00",
   "quarters": [
    {
     "depreciation": 7093.92,
@@ -95510,7 +95482,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:28:19+00:00",
+  "fetched_at": "2026-12-03T17:38:13+00:00",
   "quarters": [
    {
     "depreciation": 22.61,
@@ -95757,7 +95729,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:28:25+00:00",
+  "fetched_at": "2026-12-03T17:38:19+00:00",
   "quarters": [
    {
     "depreciation": 55.16,
@@ -95962,7 +95934,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:28:31+00:00",
+  "fetched_at": "2026-12-03T17:38:25+00:00",
   "quarters": [
    {
     "depreciation": 56.96,
@@ -96182,7 +96154,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:28:37+00:00",
+  "fetched_at": "2026-12-03T17:38:31+00:00",
   "quarters": [
    {
     "depreciation": 200.9,
@@ -96471,7 +96443,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:28:44+00:00",
+  "fetched_at": "2026-12-03T17:38:38+00:00",
   "quarters": [
    {
     "depreciation": 52.65,
@@ -96760,7 +96732,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:28:49+00:00",
+  "fetched_at": "2026-12-03T17:38:43+00:00",
   "quarters": [
    {
     "depreciation": 78.73,
@@ -97063,7 +97035,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:28:55+00:00",
+  "fetched_at": "2026-12-03T17:38:49+00:00",
   "quarters": [
    {
     "depreciation": 195.48,
@@ -97338,7 +97310,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:29:01+00:00",
+  "fetched_at": "2026-12-03T17:38:55+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -97945,7 +97917,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:29:07+00:00",
+  "fetched_at": "2026-12-03T17:39:01+00:00",
   "quarters": [
    {
     "depreciation": 132.16,
@@ -98206,7 +98178,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:29:13+00:00",
+  "fetched_at": "2026-12-03T17:39:07+00:00",
   "quarters": [
    {
     "depreciation": 11.28,
@@ -98509,7 +98481,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:29:19+00:00",
+  "fetched_at": "2026-12-03T17:39:13+00:00",
   "quarters": [
    {
     "depreciation": 65.61,
@@ -98812,7 +98784,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:29:25+00:00",
+  "fetched_at": "2026-12-03T17:39:19+00:00",
   "quarters": [
    {
     "depreciation": 79.49,
@@ -99101,7 +99073,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:29:32+00:00",
+  "fetched_at": "2026-12-03T17:39:26+00:00",
   "quarters": [
    {
     "depreciation": 78.3,
@@ -99292,7 +99264,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:29:38+00:00",
+  "fetched_at": "2026-12-03T17:39:31+00:00",
   "quarters": [
    {
     "depreciation": 65.87,
@@ -99385,7 +99357,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:29:43+00:00",
+  "fetched_at": "2026-12-03T17:39:37+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -99562,7 +99534,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:29:50+00:00",
+  "fetched_at": "2026-12-03T17:39:44+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -99837,7 +99809,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:29:55+00:00",
+  "fetched_at": "2026-12-03T17:39:49+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -100084,7 +100056,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:30:01+00:00",
+  "fetched_at": "2026-12-03T17:39:55+00:00",
   "quarters": [
    {
     "depreciation": 23.08,
@@ -100373,7 +100345,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:30:08+00:00",
+  "fetched_at": "2026-12-03T17:40:01+00:00",
   "quarters": [
    {
     "depreciation": 61.88,
@@ -100676,7 +100648,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:30:13+00:00",
+  "fetched_at": "2026-12-03T17:40:07+00:00",
   "quarters": [
    {
     "depreciation": 16.21,
@@ -100965,7 +100937,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:30:20+00:00",
+  "fetched_at": "2026-12-03T17:40:14+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -101268,7 +101240,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:30:25+00:00",
+  "fetched_at": "2026-12-03T17:40:19+00:00",
   "quarters": [
    {
     "depreciation": 3293.46,
@@ -101515,7 +101487,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:30:31+00:00",
+  "fetched_at": "2026-12-03T17:40:25+00:00",
   "quarters": [
    {
     "depreciation": 22.73,
@@ -101748,7 +101720,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:30:37+00:00",
+  "fetched_at": "2026-12-03T17:40:31+00:00",
   "quarters": [
    {
     "depreciation": 186.32,
@@ -101953,7 +101925,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:30:43+00:00",
+  "fetched_at": "2026-12-03T17:40:37+00:00",
   "quarters": [
    {
     "depreciation": 89.72,
@@ -102214,7 +102186,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:30:49+00:00",
+  "fetched_at": "2026-12-03T17:40:43+00:00",
   "quarters": [
    {
     "depreciation": 179.7,
@@ -102517,7 +102489,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:30:55+00:00",
+  "fetched_at": "2026-12-03T17:40:49+00:00",
   "quarters": [
    {
     "depreciation": 32.45,
@@ -102736,7 +102708,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:31:01+00:00",
+  "fetched_at": "2026-12-03T17:40:55+00:00",
   "quarters": [
    {
     "depreciation": 4.18,
@@ -103039,7 +103011,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:31:07+00:00",
+  "fetched_at": "2026-12-03T17:41:01+00:00",
   "quarters": [
    {
     "depreciation": 317.1,
@@ -103230,7 +103202,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:31:13+00:00",
+  "fetched_at": "2026-12-03T17:41:07+00:00",
   "quarters": [
    {
     "depreciation": 104.69,
@@ -103407,7 +103379,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:31:19+00:00",
+  "fetched_at": "2026-12-03T17:41:13+00:00",
   "quarters": [
    {
     "depreciation": 31.79,
@@ -103668,7 +103640,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:31:25+00:00",
+  "fetched_at": "2026-12-03T17:41:19+00:00",
   "quarters": [
    {
     "depreciation": 40.54,
@@ -103915,7 +103887,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:31:31+00:00",
+  "fetched_at": "2026-12-03T17:41:25+00:00",
   "quarters": [
    {
     "depreciation": 27.66,
@@ -104218,7 +104190,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:31:37+00:00",
+  "fetched_at": "2026-12-03T17:41:31+00:00",
   "quarters": [
    {
     "depreciation": 179.77,
@@ -104507,7 +104479,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:31:43+00:00",
+  "fetched_at": "2026-12-03T17:41:37+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -104796,7 +104768,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:31:50+00:00",
+  "fetched_at": "2026-12-03T17:41:43+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -105099,7 +105071,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:31:55+00:00",
+  "fetched_at": "2026-12-03T17:41:49+00:00",
   "quarters": [
    {
     "depreciation": 43.33,
@@ -105374,7 +105346,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:32:01+00:00",
+  "fetched_at": "2026-12-03T17:41:55+00:00",
   "quarters": [
    {
     "depreciation": 12903.0,
@@ -105649,7 +105621,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:32:07+00:00",
+  "fetched_at": "2026-12-03T17:42:01+00:00",
   "quarters": [
    {
     "depreciation": 48.16,
@@ -105952,7 +105924,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:32:13+00:00",
+  "fetched_at": "2026-12-03T17:42:07+00:00",
   "quarters": [
    {
     "depreciation": 14.96,
@@ -106241,7 +106213,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:32:19+00:00",
+  "fetched_at": "2026-12-03T17:42:13+00:00",
   "quarters": [
    {
     "depreciation": 67.63,
@@ -106530,7 +106502,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:32:25+00:00",
+  "fetched_at": "2026-12-03T17:42:19+00:00",
   "quarters": [
    {
     "depreciation": 262.48,
@@ -106749,7 +106721,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:32:31+00:00",
+  "fetched_at": "2026-12-03T17:42:25+00:00",
   "quarters": [
    {
     "depreciation": 16.48,
@@ -106940,7 +106912,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:32:37+00:00",
+  "fetched_at": "2026-12-03T17:42:31+00:00",
   "quarters": [
    {
     "depreciation": 11.87,
@@ -107117,7 +107089,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:32:43+00:00",
+  "fetched_at": "2026-12-03T17:42:37+00:00",
   "quarters": [
    {
     "depreciation": 4.83,
@@ -107322,7 +107294,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:32:49+00:00",
+  "fetched_at": "2026-12-03T17:42:43+00:00",
   "quarters": [
    {
     "depreciation": 126.36,
@@ -107569,7 +107541,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:32:55+00:00",
+  "fetched_at": "2026-12-03T17:42:49+00:00",
   "quarters": [
    {
     "depreciation": 1320.78,
@@ -107774,7 +107746,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:33:01+00:00",
+  "fetched_at": "2026-12-03T17:42:55+00:00",
   "quarters": [
    {
     "depreciation": 34.09,
@@ -107993,7 +107965,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:33:07+00:00",
+  "fetched_at": "2026-12-03T17:43:01+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -108240,7 +108212,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:33:13+00:00",
+  "fetched_at": "2026-12-03T17:43:07+00:00",
   "quarters": [
    {
     "depreciation": 37.84,
@@ -108791,7 +108763,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:33:19+00:00",
+  "fetched_at": "2026-12-03T17:43:13+00:00",
   "quarters": [
    {
     "depreciation": 46.41,
@@ -109588,7 +109560,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:33:25+00:00",
+  "fetched_at": "2026-12-03T17:43:19+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -109877,7 +109849,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:33:37+00:00",
+  "fetched_at": "2026-12-03T17:43:31+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -110096,7 +110068,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:33:43+00:00",
+  "fetched_at": "2026-12-03T17:43:37+00:00",
   "quarters": [
    {
     "depreciation": 60.43,
@@ -110399,7 +110371,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:33:50+00:00",
+  "fetched_at": "2026-12-03T17:43:44+00:00",
   "quarters": [
    {
     "depreciation": 5.76,
@@ -110702,7 +110674,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:33:55+00:00",
+  "fetched_at": "2026-12-03T17:43:49+00:00",
   "quarters": [
    {
     "depreciation": 251.05,
@@ -110991,7 +110963,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:34:01+00:00",
+  "fetched_at": "2026-12-03T17:43:55+00:00",
   "quarters": [
    {
     "depreciation": 443.86,
@@ -111280,7 +111252,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:34:08+00:00",
+  "fetched_at": "2026-12-03T17:44:02+00:00",
   "quarters": [
    {
     "depreciation": 28.97,
@@ -111555,7 +111527,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:34:13+00:00",
+  "fetched_at": "2026-12-03T17:44:07+00:00",
   "quarters": [
    {
     "depreciation": 151.83,
@@ -111816,7 +111788,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:34:19+00:00",
+  "fetched_at": "2026-12-03T17:44:13+00:00",
   "quarters": [
    {
     "depreciation": 176.54,
@@ -112106,7 +112078,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:34:25+00:00",
+  "fetched_at": "2026-12-03T17:44:19+00:00",
   "quarters": [
    {
     "depreciation": 78.6,
@@ -112326,7 +112298,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:34:31+00:00",
+  "fetched_at": "2026-12-03T17:44:25+00:00",
   "quarters": [
    {
     "depreciation": 5.52,
@@ -112615,7 +112587,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:34:37+00:00",
+  "fetched_at": "2026-12-03T17:44:31+00:00",
   "quarters": [
    {
     "depreciation": 112.12,
@@ -112918,7 +112890,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:34:43+00:00",
+  "fetched_at": "2026-12-03T17:44:37+00:00",
   "quarters": [
    {
     "depreciation": 20.13,
@@ -113207,7 +113179,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:34:50+00:00",
+  "fetched_at": "2026-12-03T17:44:44+00:00",
   "quarters": [
    {
     "depreciation": 38.6,
@@ -113454,7 +113426,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:34:55+00:00",
+  "fetched_at": "2026-12-03T17:44:49+00:00",
   "quarters": [
    {
     "depreciation": 55.91,
@@ -114279,7 +114251,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:35:02+00:00",
+  "fetched_at": "2026-12-03T17:44:56+00:00",
   "quarters": [
    {
     "depreciation": 168.89,
@@ -114455,7 +114427,7 @@
  "STARHEALTH": {
   "annual": [],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:35:08+00:00",
+  "fetched_at": "2026-12-03T17:45:01+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -114604,7 +114576,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:35:13+00:00",
+  "fetched_at": "2026-12-03T17:45:07+00:00",
   "quarters": [
    {
     "depreciation": 84.0,
@@ -114879,7 +114851,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:35:19+00:00",
+  "fetched_at": "2026-12-03T17:45:13+00:00",
   "quarters": [
    {
     "depreciation": 16.12,
@@ -115154,7 +115126,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:35:25+00:00",
+  "fetched_at": "2026-12-03T17:45:19+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -115457,7 +115429,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:35:31+00:00",
+  "fetched_at": "2026-12-03T17:45:25+00:00",
   "quarters": [
    {
     "depreciation": 622.14,
@@ -115746,7 +115718,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:35:38+00:00",
+  "fetched_at": "2026-12-03T17:45:31+00:00",
   "quarters": [
    {
     "depreciation": 115.32,
@@ -116035,7 +116007,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:35:44+00:00",
+  "fetched_at": "2026-12-03T17:45:37+00:00",
   "quarters": [
    {
     "depreciation": 77.24,
@@ -116338,7 +116310,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:35:49+00:00",
+  "fetched_at": "2026-12-03T17:45:43+00:00",
   "quarters": [
    {
     "depreciation": 39.46,
@@ -116641,7 +116613,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:35:55+00:00",
+  "fetched_at": "2026-12-03T17:45:49+00:00",
   "quarters": [
    {
     "depreciation": 27.16,
@@ -116846,7 +116818,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:36:01+00:00",
+  "fetched_at": "2026-12-03T17:45:55+00:00",
   "quarters": [
    {
     "depreciation": 130.88,
@@ -117093,7 +117065,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:36:08+00:00",
+  "fetched_at": "2026-12-03T17:46:01+00:00",
   "quarters": [
    {
     "depreciation": 108.1,
@@ -117326,7 +117298,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:36:13+00:00",
+  "fetched_at": "2026-12-03T17:46:07+00:00",
   "quarters": [
    {
     "depreciation": 13.91,
@@ -117602,7 +117574,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:36:19+00:00",
+  "fetched_at": "2026-12-03T17:46:13+00:00",
   "quarters": [
    {
     "depreciation": 6.31,
@@ -117793,7 +117765,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:36:25+00:00",
+  "fetched_at": "2026-12-03T17:46:19+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -117998,7 +117970,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:36:31+00:00",
+  "fetched_at": "2026-12-03T17:46:25+00:00",
   "quarters": [
    {
     "depreciation": 246.0,
@@ -118301,7 +118273,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:36:38+00:00",
+  "fetched_at": "2026-12-03T17:46:31+00:00",
   "quarters": [
    {
     "depreciation": 618.97,
@@ -118604,7 +118576,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:36:44+00:00",
+  "fetched_at": "2026-12-03T17:46:37+00:00",
   "quarters": [
    {
     "depreciation": 85.51,
@@ -118879,7 +118851,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:36:49+00:00",
+  "fetched_at": "2026-12-03T17:46:43+00:00",
   "quarters": [
    {
     "depreciation": 25.45,
@@ -119168,7 +119140,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:36:55+00:00",
+  "fetched_at": "2026-12-03T17:46:49+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -119457,7 +119429,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:37:01+00:00",
+  "fetched_at": "2026-12-03T17:46:55+00:00",
   "quarters": [
    {
     "depreciation": 926.27,
@@ -119760,7 +119732,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:37:07+00:00",
+  "fetched_at": "2026-12-03T17:47:01+00:00",
   "quarters": [
    {
     "depreciation": 2422.04,
@@ -119979,7 +119951,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:37:13+00:00",
+  "fetched_at": "2026-12-03T17:47:07+00:00",
   "quarters": [
    {
     "depreciation": 27.17,
@@ -120198,7 +120170,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:37:19+00:00",
+  "fetched_at": "2026-12-03T17:47:13+00:00",
   "quarters": [
    {
     "depreciation": 15.01,
@@ -120473,7 +120445,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:37:25+00:00",
+  "fetched_at": "2026-12-03T17:47:19+00:00",
   "quarters": [
    {
     "depreciation": 1233.0,
@@ -120776,7 +120748,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:37:31+00:00",
+  "fetched_at": "2026-12-03T17:47:25+00:00",
   "quarters": [
    {
     "depreciation": 5.34,
@@ -121079,7 +121051,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:37:37+00:00",
+  "fetched_at": "2026-12-03T17:47:31+00:00",
   "quarters": [
    {
     "depreciation": 443.4,
@@ -121368,7 +121340,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:37:44+00:00",
+  "fetched_at": "2026-12-03T17:47:37+00:00",
   "quarters": [
    {
     "depreciation": 1.99,
@@ -121615,7 +121587,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:37:49+00:00",
+  "fetched_at": "2026-12-03T17:47:43+00:00",
   "quarters": [
    {
     "depreciation": 13.97,
@@ -121904,7 +121876,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:37:55+00:00",
+  "fetched_at": "2026-12-03T17:47:49+00:00",
   "quarters": [
    {
     "depreciation": 48.17,
@@ -122095,7 +122067,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:38:01+00:00",
+  "fetched_at": "2026-12-03T17:47:55+00:00",
   "quarters": [
    {
     "depreciation": 25.82,
@@ -122286,7 +122258,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:38:07+00:00",
+  "fetched_at": "2026-12-03T17:48:01+00:00",
   "quarters": [
    {
     "depreciation": 4.03,
@@ -122668,7 +122640,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:38:14+00:00",
+  "fetched_at": "2026-12-03T17:48:08+00:00",
   "quarters": [
    {
     "depreciation": 35.84,
@@ -122971,7 +122943,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:38:19+00:00",
+  "fetched_at": "2026-12-03T17:48:13+00:00",
   "quarters": [
    {
     "depreciation": 123.33,
@@ -123274,7 +123246,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:38:25+00:00",
+  "fetched_at": "2026-12-03T17:48:19+00:00",
   "quarters": [
    {
     "depreciation": 20.98,
@@ -123563,7 +123535,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:38:31+00:00",
+  "fetched_at": "2026-12-03T17:48:25+00:00",
   "quarters": [
    {
     "depreciation": 6.79,
@@ -123866,7 +123838,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:38:37+00:00",
+  "fetched_at": "2026-12-03T17:48:31+00:00",
   "quarters": [
    {
     "depreciation": 154.0,
@@ -124057,7 +124029,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:38:43+00:00",
+  "fetched_at": "2026-12-03T17:48:37+00:00",
   "quarters": [
    {
     "depreciation": 472.0,
@@ -124262,7 +124234,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:38:49+00:00",
+  "fetched_at": "2026-12-03T17:48:43+00:00",
   "quarters": [
    {
     "depreciation": 6850.0,
@@ -124565,7 +124537,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:38:55+00:00",
+  "fetched_at": "2026-12-03T17:48:49+00:00",
   "quarters": [
    {
     "depreciation": 213.0,
@@ -124868,7 +124840,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:39:01+00:00",
+  "fetched_at": "2026-12-03T17:48:55+00:00",
   "quarters": [
    {
     "depreciation": 348.78,
@@ -125264,7 +125236,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:39:07+00:00",
+  "fetched_at": "2026-12-03T17:49:01+00:00",
   "quarters": [
    {
     "depreciation": 164.53,
@@ -125567,7 +125539,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:39:13+00:00",
+  "fetched_at": "2026-12-03T17:49:07+00:00",
   "quarters": [
    {
     "depreciation": 90.4,
@@ -125870,7 +125842,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:39:19+00:00",
+  "fetched_at": "2026-12-03T17:49:13+00:00",
   "quarters": [
    {
     "depreciation": 5.48,
@@ -126173,7 +126145,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:39:25+00:00",
+  "fetched_at": "2026-12-03T17:49:19+00:00",
   "quarters": [
    {
     "depreciation": 38.28,
@@ -126476,7 +126448,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:39:31+00:00",
+  "fetched_at": "2026-12-03T17:49:25+00:00",
   "quarters": [
    {
     "depreciation": 242.42,
@@ -126751,7 +126723,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:39:37+00:00",
+  "fetched_at": "2026-12-03T17:49:31+00:00",
   "quarters": [
    {
     "depreciation": 51.84,
@@ -126984,7 +126956,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:39:44+00:00",
+  "fetched_at": "2026-12-03T17:49:38+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -127273,7 +127245,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:39:49+00:00",
+  "fetched_at": "2026-12-03T17:49:43+00:00",
   "quarters": [
    {
     "depreciation": 783.48,
@@ -127576,7 +127548,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:39:55+00:00",
+  "fetched_at": "2026-12-03T17:49:49+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -127865,7 +127837,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:40:01+00:00",
+  "fetched_at": "2026-12-03T17:49:55+00:00",
   "quarters": [
    {
     "depreciation": 62.8,
@@ -128168,7 +128140,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:40:07+00:00",
+  "fetched_at": "2026-12-03T17:50:01+00:00",
   "quarters": [
    {
     "depreciation": 132.56,
@@ -128457,7 +128429,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:40:13+00:00",
+  "fetched_at": "2026-12-03T17:50:07+00:00",
   "quarters": [
    {
     "depreciation": 676.0,
@@ -128648,7 +128620,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:40:19+00:00",
+  "fetched_at": "2026-12-03T17:50:13+00:00",
   "quarters": [
    {
     "depreciation": 10.41,
@@ -128853,7 +128825,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:40:25+00:00",
+  "fetched_at": "2026-12-03T17:50:19+00:00",
   "quarters": [
    {
     "depreciation": 18.85,
@@ -129114,7 +129086,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:40:31+00:00",
+  "fetched_at": "2026-12-03T17:50:25+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -129305,7 +129277,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:40:37+00:00",
+  "fetched_at": "2026-12-03T17:50:31+00:00",
   "quarters": [
    {
     "depreciation": 0.0,
@@ -129468,7 +129440,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:40:43+00:00",
+  "fetched_at": "2026-12-03T17:50:37+00:00",
   "quarters": [
    {
     "depreciation": 165.97,
@@ -129771,7 +129743,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:40:49+00:00",
+  "fetched_at": "2026-12-03T17:50:43+00:00",
   "quarters": [
    {
     "depreciation": 2788.0,
@@ -129962,7 +129934,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:40:55+00:00",
+  "fetched_at": "2026-12-03T17:50:49+00:00",
   "quarters": [
    {
     "depreciation": 0.0,
@@ -130084,7 +130056,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:41:01+00:00",
+  "fetched_at": "2026-12-03T17:50:55+00:00",
   "quarters": [
    {
     "depreciation": 14.54,
@@ -130275,7 +130247,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:41:07+00:00",
+  "fetched_at": "2026-12-03T17:51:01+00:00",
   "quarters": [
    {
     "depreciation": 0.0,
@@ -130354,7 +130326,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:41:13+00:00",
+  "fetched_at": "2026-12-03T17:51:07+00:00",
   "quarters": [
    {
     "depreciation": 140.66,
@@ -130489,7 +130461,7 @@
    }
   ],
   "basis": "standalone",
-  "fetched_at": "2026-12-02T13:41:19+00:00",
+  "fetched_at": "2026-12-03T17:51:13+00:00",
   "quarters": [
    {
     "depreciation": 7.43,
@@ -130666,7 +130638,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:41:26+00:00",
+  "fetched_at": "2026-12-03T17:51:19+00:00",
   "quarters": [
    {
     "depreciation": 12.84,
@@ -130969,7 +130941,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:41:33+00:00",
+  "fetched_at": "2026-12-03T17:51:25+00:00",
   "quarters": [
    {
     "depreciation": 99.41,
@@ -131174,7 +131146,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:41:38+00:00",
+  "fetched_at": "2026-12-03T17:51:31+00:00",
   "quarters": [
    {
     "depreciation": 84.27,
@@ -131435,7 +131407,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:41:44+00:00",
+  "fetched_at": "2026-12-03T17:51:37+00:00",
   "quarters": [
    {
     "depreciation": 89.55,
@@ -131739,7 +131711,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:41:50+00:00",
+  "fetched_at": "2026-12-03T17:51:43+00:00",
   "quarters": [
    {
     "depreciation": 100.35,
@@ -132028,7 +132000,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:41:58+00:00",
+  "fetched_at": "2026-12-03T17:51:49+00:00",
   "quarters": [
    {
     "depreciation": 47.45,
@@ -132317,7 +132289,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:42:02+00:00",
+  "fetched_at": "2026-12-03T17:51:56+00:00",
   "quarters": [
    {
     "depreciation": 931.6,
@@ -132620,7 +132592,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:42:08+00:00",
+  "fetched_at": "2026-12-03T17:52:01+00:00",
   "quarters": [
    {
     "depreciation": 55.0,
@@ -132909,7 +132881,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:42:15+00:00",
+  "fetched_at": "2026-12-03T17:52:07+00:00",
   "quarters": [
    {
     "depreciation": null,
@@ -133212,7 +133184,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:42:20+00:00",
+  "fetched_at": "2026-12-03T17:52:13+00:00",
   "quarters": [
    {
     "depreciation": 76.14,
@@ -133488,7 +133460,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:42:26+00:00",
+  "fetched_at": "2026-12-03T17:52:19+00:00",
   "quarters": [
    {
     "depreciation": 31.2,
@@ -133777,7 +133749,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:42:32+00:00",
+  "fetched_at": "2026-12-03T17:52:25+00:00",
   "quarters": [
    {
     "depreciation": 2.64,
@@ -134024,7 +133996,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:42:38+00:00",
+  "fetched_at": "2026-12-03T17:52:31+00:00",
   "quarters": [
    {
     "depreciation": 26.23,
@@ -134327,7 +134299,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:42:44+00:00",
+  "fetched_at": "2026-12-03T17:52:37+00:00",
   "quarters": [
    {
     "depreciation": 194.8,
@@ -134616,7 +134588,7 @@
    }
   ],
   "basis": "consolidated",
-  "fetched_at": "2026-12-02T13:42:51+00:00",
+  "fetched_at": "2026-12-03T17:52:43+00:00",
   "quarters": [
    {
     "depreciation": 6.1,
