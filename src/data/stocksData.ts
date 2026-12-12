@@ -2727,17 +2727,17 @@ export const STOCKS_DATA: Stock[] = [
     "bse_code": "543235",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "current_price": 386.5,
-    "change": -2.5,
-    "change_pct": -0.64,
-    "market_cap": 35380,
-    "high_52w": 393.5,
-    "low_52w": 213.07,
+    "current_price": 386,
+    "change": -3.6,
+    "change_pct": -0.92,
+    "market_cap": 35334,
+    "high_52w": 392.25,
+    "low_52w": 213,
     "face_value": 10,
-    "volume": 7294574,
-    "pe_ratio": 31.27,
+    "volume": 324708,
+    "pe_ratio": 31.23,
     "industry_pe": 18.94,
-    "pb_ratio": 5.29,
+    "pb_ratio": 5.28,
     "dividend_yield": 1.66,
     "book_value": 73.05,
     "eps": 12.36,
@@ -2791,18 +2791,18 @@ export const STOCKS_DATA: Stock[] = [
     "dii_holding": 19.58,
     "change_in_dii_holding_quarter": -0.77,
     "public_holding": 71.45,
-    "dma_50": 325.42,
-    "dma_200": 304.24,
-    "rsi_14": 67.86,
-    "distance_52w_high": -1.78,
-    "distance_52w_low": 81.4,
+    "dma_50": 325.2,
+    "dma_200": 304.16,
+    "rsi_14": 67.35,
+    "distance_52w_high": -1.59,
+    "distance_52w_low": 81.22,
     "piotroski_assessed": 7,
     "nse_industry": "Financial Services",
     "isin": "INE732I01021",
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 11749075
+    "avg_volume_30d": 766753
   },
   {
     "symbol": "ANTHEM",
@@ -41823,7 +41823,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 25.48,
     "low_52w": 15.15,
     "face_value": 10,
-    "volume": 86414590,
+    "volume": 84724899,
     "pe_ratio": 13.69,
     "industry_pe": 18.94,
     "pb_ratio": 1.05,
@@ -41891,7 +41891,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 132097600
+    "avg_volume_30d": 132041277
   },
   {
     "symbol": "ZEEL",
@@ -41908,7 +41908,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 115.75,
     "low_52w": 61.58,
     "face_value": 10,
-    "volume": 5677789,
+    "volume": 5684397,
     "pe_ratio": 36.19,
     "industry_pe": 38.36,
     "pb_ratio": 0.52,
@@ -41976,7 +41976,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 18748167
+    "avg_volume_30d": 18748387
   },
   {
     "symbol": "ZENSARTECH",
@@ -41993,7 +41993,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 747.4,
     "low_52w": 422.1,
     "face_value": 10,
-    "volume": 390525,
+    "volume": 390795,
     "pe_ratio": 17.36,
     "industry_pe": 32.43,
     "pb_ratio": 2.78,
@@ -42061,7 +42061,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 1222443
+    "avg_volume_30d": 1222452
   },
   {
     "symbol": "ZENTEC",
@@ -42078,7 +42078,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 2040.2,
     "low_52w": 1228.1,
     "face_value": 10,
-    "volume": 445810,
+    "volume": 445885,
     "pe_ratio": 87.19,
     "industry_pe": 41.15,
     "pb_ratio": 9.22,
@@ -42146,7 +42146,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 847175
+    "avg_volume_30d": 847178
   },
   {
     "symbol": "ZFCVINDIA",
@@ -42163,7 +42163,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 2686,
     "low_52w": 2066.7,
     "face_value": 10,
-    "volume": 80447,
+    "volume": 80467,
     "pe_ratio": 45.34,
     "industry_pe": 39.73,
     "pb_ratio": 6.06,
@@ -42248,7 +42248,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1249,
     "low_52w": 860.6,
     "face_value": 10,
-    "volume": 1531257,
+    "volume": 1524192,
     "pe_ratio": 29.84,
     "industry_pe": 49.83,
     "pb_ratio": 4.48,
@@ -42316,7 +42316,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 1584607
+    "avg_volume_30d": 1584371
   },
   {
     "symbol": "ZYDUSWELL",
@@ -42333,7 +42333,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 602.5,
     "low_52w": 373.5,
     "face_value": 10,
-    "volume": 143533,
+    "volume": 143581,
     "pe_ratio": 57,
     "industry_pe": 47.29,
     "pb_ratio": 2.38,
@@ -42401,6 +42401,6 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 251987
+    "avg_volume_30d": 251988
   }
 ];
