@@ -1,6 +1,6 @@
 {
  "360ONE": {
-  "fetched_at": "2026-12-16T07:06:11+00:00",
+  "fetched_at": "2026-12-16T22:16:35+00:00",
   "filings": [
    {
     "dii": 23.67,
@@ -408,7 +408,7 @@
   "source": "NSE XBRL"
  },
  "AADHARHFC": {
-  "fetched_at": "2026-12-16T07:06:13+00:00",
+  "fetched_at": "2026-12-16T22:16:37+00:00",
   "filings": [
    {
     "dii": 11.5,
@@ -524,7 +524,7 @@
   "source": "NSE XBRL"
  },
  "AARTIIND": {
-  "fetched_at": "2026-12-16T07:06:14+00:00",
+  "fetched_at": "2026-12-16T22:16:39+00:00",
   "filings": [
    {
     "dii": 20.89,
@@ -840,7 +840,7 @@
   "source": "NSE XBRL"
  },
  "AAVAS": {
-  "fetched_at": "2026-12-16T07:06:17+00:00",
+  "fetched_at": "2026-12-16T22:16:41+00:00",
   "filings": [
    {
     "dii": 22.4,
@@ -1052,7 +1052,7 @@
   "source": "NSE XBRL"
  },
  "ABB": {
-  "fetched_at": "2026-12-16T07:06:19+00:00",
+  "fetched_at": "2026-12-16T22:16:43+00:00",
   "filings": [
    {
     "dii": 9.8,
@@ -1136,7 +1136,7 @@
   "source": "NSE XBRL"
  },
  "ABBOTINDIA": {
-  "fetched_at": "2026-12-16T07:06:20+00:00",
+  "fetched_at": "2026-12-16T22:16:45+00:00",
   "filings": [
    {
     "dii": null,
@@ -1162,7 +1162,7 @@
   "source": "NSE XBRL"
  },
  "ABCAPITAL": {
-  "fetched_at": "2026-12-16T07:06:23+00:00",
+  "fetched_at": "2026-12-16T22:16:47+00:00",
   "filings": [
    {
     "dii": 13.38,
@@ -1350,7 +1350,7 @@
   "source": "NSE XBRL"
  },
  "ABDL": {
-  "fetched_at": "2026-12-16T07:06:25+00:00",
+  "fetched_at": "2026-12-16T22:16:49+00:00",
   "filings": [
    {
     "dii": 6.64,
@@ -1946,7 +1946,7 @@
   "source": "NSE XBRL"
  },
  "ABREL": {
-  "fetched_at": "2026-12-16T07:06:26+00:00",
+  "fetched_at": "2026-12-16T22:16:51+00:00",
   "filings": [
    {
     "dii": 16.85,
@@ -2158,7 +2158,7 @@
   "source": "NSE XBRL"
  },
  "ABSLAMC": {
-  "fetched_at": "2026-12-16T07:06:29+00:00",
+  "fetched_at": "2026-12-16T22:16:53+00:00",
   "filings": [
    {
     "dii": 15.07,
@@ -2282,7 +2282,7 @@
   "source": "NSE XBRL"
  },
  "ACC": {
-  "fetched_at": "2026-12-16T07:06:31+00:00",
+  "fetched_at": "2026-12-16T22:16:55+00:00",
   "filings": [
    {
     "dii": 20.97,
@@ -2422,7 +2422,7 @@
   "source": "NSE XBRL"
  },
  "ACE": {
-  "fetched_at": "2026-12-16T07:06:33+00:00",
+  "fetched_at": "2026-12-16T22:16:57+00:00",
   "filings": [
    {
     "dii": 3.05,
@@ -2546,7 +2546,7 @@
   "source": "NSE XBRL"
  },
  "ACMESOLAR": {
-  "fetched_at": "2026-12-16T07:06:35+00:00",
+  "fetched_at": "2026-12-16T22:16:59+00:00",
   "filings": [
    {
     "dii": 17.46,
@@ -2686,7 +2686,7 @@
   "source": "NSE XBRL"
  },
  "ACUTAAS": {
-  "fetched_at": "2026-12-16T07:06:36+00:00",
+  "fetched_at": "2026-12-16T22:17:01+00:00",
   "filings": [
    {
     "dii": 19.4,
@@ -2850,7 +2850,7 @@
   "source": "NSE XBRL"
  },
  "ADANIENSOL": {
-  "fetched_at": "2026-12-16T07:06:39+00:00",
+  "fetched_at": "2026-12-16T22:17:03+00:00",
   "filings": [
    {
     "dii": 13.61,
@@ -3062,7 +3062,7 @@
   "source": "NSE XBRL"
  },
  "ADANIENT": {
-  "fetched_at": "2026-12-16T07:06:41+00:00",
+  "fetched_at": "2026-12-16T22:17:05+00:00",
   "filings": [
    {
     "dii": 10.62,
@@ -3298,7 +3298,7 @@
   "source": "NSE XBRL"
  },
  "ADANIGREEN": {
-  "fetched_at": "2026-12-16T07:06:42+00:00",
+  "fetched_at": "2026-12-16T22:17:07+00:00",
   "filings": [
    {
     "dii": 5.29,
@@ -3534,7 +3534,7 @@
   "source": "NSE XBRL"
  },
  "ADANIPORTS": {
-  "fetched_at": "2026-12-16T07:06:44+00:00",
+  "fetched_at": "2026-12-16T22:17:09+00:00",
   "filings": [
    {
     "dii": 13.25,
@@ -3762,7 +3762,7 @@
   "source": "NSE XBRL"
  },
  "ADANIPOWER": {
-  "fetched_at": "2026-12-16T07:06:47+00:00",
+  "fetched_at": "2026-12-16T22:17:11+00:00",
   "filings": [
    {
     "dii": 4.47,
@@ -3982,7 +3982,7 @@
   "source": "NSE XBRL"
  },
  "AEGISLOG": {
-  "fetched_at": "2026-12-16T07:06:49+00:00",
+  "fetched_at": "2026-12-16T22:17:13+00:00",
   "filings": [
    {
     "dii": 4.01,
@@ -4162,7 +4162,7 @@
   "source": "NSE XBRL"
  },
  "AEGISVOPAK": {
-  "fetched_at": "2026-12-16T07:06:50+00:00",
+  "fetched_at": "2026-12-16T22:17:15+00:00",
   "filings": [
    {
     "dii": 5.27,
@@ -4254,7 +4254,7 @@
   "source": "NSE XBRL"
  },
  "AETHER": {
-  "fetched_at": "2026-12-16T07:06:52+00:00",
+  "fetched_at": "2026-12-16T22:17:17+00:00",
   "filings": [
    {
     "dii": 9.7,
@@ -4450,7 +4450,7 @@
   "source": "NSE XBRL"
  },
  "AFCONS": {
-  "fetched_at": "2026-12-16T07:06:55+00:00",
+  "fetched_at": "2026-12-16T22:17:19+00:00",
   "filings": [
    {
     "dii": 18.0,
@@ -4710,7 +4710,7 @@
   "source": "NSE XBRL"
  },
  "AFFLE": {
-  "fetched_at": "2026-12-16T07:06:56+00:00",
+  "fetched_at": "2026-12-16T22:17:21+00:00",
   "filings": [
    {
     "dii": 19.16,
@@ -4946,7 +4946,7 @@
   "source": "NSE XBRL"
  },
  "AIAENG": {
-  "fetched_at": "2026-12-16T07:06:58+00:00",
+  "fetched_at": "2026-12-16T22:17:23+00:00",
   "filings": [
    {
     "dii": 22.5,
@@ -5102,7 +5102,7 @@
   "source": "NSE XBRL"
  },
  "AIIL": {
-  "fetched_at": "2026-12-16T07:07:00+00:00",
+  "fetched_at": "2026-12-16T22:17:25+00:00",
   "filings": [
    {
     "dii": 0.21,
@@ -5258,7 +5258,7 @@
   "source": "NSE XBRL"
  },
  "AJANTPHARM": {
-  "fetched_at": "2026-12-16T07:07:02+00:00",
+  "fetched_at": "2026-12-16T22:17:27+00:00",
   "filings": [
    {
     "dii": 21.94,
@@ -5494,7 +5494,7 @@
   "source": "NSE XBRL"
  },
  "ALKEM": {
-  "fetched_at": "2026-12-16T07:07:04+00:00",
+  "fetched_at": "2026-12-16T22:17:29+00:00",
   "filings": [
    {
     "dii": 22.82,
@@ -5922,7 +5922,7 @@
   "source": "NSE XBRL"
  },
  "AMBER": {
-  "fetched_at": "2026-12-16T07:07:07+00:00",
+  "fetched_at": "2026-12-16T22:17:31+00:00",
   "filings": [
    {
     "dii": 29.77,
@@ -6190,7 +6190,7 @@
   "source": "NSE XBRL"
  },
  "AMBUJACEM": {
-  "fetched_at": "2026-12-16T07:07:09+00:00",
+  "fetched_at": "2026-12-16T22:17:33+00:00",
   "filings": [
    {
     "dii": 19.35,
@@ -6314,7 +6314,7 @@
   "source": "NSE XBRL"
  },
  "ANANDRATHI": {
-  "fetched_at": "2026-12-16T07:07:10+00:00",
+  "fetched_at": "2026-12-16T22:17:35+00:00",
   "filings": [
    {
     "dii": 10.25,
@@ -6526,7 +6526,7 @@
   "source": "NSE XBRL"
  },
  "ANANTRAJ": {
-  "fetched_at": "2026-12-16T07:07:12+00:00",
+  "fetched_at": "2026-12-16T22:17:37+00:00",
   "filings": [
    {
     "dii": 4.55,
@@ -6722,7 +6722,7 @@
   "source": "NSE XBRL"
  },
  "ANGELONE": {
-  "fetched_at": "2026-12-16T07:07:14+00:00",
+  "fetched_at": "2026-12-16T22:17:38+00:00",
   "filings": [
    {
     "dii": 19.58,
@@ -7046,7 +7046,7 @@
   "source": "NSE XBRL"
  },
  "ANTHEM": {
-  "fetched_at": "2026-12-16T07:07:16+00:00",
+  "fetched_at": "2026-12-16T22:17:41+00:00",
   "filings": [
    {
     "dii": 12.1,
@@ -7306,7 +7306,7 @@
   "source": "NSE XBRL"
  },
  "ANURAS": {
-  "fetched_at": "2026-12-16T07:07:18+00:00",
+  "fetched_at": "2026-12-16T22:17:43+00:00",
   "filings": [
    {
     "dii": 2.27,
@@ -7526,7 +7526,7 @@
   "source": "NSE XBRL"
  },
  "APARINDS": {
-  "fetched_at": "2026-12-16T07:07:21+00:00",
+  "fetched_at": "2026-12-16T22:17:45+00:00",
   "filings": [
    {
     "dii": 23.82,
@@ -7730,7 +7730,7 @@
   "source": "NSE XBRL"
  },
  "APLAPOLLO": {
-  "fetched_at": "2026-12-16T07:07:23+00:00",
+  "fetched_at": "2026-12-16T22:17:47+00:00",
   "filings": [
    {
     "dii": 20.82,
@@ -7998,7 +7998,7 @@
   "source": "NSE XBRL"
  },
  "APOLLOHOSP": {
-  "fetched_at": "2026-12-16T07:07:24+00:00",
+  "fetched_at": "2026-12-16T22:17:49+00:00",
   "filings": [
    {
     "dii": 22.07,
@@ -8298,7 +8298,7 @@
   "source": "NSE XBRL"
  },
  "APOLLOTYRE": {
-  "fetched_at": "2026-12-16T07:07:26+00:00",
+  "fetched_at": "2026-12-16T22:17:51+00:00",
   "filings": [
    {
     "dii": 33.34,
@@ -8526,7 +8526,7 @@
   "source": "NSE XBRL"
  },
  "APTUS": {
-  "fetched_at": "2026-12-16T07:07:29+00:00",
+  "fetched_at": "2026-12-16T22:17:53+00:00",
   "filings": [
    {
     "dii": 27.82,
@@ -8866,7 +8866,7 @@
   "source": "NSE XBRL"
  },
  "ARE&M": {
-  "fetched_at": "2026-12-16T07:07:31+00:00",
+  "fetched_at": "2026-12-16T22:17:55+00:00",
   "filings": [
    {
     "dii": 14.93,
@@ -8966,7 +8966,7 @@
   "source": "NSE XBRL"
  },
  "ASAHIINDIA": {
-  "fetched_at": "2026-12-16T07:07:32+00:00",
+  "fetched_at": "2026-12-16T22:17:57+00:00",
   "filings": [
    {
     "dii": 5.17,
@@ -9250,7 +9250,7 @@
   "source": "NSE XBRL"
  },
  "ASHOKLEY": {
-  "fetched_at": "2026-12-16T07:07:35+00:00",
+  "fetched_at": "2026-12-16T22:17:59+00:00",
   "filings": [
    {
     "dii": 16.64,
@@ -9430,7 +9430,7 @@
   "source": "NSE XBRL"
  },
  "ASIANPAINT": {
-  "fetched_at": "2026-12-16T07:07:36+00:00",
+  "fetched_at": "2026-12-16T22:18:01+00:00",
   "filings": [
    {
     "dii": 20.5,
@@ -9794,7 +9794,7 @@
   "source": "NSE XBRL"
  },
  "ASTERDM": {
-  "fetched_at": "2026-12-16T07:07:38+00:00",
+  "fetched_at": "2026-12-16T22:18:03+00:00",
   "filings": [
    {
     "dii": 21.67,
@@ -10030,7 +10030,7 @@
   "source": "NSE XBRL"
  },
  "ASTRAL": {
-  "fetched_at": "2026-12-16T07:07:40+00:00",
+  "fetched_at": "2026-12-16T22:18:05+00:00",
   "filings": [
    {
     "dii": 24.13,
@@ -10234,7 +10234,7 @@
   "source": "NSE XBRL"
  },
  "ATGL": {
-  "fetched_at": "2026-12-16T07:07:42+00:00",
+  "fetched_at": "2026-12-16T22:18:07+00:00",
   "filings": [
    {
     "dii": 6.38,
@@ -10326,7 +10326,7 @@
   "source": "NSE XBRL"
  },
  "ATHERENERG": {
-  "fetched_at": "2026-12-16T07:07:44+00:00",
+  "fetched_at": "2026-12-16T22:18:09+00:00",
   "filings": [
    {
     "dii": 27.02,
@@ -10562,7 +10562,7 @@
   "source": "NSE XBRL"
  },
  "ATUL": {
-  "fetched_at": "2026-12-16T07:07:47+00:00",
+  "fetched_at": "2026-12-16T22:18:10+00:00",
   "filings": [
    {
     "dii": 25.23,
@@ -10782,7 +10782,7 @@
   "source": "NSE XBRL"
  },
  "ATULAUTO": {
-  "fetched_at": "2026-12-16T07:22:51+00:00",
+  "fetched_at": "2026-12-16T22:33:15+00:00",
   "filings": [
    {
     "dii": 0.07,
@@ -10986,7 +10986,7 @@
   "source": "NSE XBRL"
  },
  "AUBANK": {
-  "fetched_at": "2026-12-16T07:07:48+00:00",
+  "fetched_at": "2026-12-16T22:18:13+00:00",
   "filings": [
    {
     "dii": 32.83,
@@ -11350,7 +11350,7 @@
   "source": "NSE XBRL"
  },
  "AUROPHARMA": {
-  "fetched_at": "2026-12-16T07:07:51+00:00",
+  "fetched_at": "2026-12-16T22:18:15+00:00",
   "filings": [
    {
     "dii": 24.42,
@@ -11570,7 +11570,7 @@
   "source": "NSE XBRL"
  },
  "AVANTIFEED": {
-  "fetched_at": "2026-12-16T07:07:52+00:00",
+  "fetched_at": "2026-12-16T22:18:17+00:00",
   "filings": [
    {
     "dii": 8.31,
@@ -11710,7 +11710,7 @@
   "source": "NSE XBRL"
  },
  "AWL": {
-  "fetched_at": "2026-12-16T07:07:55+00:00",
+  "fetched_at": "2026-12-16T22:18:19+00:00",
   "filings": [
    {
     "dii": 10.24,
@@ -11858,7 +11858,7 @@
   "source": "NSE XBRL"
  },
  "AXISBANK": {
-  "fetched_at": "2026-12-16T07:07:56+00:00",
+  "fetched_at": "2026-12-16T22:18:21+00:00",
   "filings": [
    {
     "dii": 44.54,
@@ -12190,7 +12190,7 @@
   "source": "NSE XBRL"
  },
  "AZAD": {
-  "fetched_at": "2026-12-16T07:07:58+00:00",
+  "fetched_at": "2026-12-16T22:18:23+00:00",
   "filings": [
    {
     "dii": 10.4,
@@ -12314,7 +12314,7 @@
   "source": "NSE XBRL"
  },
  "BAJAJ-AUTO": {
-  "fetched_at": "2026-12-16T07:08:02+00:00",
+  "fetched_at": "2026-12-16T22:18:27+00:00",
   "filings": [
    {
     "dii": 13.31,
@@ -12510,7 +12510,7 @@
   "source": "NSE XBRL"
  },
  "BAJAJFINSV": {
-  "fetched_at": "2026-12-16T07:08:05+00:00",
+  "fetched_at": "2026-12-16T22:18:29+00:00",
   "filings": [
    {
     "dii": 11.1,
@@ -12698,7 +12698,7 @@
   "source": "NSE XBRL"
  },
  "BAJAJHFL": {
-  "fetched_at": "2026-12-16T07:08:07+00:00",
+  "fetched_at": "2026-12-16T22:18:31+00:00",
   "filings": [
    {
     "dii": 1.09,
@@ -12742,7 +12742,7 @@
   "source": "NSE XBRL"
  },
  "BAJAJHLDNG": {
-  "fetched_at": "2026-12-16T07:08:09+00:00",
+  "fetched_at": "2026-12-16T22:18:33+00:00",
   "filings": [
    {
     "dii": 8.43,
@@ -12994,7 +12994,7 @@
   "source": "NSE XBRL"
  },
  "BAJFINANCE": {
-  "fetched_at": "2026-12-16T07:08:10+00:00",
+  "fetched_at": "2026-12-16T22:18:35+00:00",
   "filings": [
    {
     "dii": 17.05,
@@ -13142,7 +13142,7 @@
   "source": "NSE XBRL"
  },
  "BALKRISIND": {
-  "fetched_at": "2026-12-16T07:08:13+00:00",
+  "fetched_at": "2026-12-16T22:18:37+00:00",
   "filings": [
    {
     "dii": 25.46,
@@ -13330,7 +13330,7 @@
   "source": "NSE XBRL"
  },
  "BALRAMCHIN": {
-  "fetched_at": "2026-12-16T07:08:15+00:00",
+  "fetched_at": "2026-12-16T22:18:39+00:00",
   "filings": [
    {
     "dii": 30.93,
@@ -13614,7 +13614,7 @@
   "source": "NSE XBRL"
  },
  "BANDHANBNK": {
-  "fetched_at": "2026-12-16T07:08:16+00:00",
+  "fetched_at": "2026-12-16T22:18:41+00:00",
   "filings": [
    {
     "dii": 29.27,
@@ -13810,7 +13810,7 @@
   "source": "NSE XBRL"
  },
  "BANKBARODA": {
-  "fetched_at": "2026-12-16T07:08:18+00:00",
+  "fetched_at": "2026-12-16T22:18:43+00:00",
   "filings": [
    {
     "dii": 17.92,
@@ -13934,7 +13934,7 @@
   "source": "NSE XBRL"
  },
  "BANKINDIA": {
-  "fetched_at": "2026-12-16T07:08:20+00:00",
+  "fetched_at": "2026-12-16T22:18:45+00:00",
   "filings": [
    {
     "dii": 13.39,
@@ -13994,7 +13994,7 @@
   "source": "NSE XBRL"
  },
  "BATAINDIA": {
-  "fetched_at": "2026-12-16T07:08:23+00:00",
+  "fetched_at": "2026-12-16T22:18:47+00:00",
   "filings": [
    {
     "dii": 26.17,
@@ -14110,7 +14110,7 @@
   "source": "NSE XBRL"
  },
  "BBOX": {
-  "fetched_at": "2026-12-16T07:08:25+00:00",
+  "fetched_at": "2026-12-16T22:18:49+00:00",
   "filings": [
    {
     "dii": 3.33,
@@ -14390,7 +14390,7 @@
   "source": "NSE XBRL"
  },
  "BDL": {
-  "fetched_at": "2026-12-16T07:08:26+00:00",
+  "fetched_at": "2026-12-16T22:18:50+00:00",
   "filings": [
    {
     "dii": 10.8,
@@ -14498,7 +14498,7 @@
   "source": "NSE XBRL"
  },
  "BEL": {
-  "fetched_at": "2026-12-16T07:08:29+00:00",
+  "fetched_at": "2026-12-16T22:18:53+00:00",
   "filings": [
    {
     "dii": 21.88,
@@ -14686,7 +14686,7 @@
   "source": "NSE XBRL"
  },
  "BELRISE": {
-  "fetched_at": "2026-12-16T07:08:30+00:00",
+  "fetched_at": "2026-12-16T22:18:55+00:00",
   "filings": [
    {
     "dii": 13.31,
@@ -14834,7 +14834,7 @@
   "source": "NSE XBRL"
  },
  "BEML": {
-  "fetched_at": "2026-12-16T07:08:33+00:00",
+  "fetched_at": "2026-12-16T22:18:57+00:00",
   "filings": [
    {
     "dii": 21.52,
@@ -14942,7 +14942,7 @@
   "source": "NSE XBRL"
  },
  "BERGEPAINT": {
-  "fetched_at": "2026-12-16T07:08:34+00:00",
+  "fetched_at": "2026-12-16T22:18:59+00:00",
   "filings": [
    {
     "dii": 11.69,
@@ -15066,7 +15066,7 @@
   "source": "NSE XBRL"
  },
  "BHARATCOAL": {
-  "fetched_at": "2026-12-16T07:08:36+00:00",
+  "fetched_at": "2026-12-16T22:19:01+00:00",
   "filings": [
    {
     "dii": 0.98,
@@ -15110,7 +15110,7 @@
   "source": "NSE XBRL"
  },
  "BHARATFORG": {
-  "fetched_at": "2026-12-16T07:08:38+00:00",
+  "fetched_at": "2026-12-16T22:19:03+00:00",
   "filings": [
    {
     "dii": 33.04,
@@ -15418,7 +15418,7 @@
   "source": "NSE XBRL"
  },
  "BHARTIARTL": {
-  "fetched_at": "2026-12-16T07:08:41+00:00",
+  "fetched_at": "2026-12-16T22:19:05+00:00",
   "filings": [
    {
     "dii": 21.74,
@@ -15622,7 +15622,7 @@
   "source": "NSE XBRL"
  },
  "BHARTIHEXA": {
-  "fetched_at": "2026-12-16T07:08:43+00:00",
+  "fetched_at": "2026-12-16T22:19:07+00:00",
   "filings": [
    {
     "dii": 11.03,
@@ -15722,7 +15722,7 @@
   "source": "NSE XBRL"
  },
  "BHEL": {
-  "fetched_at": "2026-12-16T07:08:44+00:00",
+  "fetched_at": "2026-12-16T22:19:09+00:00",
   "filings": [
    {
     "dii": 21.88,
@@ -16058,7 +16058,7 @@
   "source": "NSE XBRL"
  },
  "BIOCON": {
-  "fetched_at": "2026-12-16T07:08:47+00:00",
+  "fetched_at": "2026-12-16T22:19:11+00:00",
   "filings": [
    {
     "dii": 29.3,
@@ -16230,7 +16230,7 @@
   "source": "NSE XBRL"
  },
  "BLS": {
-  "fetched_at": "2026-12-16T07:08:51+00:00",
+  "fetched_at": "2026-12-16T22:19:15+00:00",
   "filings": [
    {
     "dii": 3.07,
@@ -16746,7 +16746,7 @@
   "source": "NSE XBRL"
  },
  "BLUESTARCO": {
-  "fetched_at": "2026-12-16T07:08:53+00:00",
+  "fetched_at": "2026-12-16T22:19:17+00:00",
   "filings": [
    {
     "dii": 29.11,
@@ -17078,7 +17078,7 @@
   "source": "NSE XBRL"
  },
  "BOSCHLTD": {
-  "fetched_at": "2026-12-16T07:08:55+00:00",
+  "fetched_at": "2026-12-16T22:19:19+00:00",
   "filings": [
    {
     "dii": 15.17,
@@ -17194,7 +17194,7 @@
   "source": "NSE XBRL"
  },
  "BPCL": {
-  "fetched_at": "2026-12-16T07:08:57+00:00",
+  "fetched_at": "2026-12-16T22:19:21+00:00",
   "filings": [
    {
     "dii": 21.58,
@@ -17342,7 +17342,7 @@
   "source": "NSE XBRL"
  },
  "BRIGADE": {
-  "fetched_at": "2026-12-16T07:08:59+00:00",
+  "fetched_at": "2026-12-16T22:19:23+00:00",
   "filings": [
    {
     "dii": 26.9,
@@ -17690,7 +17690,7 @@
   "source": "NSE XBRL"
  },
  "BRITANNIA": {
-  "fetched_at": "2026-12-16T07:09:01+00:00",
+  "fetched_at": "2026-12-16T22:19:25+00:00",
   "filings": [
    {
     "dii": 21.47,
@@ -17910,7 +17910,7 @@
   "source": "NSE XBRL"
  },
  "BSE": {
-  "fetched_at": "2026-12-16T07:09:03+00:00",
+  "fetched_at": "2026-12-16T22:19:27+00:00",
   "filings": [
    {
     "dii": 25.89,
@@ -18122,7 +18122,7 @@
   "source": "NSE XBRL"
  },
  "BSOFT": {
-  "fetched_at": "2026-12-16T07:09:05+00:00",
+  "fetched_at": "2026-12-16T22:19:29+00:00",
   "filings": [
    {
     "dii": 19.58,
@@ -18310,7 +18310,7 @@
   "source": "NSE XBRL"
  },
  "CAMS": {
-  "fetched_at": "2026-12-16T07:09:07+00:00",
+  "fetched_at": "2026-12-16T22:19:31+00:00",
   "filings": [
    {
     "dii": 23.54,
@@ -18503,7 +18503,7 @@
   "source": "NSE XBRL"
  },
  "CANBK": {
-  "fetched_at": "2026-12-16T07:09:09+00:00",
+  "fetched_at": "2026-12-16T22:19:33+00:00",
   "filings": [
    {
     "dii": 12.38,
@@ -18579,7 +18579,7 @@
   "source": "NSE XBRL"
  },
  "CANFINHOME": {
-  "fetched_at": "2026-12-16T07:09:11+00:00",
+  "fetched_at": "2026-12-16T22:19:35+00:00",
   "filings": [
    {
     "dii": 23.46,
@@ -18807,7 +18807,7 @@
   "source": "NSE XBRL"
  },
  "CANHLIFE": {
-  "fetched_at": "2026-12-16T07:09:12+00:00",
+  "fetched_at": "2026-12-16T22:19:37+00:00",
   "filings": [
    {
     "dii": 30.16,
@@ -18963,7 +18963,7 @@
   "source": "NSE XBRL"
  },
  "CAPLIPOINT": {
-  "fetched_at": "2026-12-16T07:09:14+00:00",
+  "fetched_at": "2026-12-16T22:19:39+00:00",
   "filings": [
    {
     "dii": 2.2,
@@ -19111,7 +19111,7 @@
   "source": "NSE XBRL"
  },
  "CARBORUNIV": {
-  "fetched_at": "2026-12-16T07:09:17+00:00",
+  "fetched_at": "2026-12-16T22:19:41+00:00",
   "filings": [
    {
     "dii": 28.76,
@@ -19323,7 +19323,7 @@
   "source": "NSE XBRL"
  },
  "CARTRADE": {
-  "fetched_at": "2026-12-16T07:09:19+00:00",
+  "fetched_at": "2026-12-16T22:19:43+00:00",
   "filings": [
    {
     "dii": 19.4,
@@ -19703,7 +19703,7 @@
   "source": "NSE XBRL"
  },
  "CASTROLIND": {
-  "fetched_at": "2026-12-16T07:09:21+00:00",
+  "fetched_at": "2026-12-16T22:19:45+00:00",
   "filings": [
    {
     "dii": 13.32,
@@ -19779,7 +19779,7 @@
   "source": "NSE XBRL"
  },
  "CCL": {
-  "fetched_at": "2026-12-16T07:09:22+00:00",
+  "fetched_at": "2026-12-16T22:19:47+00:00",
   "filings": [
    {
     "dii": 21.41,
@@ -19975,7 +19975,7 @@
   "source": "NSE XBRL"
  },
  "CDSL": {
-  "fetched_at": "2026-12-16T07:09:24+00:00",
+  "fetched_at": "2026-12-16T22:19:49+00:00",
   "filings": [
    {
     "dii": 17.77,
@@ -20083,7 +20083,7 @@
   "source": "NSE XBRL"
  },
  "CEATLTD": {
-  "fetched_at": "2026-12-16T07:09:26+00:00",
+  "fetched_at": "2026-12-16T22:19:51+00:00",
   "filings": [
    {
     "dii": 23.26,
@@ -20303,7 +20303,7 @@
   "source": "NSE XBRL"
  },
  "CEMPRO": {
-  "fetched_at": "2026-12-16T07:09:29+00:00",
+  "fetched_at": "2026-12-16T22:19:53+00:00",
   "filings": [
    {
     "dii": 4.79,
@@ -20411,7 +20411,7 @@
   "source": "NSE XBRL"
  },
  "CENTRALBK": {
-  "fetched_at": "2026-12-16T07:09:31+00:00",
+  "fetched_at": "2026-12-16T22:19:55+00:00",
   "filings": [
    {
     "dii": 10.62,
@@ -20487,7 +20487,7 @@
   "source": "NSE XBRL"
  },
  "CESC": {
-  "fetched_at": "2026-12-16T07:09:33+00:00",
+  "fetched_at": "2026-12-16T22:19:57+00:00",
   "filings": [
    {
     "dii": 24.94,
@@ -20707,7 +20707,7 @@
   "source": "NSE XBRL"
  },
  "CGCL": {
-  "fetched_at": "2026-12-16T07:09:34+00:00",
+  "fetched_at": "2026-12-16T22:19:59+00:00",
   "filings": [
    {
     "dii": 17.04,
@@ -20847,7 +20847,7 @@
   "source": "NSE XBRL"
  },
  "CGPOWER": {
-  "fetched_at": "2026-12-16T07:09:37+00:00",
+  "fetched_at": "2026-12-16T22:20:01+00:00",
   "filings": [
    {
     "dii": 19.02,
@@ -21351,7 +21351,7 @@
   "source": "NSE XBRL"
  },
  "CHAMBLFERT": {
-  "fetched_at": "2026-12-16T07:09:39+00:00",
+  "fetched_at": "2026-12-16T22:20:03+00:00",
   "filings": [
    {
     "dii": 6.31,
@@ -21603,7 +21603,7 @@
   "source": "NSE XBRL"
  },
  "CHENNPETRO": {
-  "fetched_at": "2026-12-16T07:09:41+00:00",
+  "fetched_at": "2026-12-16T22:20:05+00:00",
   "filings": [
    {
     "dii": 1.18,
@@ -21679,7 +21679,7 @@
   "source": "NSE XBRL"
  },
  "CHOICEIN": {
-  "fetched_at": "2026-12-16T07:09:42+00:00",
+  "fetched_at": "2026-12-16T22:20:07+00:00",
   "filings": [
    {
     "dii": 0.29,
@@ -21971,7 +21971,7 @@
   "source": "NSE XBRL"
  },
  "CHOLAFIN": {
-  "fetched_at": "2026-12-16T07:09:45+00:00",
+  "fetched_at": "2026-12-16T22:20:09+00:00",
   "filings": [
    {
     "dii": 20.38,
@@ -22167,7 +22167,7 @@
   "source": "NSE XBRL"
  },
  "CHOLAHLDNG": {
-  "fetched_at": "2026-12-16T07:09:47+00:00",
+  "fetched_at": "2026-12-16T22:20:11+00:00",
   "filings": [
    {
     "dii": 27.77,
@@ -22339,7 +22339,7 @@
   "source": "NSE XBRL"
  },
  "CIEINDIA": {
-  "fetched_at": "2026-12-16T07:09:49+00:00",
+  "fetched_at": "2026-12-16T22:20:13+00:00",
   "filings": [
    {
     "dii": 20.75,
@@ -22439,7 +22439,7 @@
   "source": "NSE XBRL"
  },
  "CIPLA": {
-  "fetched_at": "2026-12-16T07:09:51+00:00",
+  "fetched_at": "2026-12-16T22:20:15+00:00",
   "filings": [
    {
     "dii": 34.94,
@@ -22699,7 +22699,7 @@
   "source": "NSE XBRL"
  },
  "CLEAN": {
-  "fetched_at": "2026-12-16T07:09:53+00:00",
+  "fetched_at": "2026-12-16T22:20:17+00:00",
   "filings": [
    {
     "dii": 15.1,
@@ -23023,7 +23023,7 @@
   "source": "NSE XBRL"
  },
  "CLEANMAX": {
-  "fetched_at": "2026-12-16T07:09:54+00:00",
+  "fetched_at": "2026-12-16T22:20:19+00:00",
   "filings": [
    {
     "dii": 19.44,
@@ -23267,7 +23267,7 @@
   "source": "NSE XBRL"
  },
  "CMPDI": {
-  "fetched_at": "2026-12-16T07:09:56+00:00",
+  "fetched_at": "2026-12-16T22:20:21+00:00",
   "filings": [
    {
     "dii": 8.87,
@@ -23351,7 +23351,7 @@
   "source": "NSE XBRL"
  },
  "CMSINFO": {
-  "fetched_at": "2026-12-16T07:22:53+00:00",
+  "fetched_at": "2026-12-16T22:33:17+00:00",
   "filings": [
    {
     "dii": 35.26,
@@ -23595,7 +23595,7 @@
   "source": "NSE XBRL"
  },
  "COALINDIA": {
-  "fetched_at": "2026-12-16T07:09:58+00:00",
+  "fetched_at": "2026-12-16T22:20:23+00:00",
   "filings": [
    {
     "dii": 23.45,
@@ -23711,7 +23711,7 @@
   "source": "NSE XBRL"
  },
  "COCHINSHIP": {
-  "fetched_at": "2026-12-16T07:10:00+00:00",
+  "fetched_at": "2026-12-16T22:20:25+00:00",
   "filings": [
    {
     "dii": 11.25,
@@ -23787,7 +23787,7 @@
   "source": "NSE XBRL"
  },
  "COFORGE": {
-  "fetched_at": "2026-12-16T07:10:03+00:00",
+  "fetched_at": "2026-12-16T22:20:27+00:00",
   "filings": [
    {
     "dii": 43.79,
@@ -23972,7 +23972,7 @@
   "source": "NSE XBRL"
  },
  "COHANCE": {
-  "fetched_at": "2026-12-16T07:10:04+00:00",
+  "fetched_at": "2026-12-16T22:20:29+00:00",
   "filings": [
    {
     "dii": 18.86,
@@ -24168,7 +24168,7 @@
   "source": "NSE XBRL"
  },
  "COLPAL": {
-  "fetched_at": "2026-12-16T07:10:07+00:00",
+  "fetched_at": "2026-12-16T22:20:31+00:00",
   "filings": [
    {
     "dii": 15.46,
@@ -24276,7 +24276,7 @@
   "source": "NSE XBRL"
  },
  "CONCOR": {
-  "fetched_at": "2026-12-16T07:10:08+00:00",
+  "fetched_at": "2026-12-16T22:20:33+00:00",
   "filings": [
    {
     "dii": 30.01,
@@ -24424,7 +24424,7 @@
   "source": "NSE XBRL"
  },
  "CONCORDBIO": {
-  "fetched_at": "2026-12-16T07:10:10+00:00",
+  "fetched_at": "2026-12-16T22:20:35+00:00",
   "filings": [
    {
     "dii": 10.95,
@@ -24668,7 +24668,7 @@
   "source": "NSE XBRL"
  },
  "COROMANDEL": {
-  "fetched_at": "2026-12-16T07:10:13+00:00",
+  "fetched_at": "2026-12-16T22:20:37+00:00",
   "filings": [
    {
     "dii": 20.48,
@@ -24840,7 +24840,7 @@
   "source": "NSE XBRL"
  },
  "CPPLUS": {
-  "fetched_at": "2026-12-16T07:10:14+00:00",
+  "fetched_at": "2026-12-16T22:20:39+00:00",
   "filings": [
    {
     "dii": 16.12,
@@ -25068,7 +25068,7 @@
   "source": "NSE XBRL"
  },
  "CRAFTSMAN": {
-  "fetched_at": "2026-12-16T07:10:16+00:00",
+  "fetched_at": "2026-12-16T22:20:41+00:00",
   "filings": [
    {
     "dii": 33.63,
@@ -25328,7 +25328,7 @@
   "source": "NSE XBRL"
  },
  "CREDITACC": {
-  "fetched_at": "2026-12-16T07:10:19+00:00",
+  "fetched_at": "2026-12-16T22:20:43+00:00",
   "filings": [
    {
     "dii": 13.77,
@@ -25476,7 +25476,7 @@
   "source": "NSE XBRL"
  },
  "CRISIL": {
-  "fetched_at": "2026-12-16T07:10:21+00:00",
+  "fetched_at": "2026-12-16T22:20:45+00:00",
   "filings": [
    {
     "dii": 12.63,
@@ -25632,7 +25632,7 @@
   "source": "NSE XBRL"
  },
  "CROMPTON": {
-  "fetched_at": "2026-12-16T07:10:22+00:00",
+  "fetched_at": "2026-12-16T22:20:47+00:00",
   "filings": [
    {
     "dii": 65.8,
@@ -26004,7 +26004,7 @@
   "source": "NSE XBRL"
  },
  "CUB": {
-  "fetched_at": "2026-12-16T07:10:25+00:00",
+  "fetched_at": "2026-12-16T22:20:49+00:00",
   "filings": [
    {
     "dii": 47.99,
@@ -26336,7 +26336,7 @@
   "source": "NSE XBRL"
  },
  "CUMMINSIND": {
-  "fetched_at": "2026-12-16T07:10:27+00:00",
+  "fetched_at": "2026-12-16T22:20:51+00:00",
   "filings": [
    {
     "dii": 20.82,
@@ -26484,7 +26484,7 @@
   "source": "NSE XBRL"
  },
  "CUPID": {
-  "fetched_at": "2026-12-16T07:10:29+00:00",
+  "fetched_at": "2026-12-16T22:20:53+00:00",
   "filings": [
    {
     "dii": 1.2,
@@ -26712,7 +26712,7 @@
   "source": "NSE XBRL"
  },
  "CYIENT": {
-  "fetched_at": "2026-12-16T07:10:31+00:00",
+  "fetched_at": "2026-12-16T22:20:55+00:00",
   "filings": [
    {
     "dii": 38.96,
@@ -27012,7 +27012,7 @@
   "source": "NSE XBRL"
  },
  "DABUR": {
-  "fetched_at": "2026-12-16T07:10:33+00:00",
+  "fetched_at": "2026-12-16T22:20:57+00:00",
   "filings": [
    {
     "dii": 18.35,
@@ -27248,7 +27248,7 @@
   "source": "NSE XBRL"
  },
  "DALBHARAT": {
-  "fetched_at": "2026-12-16T07:10:35+00:00",
+  "fetched_at": "2026-12-16T22:20:59+00:00",
   "filings": [
    {
     "dii": 18.91,
@@ -27532,7 +27532,7 @@
   "source": "NSE XBRL"
  },
  "DATAPATTNS": {
-  "fetched_at": "2026-12-16T07:10:37+00:00",
+  "fetched_at": "2026-12-16T22:21:01+00:00",
   "filings": [
    {
     "dii": 13.01,
@@ -27940,7 +27940,7 @@
   "source": "NSE XBRL"
  },
  "DEEPAKFERT": {
-  "fetched_at": "2026-12-16T07:10:39+00:00",
+  "fetched_at": "2026-12-16T22:21:03+00:00",
   "filings": [
    {
     "dii": 14.47,
@@ -28112,7 +28112,7 @@
   "source": "NSE XBRL"
  },
  "DEEPAKNTR": {
-  "fetched_at": "2026-12-16T07:10:40+00:00",
+  "fetched_at": "2026-12-16T22:21:05+00:00",
   "filings": [
    {
     "dii": 22.5,
@@ -28372,7 +28372,7 @@
   "source": "NSE XBRL"
  },
  "DELHIVERY": {
-  "fetched_at": "2026-12-16T07:10:43+00:00",
+  "fetched_at": "2026-12-16T22:21:07+00:00",
   "filings": [
    {
     "dii": 45.95,
@@ -28736,7 +28736,7 @@
   "source": "NSE XBRL"
  },
  "DEVYANI": {
-  "fetched_at": "2026-12-16T07:10:45+00:00",
+  "fetched_at": "2026-12-16T22:21:09+00:00",
   "filings": [
    {
     "dii": 20.88,
@@ -28908,7 +28908,7 @@
   "source": "NSE XBRL"
  },
  "DHAMPURSUG": {
-  "fetched_at": "2026-12-16T07:22:54+00:00",
+  "fetched_at": "2026-12-16T22:33:19+00:00",
   "filings": [
    {
     "dii": 0.67,
@@ -29032,7 +29032,7 @@
   "source": "NSE XBRL"
  },
  "DIVISLAB": {
-  "fetched_at": "2026-12-16T07:10:47+00:00",
+  "fetched_at": "2026-12-16T22:21:11+00:00",
   "filings": [
    {
     "dii": 19.17,
@@ -29252,7 +29252,7 @@
   "source": "NSE XBRL"
  },
  "DIXON": {
-  "fetched_at": "2026-12-16T07:10:49+00:00",
+  "fetched_at": "2026-12-16T22:21:13+00:00",
   "filings": [
    {
     "dii": 28.71,
@@ -29536,7 +29536,7 @@
   "source": "NSE XBRL"
  },
  "DLF": {
-  "fetched_at": "2026-12-16T07:10:51+00:00",
+  "fetched_at": "2026-12-16T22:21:15+00:00",
   "filings": [
    {
     "dii": 9.08,
@@ -29700,7 +29700,7 @@
   "source": "NSE XBRL"
  },
  "DMART": {
-  "fetched_at": "2026-12-16T07:10:52+00:00",
+  "fetched_at": "2026-12-16T22:21:17+00:00",
   "filings": [
    {
     "dii": 9.43,
@@ -30000,7 +30000,7 @@
   "source": "NSE XBRL"
  },
  "DOMS": {
-  "fetched_at": "2026-12-16T07:10:54+00:00",
+  "fetched_at": "2026-12-16T22:21:19+00:00",
   "filings": [
    {
     "dii": 26.31,
@@ -30276,7 +30276,7 @@
   "source": "NSE XBRL"
  },
  "DRREDDY": {
-  "fetched_at": "2026-12-16T07:10:57+00:00",
+  "fetched_at": "2026-12-16T22:21:21+00:00",
   "filings": [
    {
     "dii": 31.88,
@@ -30504,7 +30504,7 @@
   "source": "NSE XBRL"
  },
  "DWARKESH": {
-  "fetched_at": "2026-12-16T07:22:57+00:00",
+  "fetched_at": "2026-12-16T22:33:21+00:00",
   "filings": [
    {
     "dii": 0.1,
@@ -30580,7 +30580,7 @@
   "source": "NSE XBRL"
  },
  "ECLERX": {
-  "fetched_at": "2026-12-16T07:10:59+00:00",
+  "fetched_at": "2026-12-16T22:21:23+00:00",
   "filings": [
    {
     "dii": 24.55,
@@ -30744,7 +30744,7 @@
   "source": "NSE XBRL"
  },
  "EICHERMOT": {
-  "fetched_at": "2026-12-16T07:11:00+00:00",
+  "fetched_at": "2026-12-16T22:21:25+00:00",
   "filings": [
    {
     "dii": 17.6,
@@ -30948,7 +30948,7 @@
   "source": "NSE XBRL"
  },
  "EIDPARRY": {
-  "fetched_at": "2026-12-16T07:11:03+00:00",
+  "fetched_at": "2026-12-16T22:21:27+00:00",
   "filings": [
    {
     "dii": 20.54,
@@ -31080,7 +31080,7 @@
   "source": "NSE XBRL"
  },
  "EIHOTEL": {
-  "fetched_at": "2026-12-16T07:11:05+00:00",
+  "fetched_at": "2026-12-16T22:21:29+00:00",
   "filings": [
    {
     "dii": 12.5,
@@ -31308,7 +31308,7 @@
   "source": "NSE XBRL"
  },
  "ELECON": {
-  "fetched_at": "2026-12-16T07:11:07+00:00",
+  "fetched_at": "2026-12-16T22:21:31+00:00",
   "filings": [
    {
     "dii": 7.08,
@@ -31496,7 +31496,7 @@
   "source": "NSE XBRL"
  },
  "ELGIEQUIP": {
-  "fetched_at": "2026-12-16T07:11:09+00:00",
+  "fetched_at": "2026-12-16T22:21:33+00:00",
   "filings": [
    {
     "dii": 11.47,
@@ -31668,7 +31668,7 @@
   "source": "NSE XBRL"
  },
  "EMAMILTD": {
-  "fetched_at": "2026-12-16T07:11:10+00:00",
+  "fetched_at": "2026-12-16T22:21:35+00:00",
   "filings": [
    {
     "dii": 23.58,
@@ -31896,7 +31896,7 @@
   "source": "NSE XBRL"
  },
  "EMCURE": {
-  "fetched_at": "2026-12-16T07:11:14+00:00",
+  "fetched_at": "2026-12-16T22:21:39+00:00",
   "filings": [
    {
     "dii": 8.49,
@@ -32140,7 +32140,7 @@
   "source": "NSE XBRL"
  },
  "EMMVEE": {
-  "fetched_at": "2026-12-16T07:11:17+00:00",
+  "fetched_at": "2026-12-16T22:21:41+00:00",
   "filings": [
    {
     "dii": 9.81,
@@ -32280,7 +32280,7 @@
   "source": "NSE XBRL"
  },
  "ENDURANCE": {
-  "fetched_at": "2026-12-16T07:11:19+00:00",
+  "fetched_at": "2026-12-16T22:21:43+00:00",
   "filings": [
    {
     "dii": 10.48,
@@ -32444,7 +32444,7 @@
   "source": "NSE XBRL"
  },
  "ENGINERSIN": {
-  "fetched_at": "2026-12-16T07:11:20+00:00",
+  "fetched_at": "2026-12-16T22:21:45+00:00",
   "filings": [
    {
     "dii": 16.61,
@@ -32544,7 +32544,7 @@
   "source": "NSE XBRL"
  },
  "ENRIN": {
-  "fetched_at": "2026-12-16T07:11:22+00:00",
+  "fetched_at": "2026-12-16T22:21:47+00:00",
   "filings": [
    {
     "dii": 6.43,
@@ -32880,7 +32880,7 @@
   "source": "NSE XBRL"
  },
  "ESCORTS": {
-  "fetched_at": "2026-12-16T07:11:25+00:00",
+  "fetched_at": "2026-12-16T22:21:49+00:00",
   "filings": [
    {
     "dii": 10.0,
@@ -33060,7 +33060,7 @@
   "source": "NSE XBRL"
  },
  "ETERNAL": {
-  "fetched_at": "2026-12-16T07:11:26+00:00",
+  "fetched_at": "2026-12-16T22:21:51+00:00",
   "filings": [
    {
     "dii": 36.22,
@@ -33384,7 +33384,7 @@
   "source": "NSE XBRL"
  },
  "EXIDEIND": {
-  "fetched_at": "2026-12-16T07:11:29+00:00",
+  "fetched_at": "2026-12-16T22:21:53+00:00",
   "filings": [
    {
     "dii": 17.57,
@@ -33524,7 +33524,7 @@
   "source": "NSE XBRL"
  },
  "FACT": {
-  "fetched_at": "2026-12-16T07:11:31+00:00",
+  "fetched_at": "2026-12-16T22:21:55+00:00",
   "filings": [
    {
     "dii": 0.06,
@@ -33584,7 +33584,7 @@
   "source": "NSE XBRL"
  },
  "FCL": {
-  "fetched_at": "2026-12-16T07:22:58+00:00",
+  "fetched_at": "2026-12-16T22:33:23+00:00",
   "filings": [
    {
     "dii": 1.64,
@@ -33708,7 +33708,7 @@
   "source": "NSE XBRL"
  },
  "FEDERALBNK": {
-  "fetched_at": "2026-12-16T07:11:32+00:00",
+  "fetched_at": "2026-12-16T22:21:57+00:00",
   "filings": [
    {
     "dii": 49.28,
@@ -34088,7 +34088,7 @@
   "source": "NSE XBRL"
  },
  "FINCABLES": {
-  "fetched_at": "2026-12-16T07:11:34+00:00",
+  "fetched_at": "2026-12-16T22:21:59+00:00",
   "filings": [
    {
     "dii": 16.93,
@@ -34324,7 +34324,7 @@
   "source": "NSE XBRL"
  },
  "FIRSTCRY": {
-  "fetched_at": "2026-12-16T07:11:36+00:00",
+  "fetched_at": "2026-12-16T22:22:01+00:00",
   "filings": [
    {
     "dii": 22.07,
@@ -34600,7 +34600,7 @@
   "source": "NSE XBRL"
  },
  "FIVESTAR": {
-  "fetched_at": "2026-12-16T07:11:38+00:00",
+  "fetched_at": "2026-12-16T22:22:03+00:00",
   "filings": [
    {
     "dii": 23.54,
@@ -34916,7 +34916,7 @@
   "source": "NSE XBRL"
  },
  "FLUOROCHEM": {
-  "fetched_at": "2026-12-16T07:11:40+00:00",
+  "fetched_at": "2026-12-16T22:22:05+00:00",
   "filings": [
    {
     "dii": 13.32,
@@ -35072,7 +35072,7 @@
   "source": "NSE XBRL"
  },
  "FORCEMOT": {
-  "fetched_at": "2026-12-16T07:11:43+00:00",
+  "fetched_at": "2026-12-16T22:22:07+00:00",
   "filings": [
    {
     "dii": 2.49,
@@ -35172,7 +35172,7 @@
   "source": "NSE XBRL"
  },
  "FORTIS": {
-  "fetched_at": "2026-12-16T07:11:45+00:00",
+  "fetched_at": "2026-12-16T22:22:09+00:00",
   "filings": [
    {
     "dii": 34.46,
@@ -35464,7 +35464,7 @@
   "source": "NSE XBRL"
  },
  "FRACTAL": {
-  "fetched_at": "2026-12-16T07:11:46+00:00",
+  "fetched_at": "2026-12-16T22:22:11+00:00",
   "filings": [
    {
     "dii": 13.29,
@@ -35652,7 +35652,7 @@
   "source": "NSE XBRL"
  },
  "FSL": {
-  "fetched_at": "2026-12-16T07:11:48+00:00",
+  "fetched_at": "2026-12-16T22:22:13+00:00",
   "filings": [
    {
     "dii": 26.84,
@@ -35808,7 +35808,7 @@
   "source": "NSE XBRL"
  },
  "GABRIEL": {
-  "fetched_at": "2026-12-16T07:11:50+00:00",
+  "fetched_at": "2026-12-16T22:22:15+00:00",
   "filings": [
    {
     "dii": 12.06,
@@ -35924,7 +35924,7 @@
   "source": "NSE XBRL"
  },
  "GAIL": {
-  "fetched_at": "2026-12-16T07:11:52+00:00",
+  "fetched_at": "2026-12-16T22:22:17+00:00",
   "filings": [
    {
     "dii": 17.98,
@@ -36064,7 +36064,7 @@
   "source": "NSE XBRL"
  },
  "GALLANTT": {
-  "fetched_at": "2026-12-16T07:11:55+00:00",
+  "fetched_at": "2026-12-16T22:22:19+00:00",
   "filings": [
    {
     "dii": 0.09,
@@ -36212,7 +36212,7 @@
   "source": "NSE XBRL"
  },
  "GESHIP": {
-  "fetched_at": "2026-12-16T07:11:57+00:00",
+  "fetched_at": "2026-12-16T22:22:21+00:00",
   "filings": [
    {
     "dii": 11.62,
@@ -36424,7 +36424,7 @@
   "source": "NSE XBRL"
  },
  "GICRE": {
-  "fetched_at": "2026-12-16T07:11:58+00:00",
+  "fetched_at": "2026-12-16T22:22:23+00:00",
   "filings": [
    {
     "dii": 17.71,
@@ -36508,7 +36508,7 @@
   "source": "NSE XBRL"
  },
  "GILLETTE": {
-  "fetched_at": "2026-12-16T07:12:01+00:00",
+  "fetched_at": "2026-12-16T22:22:25+00:00",
   "filings": [
    {
     "dii": 8.76,
@@ -36648,7 +36648,7 @@
   "source": "NSE XBRL"
  },
  "GLAND": {
-  "fetched_at": "2026-12-16T07:12:02+00:00",
+  "fetched_at": "2026-12-16T22:22:27+00:00",
   "filings": [
    {
     "dii": 33.21,
@@ -36852,7 +36852,7 @@
   "source": "NSE XBRL"
  },
  "GLAXO": {
-  "fetched_at": "2026-12-16T07:12:04+00:00",
+  "fetched_at": "2026-12-16T22:22:29+00:00",
   "filings": [
    {
     "dii": 8.48,
@@ -36968,7 +36968,7 @@
   "source": "NSE XBRL"
  },
  "GLENMARK": {
-  "fetched_at": "2026-12-16T07:12:07+00:00",
+  "fetched_at": "2026-12-16T22:22:31+00:00",
   "filings": [
    {
     "dii": 17.64,
@@ -37100,7 +37100,7 @@
   "source": "NSE XBRL"
  },
  "GMDCLTD": {
-  "fetched_at": "2026-12-16T07:12:08+00:00",
+  "fetched_at": "2026-12-16T22:22:33+00:00",
   "filings": [
    {
     "dii": 0.59,
@@ -37144,7 +37144,7 @@
   "source": "NSE XBRL"
  },
  "GMRAIRPORT": {
-  "fetched_at": "2026-12-16T07:12:10+00:00",
+  "fetched_at": "2026-12-16T22:22:35+00:00",
   "filings": [
    {
     "dii": 4.8,
@@ -37340,7 +37340,7 @@
   "source": "NSE XBRL"
  },
  "GODFRYPHLP": {
-  "fetched_at": "2026-12-16T07:12:12+00:00",
+  "fetched_at": "2026-12-16T22:22:37+00:00",
   "filings": [
    {
     "dii": 3.5,
@@ -37620,7 +37620,7 @@
   "source": "NSE XBRL"
  },
  "GODREJCP": {
-  "fetched_at": "2026-12-16T07:12:14+00:00",
+  "fetched_at": "2026-12-16T22:22:39+00:00",
   "filings": [
    {
     "dii": 20.72,
@@ -37792,7 +37792,7 @@
   "source": "NSE XBRL"
  },
  "GODREJIND": {
-  "fetched_at": "2026-12-16T07:12:17+00:00",
+  "fetched_at": "2026-12-16T22:22:41+00:00",
   "filings": [
    {
     "dii": 3.69,
@@ -38140,7 +38140,7 @@
   "source": "NSE XBRL"
  },
  "GODREJPROP": {
-  "fetched_at": "2026-12-16T07:12:18+00:00",
+  "fetched_at": "2026-12-16T22:22:43+00:00",
   "filings": [
    {
     "dii": 9.71,
@@ -38312,7 +38312,7 @@
   "source": "NSE XBRL"
  },
  "GPIL": {
-  "fetched_at": "2026-12-16T07:12:20+00:00",
+  "fetched_at": "2026-12-16T22:22:45+00:00",
   "filings": [
    {
     "dii": 4.36,
@@ -38668,7 +38668,7 @@
   "source": "NSE XBRL"
  },
  "GRANULES": {
-  "fetched_at": "2026-12-16T07:12:22+00:00",
+  "fetched_at": "2026-12-16T22:22:47+00:00",
   "filings": [
    {
     "dii": 15.33,
@@ -38856,7 +38856,7 @@
   "source": "NSE XBRL"
  },
  "GRAPHITE": {
-  "fetched_at": "2026-12-16T07:12:25+00:00",
+  "fetched_at": "2026-12-16T22:22:49+00:00",
   "filings": [
    {
     "dii": 9.67,
@@ -38948,7 +38948,7 @@
   "source": "NSE XBRL"
  },
  "GRASIM": {
-  "fetched_at": "2026-12-16T07:12:26+00:00",
+  "fetched_at": "2026-12-16T22:22:51+00:00",
   "filings": [
    {
     "dii": 15.25,
@@ -39176,7 +39176,7 @@
   "source": "NSE XBRL"
  },
  "GRAVITA": {
-  "fetched_at": "2026-12-16T07:12:29+00:00",
+  "fetched_at": "2026-12-16T22:22:53+00:00",
   "filings": [
    {
     "dii": 4.9,
@@ -39308,7 +39308,7 @@
   "source": "NSE XBRL"
  },
  "GROWW": {
-  "fetched_at": "2026-12-16T07:12:31+00:00",
+  "fetched_at": "2026-12-16T22:22:55+00:00",
   "filings": [
    {
     "dii": 12.73,
@@ -39592,7 +39592,7 @@
   "source": "NSE XBRL"
  },
  "GRSE": {
-  "fetched_at": "2026-12-16T07:12:32+00:00",
+  "fetched_at": "2026-12-16T22:22:57+00:00",
   "filings": [
    {
     "dii": 2.0,
@@ -39636,7 +39636,7 @@
   "source": "NSE XBRL"
  },
  "GVT&D": {
-  "fetched_at": "2026-12-16T07:12:35+00:00",
+  "fetched_at": "2026-12-16T22:22:59+00:00",
   "filings": [
    {
     "dii": 22.17,
@@ -39760,7 +39760,7 @@
   "source": "NSE XBRL"
  },
  "HAL": {
-  "fetched_at": "2026-12-16T07:12:37+00:00",
+  "fetched_at": "2026-12-16T22:23:01+00:00",
   "filings": [
    {
     "dii": 12.56,
@@ -39836,7 +39836,7 @@
   "source": "NSE XBRL"
  },
  "HAVELLS": {
-  "fetched_at": "2026-12-16T07:12:38+00:00",
+  "fetched_at": "2026-12-16T22:23:03+00:00",
   "filings": [
    {
     "dii": 19.86,
@@ -39992,7 +39992,7 @@
   "source": "NSE XBRL"
  },
  "HBLENGINE": {
-  "fetched_at": "2026-12-16T07:12:40+00:00",
+  "fetched_at": "2026-12-16T22:23:05+00:00",
   "filings": [
    {
     "dii": 1.64,
@@ -40068,7 +40068,7 @@
   "source": "NSE XBRL"
  },
  "HCLTECH": {
-  "fetched_at": "2026-12-16T07:12:42+00:00",
+  "fetched_at": "2026-12-16T22:23:07+00:00",
   "filings": [
    {
     "dii": 18.94,
@@ -40232,7 +40232,7 @@
   "source": "NSE XBRL"
  },
  "HDBFS": {
-  "fetched_at": "2026-12-16T07:12:45+00:00",
+  "fetched_at": "2026-12-16T22:23:09+00:00",
   "filings": [
    {
     "dii": 11.95,
@@ -40340,7 +40340,7 @@
   "source": "NSE XBRL"
  },
  "HDFCAMC": {
-  "fetched_at": "2026-12-16T07:12:46+00:00",
+  "fetched_at": "2026-12-16T22:23:11+00:00",
   "filings": [
    {
     "dii": 14.57,
@@ -40496,7 +40496,7 @@
   "source": "NSE XBRL"
  },
  "HDFCBANK": {
-  "fetched_at": "2026-12-16T07:12:48+00:00",
+  "fetched_at": "2026-12-16T22:23:13+00:00",
   "filings": [
    {
     "dii": 43.63,
@@ -40748,7 +40748,7 @@
   "source": "NSE XBRL"
  },
  "HDFCLIFE": {
-  "fetched_at": "2026-12-16T07:12:50+00:00",
+  "fetched_at": "2026-12-16T22:23:15+00:00",
   "filings": [
    {
     "dii": 20.54,
@@ -41060,7 +41060,7 @@
   "source": "NSE XBRL"
  },
  "HEGAM": {
-  "fetched_at": "2026-12-16T07:12:53+00:00",
+  "fetched_at": "2026-12-16T22:23:17+00:00",
   "filings": [
    {
     "dii": 12.96,
@@ -41329,7 +41329,7 @@
   "source": "NSE XBRL"
  },
  "HEROMOTOCO": {
-  "fetched_at": "2026-12-16T07:12:55+00:00",
+  "fetched_at": "2026-12-16T22:23:19+00:00",
   "filings": [
    {
     "dii": 23.94,
@@ -41509,7 +41509,7 @@
   "source": "NSE XBRL"
  },
  "HEXT": {
-  "fetched_at": "2026-12-16T07:12:57+00:00",
+  "fetched_at": "2026-12-16T22:23:21+00:00",
   "filings": [
    {
     "dii": 16.16,
@@ -41649,7 +41649,7 @@
   "source": "NSE XBRL"
  },
  "HFCL": {
-  "fetched_at": "2026-12-16T07:12:59+00:00",
+  "fetched_at": "2026-12-16T22:23:23+00:00",
   "filings": [
    {
     "dii": 10.38,
@@ -41805,7 +41805,7 @@
   "source": "NSE XBRL"
  },
  "HIMATSEIDE": {
-  "fetched_at": "2026-12-16T07:23:00+00:00",
+  "fetched_at": "2026-12-16T22:33:25+00:00",
   "filings": [
    {
     "dii": 0.06,
@@ -42025,7 +42025,7 @@
   "source": "NSE XBRL"
  },
  "HINDALCO": {
-  "fetched_at": "2026-12-16T07:13:00+00:00",
+  "fetched_at": "2026-12-16T22:23:25+00:00",
   "filings": [
    {
     "dii": 20.97,
@@ -42229,7 +42229,7 @@
   "source": "NSE XBRL"
  },
  "HINDCOPPER": {
-  "fetched_at": "2026-12-16T07:13:02+00:00",
+  "fetched_at": "2026-12-16T22:23:27+00:00",
   "filings": [
    {
     "dii": 5.01,
@@ -42289,7 +42289,7 @@
   "source": "NSE XBRL"
  },
  "HINDPETRO": {
-  "fetched_at": "2026-12-16T07:13:04+00:00",
+  "fetched_at": "2026-12-16T22:23:29+00:00",
   "filings": [
    {
     "dii": 22.11,
@@ -42405,7 +42405,7 @@
   "source": "NSE XBRL"
  },
  "HINDUNILVR": {
-  "fetched_at": "2026-12-16T07:13:07+00:00",
+  "fetched_at": "2026-12-16T22:23:31+00:00",
   "filings": [
    {
     "dii": 17.13,
@@ -42585,7 +42585,7 @@
   "source": "NSE XBRL"
  },
  "HINDZINC": {
-  "fetched_at": "2026-12-16T07:13:08+00:00",
+  "fetched_at": "2026-12-16T22:23:33+00:00",
   "filings": [
    {
     "dii": 4.85,
@@ -42661,7 +42661,7 @@
   "source": "NSE XBRL"
  },
  "HOMEFIRST": {
-  "fetched_at": "2026-12-16T07:13:10+00:00",
+  "fetched_at": "2026-12-16T22:23:35+00:00",
   "filings": [
    {
     "dii": 32.94,
@@ -43057,7 +43057,7 @@
   "source": "NSE XBRL"
  },
  "HONASA": {
-  "fetched_at": "2026-12-16T07:13:13+00:00",
+  "fetched_at": "2026-12-16T22:23:37+00:00",
   "filings": [
    {
     "dii": 23.37,
@@ -43301,7 +43301,7 @@
   "source": "NSE XBRL"
  },
  "HONAUT": {
-  "fetched_at": "2026-12-16T07:13:14+00:00",
+  "fetched_at": "2026-12-16T22:23:39+00:00",
   "filings": [
    {
     "dii": 11.49,
@@ -43385,7 +43385,7 @@
   "source": "NSE XBRL"
  },
  "HSCL": {
-  "fetched_at": "2026-12-16T07:13:16+00:00",
+  "fetched_at": "2026-12-16T22:23:41+00:00",
   "filings": [
    {
     "dii": 2.85,
@@ -43549,7 +43549,7 @@
   "source": "NSE XBRL"
  },
  "HUDCO": {
-  "fetched_at": "2026-12-16T07:13:18+00:00",
+  "fetched_at": "2026-12-16T22:23:43+00:00",
   "filings": [
    {
     "dii": 9.51,
@@ -43617,7 +43617,7 @@
   "source": "NSE XBRL"
  },
  "HYUNDAI": {
-  "fetched_at": "2026-12-16T07:13:21+00:00",
+  "fetched_at": "2026-12-16T22:23:45+00:00",
   "filings": [
    {
     "dii": 11.9,
@@ -43709,7 +43709,7 @@
   "source": "NSE XBRL"
  },
  "ICICIAMC": {
-  "fetched_at": "2026-12-16T07:13:23+00:00",
+  "fetched_at": "2026-12-16T22:23:47+00:00",
   "filings": [
    {
     "dii": 8.42,
@@ -43777,7 +43777,7 @@
   "source": "NSE XBRL"
  },
  "ICICIBANK": {
-  "fetched_at": "2026-12-16T07:13:24+00:00",
+  "fetched_at": "2026-12-16T22:23:49+00:00",
   "filings": [
    {
     "dii": 41.78,
@@ -44061,7 +44061,7 @@
   "source": "NSE XBRL"
  },
  "ICICIGI": {
-  "fetched_at": "2026-12-16T07:13:26+00:00",
+  "fetched_at": "2026-12-16T22:23:51+00:00",
   "filings": [
    {
     "dii": 23.93,
@@ -44249,7 +44249,7 @@
   "source": "NSE XBRL"
  },
  "ICICILIFE": {
-  "fetched_at": "2026-12-16T07:13:28+00:00",
+  "fetched_at": "2026-12-16T22:23:53+00:00",
   "filings": [
    {
     "dii": 10.76,
@@ -44561,7 +44561,7 @@
   "source": "NSE XBRL"
  },
  "IDBI": {
-  "fetched_at": "2026-12-16T07:13:31+00:00",
+  "fetched_at": "2026-12-16T22:23:55+00:00",
   "filings": [
    {
     "dii": 0.2,
@@ -44621,7 +44621,7 @@
   "source": "NSE XBRL"
  },
  "IDEA": {
-  "fetched_at": "2026-12-16T07:13:33+00:00",
+  "fetched_at": "2026-12-16T22:23:57+00:00",
   "filings": [
    {
     "dii": 6.65,
@@ -44809,7 +44809,7 @@
   "source": "NSE XBRL"
  },
  "IDFCFIRSTB": {
-  "fetched_at": "2026-12-16T07:13:34+00:00",
+  "fetched_at": "2026-12-16T22:23:59+00:00",
   "filings": [
    {
     "dii": 25.42,
@@ -45005,7 +45005,7 @@
   "source": "NSE XBRL"
  },
  "IEX": {
-  "fetched_at": "2026-12-16T07:13:37+00:00",
+  "fetched_at": "2026-12-16T22:24:01+00:00",
   "filings": [
    {
     "dii": 31.79,
@@ -45169,7 +45169,7 @@
   "source": "NSE XBRL"
  },
  "IFCI": {
-  "fetched_at": "2026-12-16T07:13:39+00:00",
+  "fetched_at": "2026-12-16T22:24:03+00:00",
   "filings": [
    {
     "dii": 1.66,
@@ -45229,7 +45229,7 @@
   "source": "NSE XBRL"
  },
  "IGIL": {
-  "fetched_at": "2026-12-16T07:13:41+00:00",
+  "fetched_at": "2026-12-16T22:24:05+00:00",
   "filings": [
    {
     "dii": 5.47,
@@ -45329,7 +45329,7 @@
   "source": "NSE XBRL"
  },
  "IGL": {
-  "fetched_at": "2026-12-16T07:13:42+00:00",
+  "fetched_at": "2026-12-16T22:24:07+00:00",
   "filings": [
    {
     "dii": 30.08,
@@ -45501,7 +45501,7 @@
   "source": "NSE XBRL"
  },
  "IIFL": {
-  "fetched_at": "2026-12-16T07:13:45+00:00",
+  "fetched_at": "2026-12-16T22:24:09+00:00",
   "filings": [
    {
     "dii": 7.85,
@@ -45729,7 +45729,7 @@
   "source": "NSE XBRL"
  },
  "IKS": {
-  "fetched_at": "2026-12-16T07:13:46+00:00",
+  "fetched_at": "2026-12-16T22:24:11+00:00",
   "filings": [
    {
     "dii": 7.56,
@@ -46225,7 +46225,7 @@
   "source": "NSE XBRL"
  },
  "INDHOTEL": {
-  "fetched_at": "2026-12-16T07:13:49+00:00",
+  "fetched_at": "2026-12-16T22:24:13+00:00",
   "filings": [
    {
     "dii": 24.45,
@@ -46413,7 +46413,7 @@
   "source": "NSE XBRL"
  },
  "INDIACEM": {
-  "fetched_at": "2026-12-16T07:13:50+00:00",
+  "fetched_at": "2026-12-16T22:24:15+00:00",
   "filings": [
    {
     "dii": 12.43,
@@ -46505,7 +46505,7 @@
   "source": "NSE XBRL"
  },
  "INDIAMART": {
-  "fetched_at": "2026-12-16T07:13:53+00:00",
+  "fetched_at": "2026-12-16T22:24:17+00:00",
   "filings": [
    {
     "dii": 9.62,
@@ -46629,7 +46629,7 @@
   "source": "NSE XBRL"
  },
  "INDIANB": {
-  "fetched_at": "2026-12-16T07:13:54+00:00",
+  "fetched_at": "2026-12-16T22:24:19+00:00",
   "filings": [
    {
     "dii": 16.77,
@@ -46737,7 +46737,7 @@
   "source": "NSE XBRL"
  },
  "INDIGO": {
-  "fetched_at": "2026-12-16T07:13:56+00:00",
+  "fetched_at": "2026-12-16T22:24:21+00:00",
   "filings": [
    {
     "dii": 33.31,
@@ -47005,7 +47005,7 @@
   "source": "NSE XBRL"
  },
  "INDUSINDBK": {
-  "fetched_at": "2026-12-16T07:13:59+00:00",
+  "fetched_at": "2026-12-16T22:24:23+00:00",
   "filings": [
    {
     "dii": 41.29,
@@ -47273,7 +47273,7 @@
   "source": "NSE XBRL"
  },
  "INDUSTOWER": {
-  "fetched_at": "2026-12-16T07:14:00+00:00",
+  "fetched_at": "2026-12-16T22:24:25+00:00",
   "filings": [
    {
     "dii": 22.97,
@@ -47437,7 +47437,7 @@
   "source": "NSE XBRL"
  },
  "INFY": {
-  "fetched_at": "2026-12-16T07:14:03+00:00",
+  "fetched_at": "2026-12-16T22:24:27+00:00",
   "filings": [
    {
     "dii": 42.85,
@@ -47721,7 +47721,7 @@
   "source": "NSE XBRL"
  },
  "INOXINDIA": {
-  "fetched_at": "2026-12-16T07:14:04+00:00",
+  "fetched_at": "2026-12-16T22:24:29+00:00",
   "filings": [
    {
     "dii": 7.44,
@@ -47853,7 +47853,7 @@
   "source": "NSE XBRL"
  },
  "INOXWIND": {
-  "fetched_at": "2026-12-16T07:14:07+00:00",
+  "fetched_at": "2026-12-16T22:24:31+00:00",
   "filings": [
    {
     "dii": 9.8,
@@ -48057,7 +48057,7 @@
   "source": "NSE XBRL"
  },
  "INTELLECT": {
-  "fetched_at": "2026-12-16T07:14:09+00:00",
+  "fetched_at": "2026-12-16T22:24:33+00:00",
   "filings": [
    {
     "dii": 7.54,
@@ -48237,7 +48237,7 @@
   "source": "NSE XBRL"
  },
  "IOB": {
-  "fetched_at": "2026-12-16T07:14:11+00:00",
+  "fetched_at": "2026-12-16T22:24:35+00:00",
   "filings": [
    {
     "dii": 4.29,
@@ -48297,7 +48297,7 @@
   "source": "NSE XBRL"
  },
  "IOC": {
-  "fetched_at": "2026-12-16T07:14:13+00:00",
+  "fetched_at": "2026-12-16T22:24:37+00:00",
   "filings": [
    {
     "dii": 10.05,
@@ -48413,7 +48413,7 @@
   "source": "NSE XBRL"
  },
  "IPCALAB": {
-  "fetched_at": "2026-12-16T07:14:15+00:00",
+  "fetched_at": "2026-12-16T22:24:39+00:00",
   "filings": [
    {
     "dii": 36.59,
@@ -48689,7 +48689,7 @@
   "source": "NSE XBRL"
  },
  "IRB": {
-  "fetched_at": "2026-12-16T07:14:16+00:00",
+  "fetched_at": "2026-12-16T22:24:41+00:00",
   "filings": [
    {
     "dii": 10.18,
@@ -48813,7 +48813,7 @@
   "source": "NSE XBRL"
  },
  "IRCON": {
-  "fetched_at": "2026-12-16T07:14:18+00:00",
+  "fetched_at": "2026-12-16T22:24:43+00:00",
   "filings": [
    {
     "dii": 1.81,
@@ -48857,7 +48857,7 @@
   "source": "NSE XBRL"
  },
  "IRCTC": {
-  "fetched_at": "2026-12-16T07:14:20+00:00",
+  "fetched_at": "2026-12-16T22:24:45+00:00",
   "filings": [
    {
     "dii": 14.56,
@@ -48933,7 +48933,7 @@
   "source": "NSE XBRL"
  },
  "IREDA": {
-  "fetched_at": "2026-12-16T07:14:22+00:00",
+  "fetched_at": "2026-12-16T22:24:47+00:00",
   "filings": [
    {
     "dii": 2.53,
@@ -48993,7 +48993,7 @@
   "source": "NSE XBRL"
  },
  "IRFC": {
-  "fetched_at": "2026-12-16T07:14:24+00:00",
+  "fetched_at": "2026-12-16T22:24:49+00:00",
   "filings": [
    {
     "dii": 3.97,
@@ -49053,7 +49053,7 @@
   "source": "NSE XBRL"
  },
  "ITC": {
-  "fetched_at": "2026-12-16T07:14:26+00:00",
+  "fetched_at": "2026-12-16T22:24:51+00:00",
   "filings": [
    {
     "dii": 49.82,
@@ -49329,7 +49329,7 @@
   "source": "NSE XBRL"
  },
  "ITCHOTELS": {
-  "fetched_at": "2026-12-16T07:14:28+00:00",
+  "fetched_at": "2026-12-16T22:24:53+00:00",
   "filings": [
    {
     "dii": 23.55,
@@ -49469,7 +49469,7 @@
   "source": "NSE XBRL"
  },
  "ITI": {
-  "fetched_at": "2026-12-16T07:14:30+00:00",
+  "fetched_at": "2026-12-16T22:24:55+00:00",
   "filings": [
    {
     "dii": 0.07,
@@ -49529,7 +49529,7 @@
   "source": "NSE XBRL"
  },
  "J&KBANK": {
-  "fetched_at": "2026-12-16T07:14:32+00:00",
+  "fetched_at": "2026-12-16T22:24:57+00:00",
   "filings": [
    {
     "dii": 7.42,
@@ -49677,7 +49677,7 @@
   "source": "NSE XBRL"
  },
  "JAINREC": {
-  "fetched_at": "2026-12-16T07:14:35+00:00",
+  "fetched_at": "2026-12-16T22:24:59+00:00",
   "filings": [
    {
     "dii": 9.6,
@@ -49801,7 +49801,7 @@
   "source": "NSE XBRL"
  },
  "JBMA": {
-  "fetched_at": "2026-12-16T07:14:37+00:00",
+  "fetched_at": "2026-12-16T22:25:01+00:00",
   "filings": [
    {
     "dii": 0.13,
@@ -50005,7 +50005,7 @@
   "source": "NSE XBRL"
  },
  "JINDALSAW": {
-  "fetched_at": "2026-12-16T07:14:38+00:00",
+  "fetched_at": "2026-12-16T22:25:03+00:00",
   "filings": [
    {
     "dii": 10.89,
@@ -50249,7 +50249,7 @@
   "source": "NSE XBRL"
  },
  "JINDALSTEL": {
-  "fetched_at": "2026-12-16T07:14:41+00:00",
+  "fetched_at": "2026-12-16T22:25:05+00:00",
   "filings": [
    {
     "dii": 19.7,
@@ -50493,7 +50493,7 @@
   "source": "NSE XBRL"
  },
  "JIOFIN": {
-  "fetched_at": "2026-12-16T07:14:42+00:00",
+  "fetched_at": "2026-12-16T22:25:07+00:00",
   "filings": [
    {
     "dii": 13.39,
@@ -50681,7 +50681,7 @@
   "source": "NSE XBRL"
  },
  "JKCEMENT": {
-  "fetched_at": "2026-12-16T07:14:44+00:00",
+  "fetched_at": "2026-12-16T22:25:09+00:00",
   "filings": [
    {
     "dii": 22.33,
@@ -50973,7 +50973,7 @@
   "source": "NSE XBRL"
  },
  "JKTYRE": {
-  "fetched_at": "2026-12-16T07:14:46+00:00",
+  "fetched_at": "2026-12-16T22:25:11+00:00",
   "filings": [
    {
     "dii": 8.32,
@@ -51145,7 +51145,7 @@
   "source": "NSE XBRL"
  },
  "JMFINANCIL": {
-  "fetched_at": "2026-12-16T07:14:48+00:00",
+  "fetched_at": "2026-12-16T22:25:13+00:00",
   "filings": [
    {
     "dii": 5.07,
@@ -51397,7 +51397,7 @@
   "source": "NSE XBRL"
  },
  "JPPOWER": {
-  "fetched_at": "2026-12-16T07:14:51+00:00",
+  "fetched_at": "2026-12-16T22:25:15+00:00",
   "filings": [
    {
     "dii": 10.49,
@@ -51513,7 +51513,7 @@
   "source": "NSE XBRL"
  },
  "JSL": {
-  "fetched_at": "2026-12-16T07:14:53+00:00",
+  "fetched_at": "2026-12-16T22:25:17+00:00",
   "filings": [
    {
     "dii": 7.74,
@@ -51797,7 +51797,7 @@
   "source": "NSE XBRL"
  },
  "JSWCEMENT": {
-  "fetched_at": "2026-12-16T07:14:55+00:00",
+  "fetched_at": "2026-12-16T22:25:19+00:00",
   "filings": [
    {
     "dii": 12.28,
@@ -52125,7 +52125,7 @@
   "source": "NSE XBRL"
  },
  "JSWENERGY": {
-  "fetched_at": "2026-12-16T07:14:56+00:00",
+  "fetched_at": "2026-12-16T22:25:21+00:00",
   "filings": [
    {
     "dii": 16.71,
@@ -52329,7 +52329,7 @@
   "source": "NSE XBRL"
  },
  "JSWINFRA": {
-  "fetched_at": "2026-12-16T07:14:59+00:00",
+  "fetched_at": "2026-12-16T22:25:23+00:00",
   "filings": [
    {
     "dii": 8.51,
@@ -52477,7 +52477,7 @@
   "source": "NSE XBRL"
  },
  "JSWSTEEL": {
-  "fetched_at": "2026-12-16T07:15:00+00:00",
+  "fetched_at": "2026-12-16T22:25:25+00:00",
   "filings": [
    {
     "dii": 11.34,
@@ -52769,7 +52769,7 @@
   "source": "NSE XBRL"
  },
  "JUBLFOOD": {
-  "fetched_at": "2026-12-16T07:15:03+00:00",
+  "fetched_at": "2026-12-16T22:25:27+00:00",
   "filings": [
    {
     "dii": 40.34,
@@ -52989,7 +52989,7 @@
   "source": "NSE XBRL"
  },
  "JUBLINGREA": {
-  "fetched_at": "2026-12-16T07:15:05+00:00",
+  "fetched_at": "2026-12-16T22:25:29+00:00",
   "filings": [
    {
     "dii": 25.17,
@@ -53241,7 +53241,7 @@
   "source": "NSE XBRL"
  },
  "JUBLPHARMA": {
-  "fetched_at": "2026-12-16T07:23:36+00:00",
+  "fetched_at": "2026-12-16T22:34:01+00:00",
   "filings": [
    {
     "dii": 13.02,
@@ -53509,7 +53509,7 @@
   "source": "NSE XBRL"
  },
  "JWL": {
-  "fetched_at": "2026-12-16T07:15:06+00:00",
+  "fetched_at": "2026-12-16T22:25:31+00:00",
   "filings": [
    {
     "dii": 0.8,
@@ -53761,7 +53761,7 @@
   "source": "NSE XBRL"
  },
  "JYOTICNC": {
-  "fetched_at": "2026-12-16T07:15:08+00:00",
+  "fetched_at": "2026-12-16T22:25:33+00:00",
   "filings": [
    {
     "dii": 12.86,
@@ -53965,7 +53965,7 @@
   "source": "NSE XBRL"
  },
  "KAJARIACER": {
-  "fetched_at": "2026-12-16T07:15:10+00:00",
+  "fetched_at": "2026-12-16T22:25:35+00:00",
   "filings": [
    {
     "dii": 26.09,
@@ -54225,7 +54225,7 @@
   "source": "NSE XBRL"
  },
  "KALYANKJIL": {
-  "fetched_at": "2026-12-16T07:15:13+00:00",
+  "fetched_at": "2026-12-16T22:25:37+00:00",
   "filings": [
    {
     "dii": 14.41,
@@ -54413,7 +54413,7 @@
   "source": "NSE XBRL"
  },
  "KARURVYSYA": {
-  "fetched_at": "2026-12-16T07:15:14+00:00",
+  "fetched_at": "2026-12-16T22:25:39+00:00",
   "filings": [
    {
     "dii": 42.1,
@@ -54649,7 +54649,7 @@
   "source": "NSE XBRL"
  },
  "KAYNES": {
-  "fetched_at": "2026-12-16T07:15:17+00:00",
+  "fetched_at": "2026-12-16T22:25:41+00:00",
   "filings": [
    {
     "dii": 12.48,
@@ -54757,7 +54757,7 @@
   "source": "NSE XBRL"
  },
  "KCP": {
-  "fetched_at": "2026-12-16T07:23:03+00:00",
+  "fetched_at": "2026-12-16T22:33:27+00:00",
   "filings": [
    {
     "dii": 0.56,
@@ -54937,7 +54937,7 @@
   "source": "NSE XBRL"
  },
  "KEC": {
-  "fetched_at": "2026-12-16T07:15:19+00:00",
+  "fetched_at": "2026-12-16T22:25:43+00:00",
   "filings": [
    {
     "dii": 20.76,
@@ -55173,7 +55173,7 @@
   "source": "NSE XBRL"
  },
  "KEI": {
-  "fetched_at": "2026-12-16T07:15:20+00:00",
+  "fetched_at": "2026-12-16T22:25:45+00:00",
   "filings": [
    {
     "dii": 26.26,
@@ -55465,7 +55465,7 @@
   "source": "NSE XBRL"
  },
  "KFINTECH": {
-  "fetched_at": "2026-12-16T07:15:23+00:00",
+  "fetched_at": "2026-12-16T22:25:47+00:00",
   "filings": [
    {
     "dii": 37.55,
@@ -55709,7 +55709,7 @@
   "source": "NSE XBRL"
  },
  "KIMS": {
-  "fetched_at": "2026-12-16T07:15:24+00:00",
+  "fetched_at": "2026-12-16T22:25:49+00:00",
   "filings": [
    {
     "dii": 33.22,
@@ -56017,7 +56017,7 @@
   "source": "NSE XBRL"
  },
  "KIRLOSBROS": {
-  "fetched_at": "2026-12-16T07:15:27+00:00",
+  "fetched_at": "2026-12-16T22:25:51+00:00",
   "filings": [
    {
     "dii": 10.85,
@@ -56181,7 +56181,7 @@
   "source": "NSE XBRL"
  },
  "KIRLOSENG": {
-  "fetched_at": "2026-12-16T07:15:29+00:00",
+  "fetched_at": "2026-12-16T22:25:53+00:00",
   "filings": [
    {
     "dii": 27.03,
@@ -56473,7 +56473,7 @@
   "source": "NSE XBRL"
  },
  "KOTAKBANK": {
-  "fetched_at": "2026-12-16T07:15:30+00:00",
+  "fetched_at": "2026-12-16T22:25:55+00:00",
   "filings": [
    {
     "dii": 38.54,
@@ -56677,7 +56677,7 @@
   "source": "NSE XBRL"
  },
  "KPIL": {
-  "fetched_at": "2026-12-16T07:15:32+00:00",
+  "fetched_at": "2026-12-16T22:25:57+00:00",
   "filings": [
    {
     "dii": 44.85,
@@ -56929,7 +56929,7 @@
   "source": "NSE XBRL"
  },
  "KPITTECH": {
-  "fetched_at": "2026-12-16T07:15:34+00:00",
+  "fetched_at": "2026-12-16T22:25:59+00:00",
   "filings": [
    {
     "dii": 23.48,
@@ -57101,7 +57101,7 @@
   "source": "NSE XBRL"
  },
  "KPRMILL": {
-  "fetched_at": "2026-12-16T07:15:36+00:00",
+  "fetched_at": "2026-12-16T22:26:01+00:00",
   "filings": [
    {
     "dii": 19.15,
@@ -57241,7 +57241,7 @@
   "source": "NSE XBRL"
  },
  "KSB": {
-  "fetched_at": "2026-12-16T07:15:38+00:00",
+  "fetched_at": "2026-12-16T22:26:03+00:00",
   "filings": [
    {
     "dii": 12.2,
@@ -57397,7 +57397,7 @@
   "source": "NSE XBRL"
  },
  "LALPATHLAB": {
-  "fetched_at": "2026-12-16T07:15:40+00:00",
+  "fetched_at": "2026-12-16T22:26:05+00:00",
   "filings": [
    {
     "dii": 21.58,
@@ -57741,7 +57741,7 @@
   "source": "NSE XBRL"
  },
  "LAURUSLABS": {
-  "fetched_at": "2026-12-16T07:15:42+00:00",
+  "fetched_at": "2026-12-16T22:26:07+00:00",
   "filings": [
    {
     "dii": 11.86,
@@ -57937,7 +57937,7 @@
   "source": "NSE XBRL"
  },
  "LEMONTREE": {
-  "fetched_at": "2026-12-16T07:15:45+00:00",
+  "fetched_at": "2026-12-16T22:26:09+00:00",
   "filings": [
    {
     "dii": 14.8,
@@ -58093,7 +58093,7 @@
   "source": "NSE XBRL"
  },
  "LENSKART": {
-  "fetched_at": "2026-12-16T07:15:47+00:00",
+  "fetched_at": "2026-12-16T22:26:11+00:00",
   "filings": [
    {
     "dii": 26.82,
@@ -58425,7 +58425,7 @@
   "source": "NSE XBRL"
  },
  "LGEINDIA": {
-  "fetched_at": "2026-12-16T07:15:48+00:00",
+  "fetched_at": "2026-12-16T22:26:13+00:00",
   "filings": [
    {
     "dii": 8.79,
@@ -58485,7 +58485,7 @@
   "source": "NSE XBRL"
  },
  "LICHSGFIN": {
-  "fetched_at": "2026-12-16T07:15:50+00:00",
+  "fetched_at": "2026-12-16T22:26:15+00:00",
   "filings": [
    {
     "dii": 21.64,
@@ -58657,7 +58657,7 @@
   "source": "NSE XBRL"
  },
  "LICI": {
-  "fetched_at": "2026-12-16T07:15:53+00:00",
+  "fetched_at": "2026-12-16T22:26:17+00:00",
   "filings": [
    {
     "dii": 6.17,
@@ -58717,7 +58717,7 @@
   "source": "NSE XBRL"
  },
  "LINDEINDIA": {
-  "fetched_at": "2026-12-16T07:15:54+00:00",
+  "fetched_at": "2026-12-16T22:26:19+00:00",
   "filings": [
    {
     "dii": 6.74,
@@ -58817,7 +58817,7 @@
   "source": "NSE XBRL"
  },
  "LLOYDSME": {
-  "fetched_at": "2026-12-16T07:15:57+00:00",
+  "fetched_at": "2026-12-16T22:26:21+00:00",
   "filings": [
    {
     "dii": 2.14,
@@ -59029,7 +59029,7 @@
   "source": "NSE XBRL"
  },
  "LODHA": {
-  "fetched_at": "2026-12-16T07:15:58+00:00",
+  "fetched_at": "2026-12-16T22:26:23+00:00",
   "filings": [
    {
     "dii": 2.55,
@@ -59185,7 +59185,7 @@
   "source": "NSE XBRL"
  },
  "LT": {
-  "fetched_at": "2026-12-16T07:16:01+00:00",
+  "fetched_at": "2026-12-16T22:26:25+00:00",
   "filings": [
    {
     "dii": 42.86,
@@ -59397,7 +59397,7 @@
   "source": "NSE XBRL"
  },
  "LTF": {
-  "fetched_at": "2026-12-16T07:16:02+00:00",
+  "fetched_at": "2026-12-16T22:26:27+00:00",
   "filings": [
    {
     "dii": 15.79,
@@ -59513,7 +59513,7 @@
   "source": "NSE XBRL"
  },
  "LTFOODS": {
-  "fetched_at": "2026-12-16T07:16:04+00:00",
+  "fetched_at": "2026-12-16T22:26:29+00:00",
   "filings": [
    {
     "dii": 11.23,
@@ -59773,7 +59773,7 @@
   "source": "NSE XBRL"
  },
  "LTM": {
-  "fetched_at": "2026-12-16T07:16:07+00:00",
+  "fetched_at": "2026-12-16T22:26:31+00:00",
   "filings": [
    {
     "dii": 16.84,
@@ -59849,7 +59849,7 @@
   "source": "NSE XBRL"
  },
  "LTTS": {
-  "fetched_at": "2026-12-16T07:16:08+00:00",
+  "fetched_at": "2026-12-16T22:26:33+00:00",
   "filings": [
    {
     "dii": 13.76,
@@ -59941,7 +59941,7 @@
   "source": "NSE XBRL"
  },
  "LUPIN": {
-  "fetched_at": "2026-12-16T07:16:11+00:00",
+  "fetched_at": "2026-12-16T22:26:35+00:00",
   "filings": [
    {
     "dii": 23.78,
@@ -60089,7 +60089,7 @@
   "source": "NSE XBRL"
  },
  "M&M": {
-  "fetched_at": "2026-12-16T07:16:13+00:00",
+  "fetched_at": "2026-12-16T22:26:37+00:00",
   "filings": [
    {
     "dii": 34.24,
@@ -60373,7 +60373,7 @@
   "source": "NSE XBRL"
  },
  "M&MFIN": {
-  "fetched_at": "2026-12-16T07:16:15+00:00",
+  "fetched_at": "2026-12-16T22:26:39+00:00",
   "filings": [
    {
     "dii": 31.56,
@@ -60545,7 +60545,7 @@
   "source": "NSE XBRL"
  },
  "MAHABANK": {
-  "fetched_at": "2026-12-16T07:16:17+00:00",
+  "fetched_at": "2026-12-16T22:26:41+00:00",
   "filings": [
    {
     "dii": 13.77,
@@ -60637,7 +60637,7 @@
   "source": "NSE XBRL"
  },
  "MANAPPURAM": {
-  "fetched_at": "2026-12-16T07:16:19+00:00",
+  "fetched_at": "2026-12-16T22:26:43+00:00",
   "filings": [
    {
     "dii": 17.55,
@@ -60718,7 +60718,7 @@
   "source": "NSE XBRL"
  },
  "MANKIND": {
-  "fetched_at": "2026-12-16T07:16:20+00:00",
+  "fetched_at": "2026-12-16T22:26:45+00:00",
   "filings": [
    {
     "dii": 15.56,
@@ -61110,7 +61110,7 @@
   "source": "NSE XBRL"
  },
  "MARICO": {
-  "fetched_at": "2026-12-16T07:16:22+00:00",
+  "fetched_at": "2026-12-16T22:26:47+00:00",
   "filings": [
    {
     "dii": 14.1,
@@ -61362,7 +61362,7 @@
   "source": "NSE XBRL"
  },
  "MARUTI": {
-  "fetched_at": "2026-12-16T07:16:24+00:00",
+  "fetched_at": "2026-12-16T22:26:49+00:00",
   "filings": [
    {
     "dii": 25.41,
@@ -61534,7 +61534,7 @@
   "source": "NSE XBRL"
  },
  "MAXHEALTH": {
-  "fetched_at": "2026-12-16T07:16:27+00:00",
+  "fetched_at": "2026-12-16T22:26:51+00:00",
   "filings": [
    {
     "dii": 31.0,
@@ -61850,7 +61850,7 @@
   "source": "NSE XBRL"
  },
  "MAZDOCK": {
-  "fetched_at": "2026-12-16T07:16:29+00:00",
+  "fetched_at": "2026-12-16T22:26:53+00:00",
   "filings": [
    {
     "dii": 5.09,
@@ -61910,7 +61910,7 @@
   "source": "NSE XBRL"
  },
  "MCX": {
-  "fetched_at": "2026-12-16T07:16:30+00:00",
+  "fetched_at": "2026-12-16T22:26:55+00:00",
   "filings": [
    {
     "dii": null,
@@ -61936,7 +61936,7 @@
   "source": "NSE XBRL"
  },
  "MEDANTA": {
-  "fetched_at": "2026-12-16T07:16:32+00:00",
+  "fetched_at": "2026-12-16T22:26:57+00:00",
   "filings": [
    {
     "dii": 17.01,
@@ -62140,7 +62140,7 @@
   "source": "NSE XBRL"
  },
  "MEESHO": {
-  "fetched_at": "2026-12-16T07:16:34+00:00",
+  "fetched_at": "2026-12-16T22:26:59+00:00",
   "filings": [
    {
     "dii": 13.66,
@@ -62408,7 +62408,7 @@
   "source": "NSE XBRL"
  },
  "MFSL": {
-  "fetched_at": "2026-12-16T07:16:37+00:00",
+  "fetched_at": "2026-12-16T22:27:01+00:00",
   "filings": [
    {
     "dii": 43.7,
@@ -62724,7 +62724,7 @@
   "source": "NSE XBRL"
  },
  "MGL": {
-  "fetched_at": "2026-12-16T07:16:38+00:00",
+  "fetched_at": "2026-12-16T22:27:03+00:00",
   "filings": [
    {
     "dii": 22.26,
@@ -62960,7 +62960,7 @@
   "source": "NSE XBRL"
  },
  "MINDACORP": {
-  "fetched_at": "2026-12-16T07:16:40+00:00",
+  "fetched_at": "2026-12-16T22:27:05+00:00",
   "filings": [
    {
     "dii": 17.91,
@@ -63108,7 +63108,7 @@
   "source": "NSE XBRL"
  },
  "MMTC": {
-  "fetched_at": "2026-12-16T07:16:42+00:00",
+  "fetched_at": "2026-12-16T22:27:07+00:00",
   "filings": [
    {
     "dii": 1.78,
@@ -63168,7 +63168,7 @@
   "source": "NSE XBRL"
  },
  "MOTHERSON": {
-  "fetched_at": "2026-12-16T07:16:45+00:00",
+  "fetched_at": "2026-12-16T22:27:09+00:00",
   "filings": [
    {
     "dii": 20.8,
@@ -63404,7 +63404,7 @@
   "source": "NSE XBRL"
  },
  "MOTILALOFS": {
-  "fetched_at": "2026-12-16T07:16:47+00:00",
+  "fetched_at": "2026-12-16T22:27:11+00:00",
   "filings": [
    {
     "dii": 7.28,
@@ -63656,7 +63656,7 @@
   "source": "NSE XBRL"
  },
  "MPHASIS": {
-  "fetched_at": "2026-12-16T07:16:49+00:00",
+  "fetched_at": "2026-12-16T22:27:13+00:00",
   "filings": [
    {
     "dii": 45.85,
@@ -63924,7 +63924,7 @@
   "source": "NSE XBRL"
  },
  "MRF": {
-  "fetched_at": "2026-12-16T07:16:50+00:00",
+  "fetched_at": "2026-12-16T22:27:15+00:00",
   "filings": [
    {
     "dii": 12.7,
@@ -64136,7 +64136,7 @@
   "source": "NSE XBRL"
  },
  "MRPL": {
-  "fetched_at": "2026-12-16T07:16:52+00:00",
+  "fetched_at": "2026-12-16T22:27:17+00:00",
   "filings": [
    {
     "dii": 0.54,
@@ -64212,7 +64212,7 @@
   "source": "NSE XBRL"
  },
  "MSUMI": {
-  "fetched_at": "2026-12-16T07:16:54+00:00",
+  "fetched_at": "2026-12-16T22:27:19+00:00",
   "filings": [
    {
     "dii": 18.31,
@@ -64376,7 +64376,7 @@
   "source": "NSE XBRL"
  },
  "MTARTECH": {
-  "fetched_at": "2026-12-16T07:16:57+00:00",
+  "fetched_at": "2026-12-16T22:27:21+00:00",
   "filings": [
    {
     "dii": 27.09,
@@ -64692,7 +64692,7 @@
   "source": "NSE XBRL"
  },
  "MUTHOOTFIN": {
-  "fetched_at": "2026-12-16T07:16:59+00:00",
+  "fetched_at": "2026-12-16T22:27:23+00:00",
   "filings": [
    {
     "dii": 12.55,
@@ -64952,7 +64952,7 @@
   "source": "NSE XBRL"
  },
  "NAM-INDIA": {
-  "fetched_at": "2026-12-16T07:17:01+00:00",
+  "fetched_at": "2026-12-16T22:27:25+00:00",
   "filings": [
    {
     "dii": 15.56,
@@ -65068,7 +65068,7 @@
   "source": "NSE XBRL"
  },
  "NATCOPHARM": {
-  "fetched_at": "2026-12-16T07:17:03+00:00",
+  "fetched_at": "2026-12-16T22:27:27+00:00",
   "filings": [
    {
     "dii": 6.16,
@@ -65248,7 +65248,7 @@
   "source": "NSE XBRL"
  },
  "NATIONALUM": {
-  "fetched_at": "2026-12-16T07:17:05+00:00",
+  "fetched_at": "2026-12-16T22:27:29+00:00",
   "filings": [
    {
     "dii": 11.71,
@@ -65332,7 +65332,7 @@
   "source": "NSE XBRL"
  },
  "NAUKRI": {
-  "fetched_at": "2026-12-16T07:17:07+00:00",
+  "fetched_at": "2026-12-16T22:27:31+00:00",
   "filings": [
    {
     "dii": 26.81,
@@ -65624,7 +65624,7 @@
   "source": "NSE XBRL"
  },
  "NAVA": {
-  "fetched_at": "2026-12-16T07:17:09+00:00",
+  "fetched_at": "2026-12-16T22:27:33+00:00",
   "filings": [
    {
     "dii": 0.47,
@@ -65876,7 +65876,7 @@
   "source": "NSE XBRL"
  },
  "NAVINFLUOR": {
-  "fetched_at": "2026-12-16T07:17:11+00:00",
+  "fetched_at": "2026-12-16T22:27:35+00:00",
   "filings": [
    {
     "dii": 28.7,
@@ -66120,7 +66120,7 @@
   "source": "NSE XBRL"
  },
  "NBCC": {
-  "fetched_at": "2026-12-16T07:17:13+00:00",
+  "fetched_at": "2026-12-16T22:27:37+00:00",
   "filings": [
    {
     "dii": 10.19,
@@ -66204,7 +66204,7 @@
   "source": "NSE XBRL"
  },
  "NCC": {
-  "fetched_at": "2026-12-16T07:17:15+00:00",
+  "fetched_at": "2026-12-16T22:27:39+00:00",
   "filings": [
    {
     "dii": 18.16,
@@ -66384,7 +66384,7 @@
   "source": "NSE XBRL"
  },
  "NESTLEIND": {
-  "fetched_at": "2026-12-16T07:17:16+00:00",
+  "fetched_at": "2026-12-16T22:27:41+00:00",
   "filings": [
    {
     "dii": 10.67,
@@ -66468,7 +66468,7 @@
   "source": "NSE XBRL"
  },
  "NETWEB": {
-  "fetched_at": "2026-12-16T07:17:18+00:00",
+  "fetched_at": "2026-12-16T22:27:43+00:00",
   "filings": [
    {
     "dii": 7.22,
@@ -66600,7 +66600,7 @@
   "source": "NSE XBRL"
  },
  "NEULANDLAB": {
-  "fetched_at": "2026-12-16T07:17:21+00:00",
+  "fetched_at": "2026-12-16T22:27:45+00:00",
   "filings": [
    {
     "dii": 16.26,
@@ -66960,7 +66960,7 @@
   "source": "NSE XBRL"
  },
  "NH": {
-  "fetched_at": "2026-12-16T07:17:22+00:00",
+  "fetched_at": "2026-12-16T22:27:47+00:00",
   "filings": [
    {
     "dii": 10.68,
@@ -67148,7 +67148,7 @@
   "source": "NSE XBRL"
  },
  "NHPC": {
-  "fetched_at": "2026-12-16T07:17:24+00:00",
+  "fetched_at": "2026-12-16T22:27:49+00:00",
   "filings": [
    {
     "dii": 14.27,
@@ -67288,7 +67288,7 @@
   "source": "NSE XBRL"
  },
  "NIACL": {
-  "fetched_at": "2026-12-16T07:17:26+00:00",
+  "fetched_at": "2026-12-16T22:27:51+00:00",
   "filings": [
    {
     "dii": 11.19,
@@ -67364,7 +67364,7 @@
   "source": "NSE XBRL"
  },
  "NITINSPIN": {
-  "fetched_at": "2026-12-16T07:23:07+00:00",
+  "fetched_at": "2026-12-16T22:33:31+00:00",
   "filings": [
    {
     "dii": 14.77,
@@ -67756,7 +67756,7 @@
   "source": "NSE XBRL"
  },
  "NLCINDIA": {
-  "fetched_at": "2026-12-16T07:17:28+00:00",
+  "fetched_at": "2026-12-16T22:27:53+00:00",
   "filings": [
    {
     "dii": 13.64,
@@ -67896,7 +67896,7 @@
   "source": "NSE XBRL"
  },
  "NMDC": {
-  "fetched_at": "2026-12-16T07:17:30+00:00",
+  "fetched_at": "2026-12-16T22:27:55+00:00",
   "filings": [
    {
     "dii": 12.51,
@@ -67980,7 +67980,7 @@
   "source": "NSE XBRL"
  },
  "NOCIL": {
-  "fetched_at": "2026-12-16T07:23:08+00:00",
+  "fetched_at": "2026-12-16T22:33:33+00:00",
   "filings": [
    {
     "dii": 6.96,
@@ -68152,7 +68152,7 @@
   "source": "NSE XBRL"
  },
  "NSLNISP": {
-  "fetched_at": "2026-12-16T07:17:33+00:00",
+  "fetched_at": "2026-12-16T22:27:57+00:00",
   "filings": [
    {
     "dii": 15.79,
@@ -68212,7 +68212,7 @@
   "source": "NSE XBRL"
  },
  "NTPC": {
-  "fetched_at": "2026-12-16T07:17:34+00:00",
+  "fetched_at": "2026-12-16T22:27:59+00:00",
   "filings": [
    {
     "dii": 29.87,
@@ -68392,7 +68392,7 @@
   "source": "NSE XBRL"
  },
  "NTPCGREEN": {
-  "fetched_at": "2026-12-16T07:17:36+00:00",
+  "fetched_at": "2026-12-16T22:28:01+00:00",
   "filings": [
    {
     "dii": 5.29,
@@ -68468,7 +68468,7 @@
   "source": "NSE XBRL"
  },
  "NUVAMA": {
-  "fetched_at": "2026-12-16T07:17:38+00:00",
+  "fetched_at": "2026-12-16T22:28:03+00:00",
   "filings": [
    {
     "dii": 8.36,
@@ -68600,7 +68600,7 @@
   "source": "NSE XBRL"
  },
  "NUVOCO": {
-  "fetched_at": "2026-12-16T07:17:41+00:00",
+  "fetched_at": "2026-12-16T22:28:05+00:00",
   "filings": [
    {
     "dii": 17.65,
@@ -68740,7 +68740,7 @@
   "source": "NSE XBRL"
  },
  "NYKAA": {
-  "fetched_at": "2026-12-16T07:17:43+00:00",
+  "fetched_at": "2026-12-16T22:28:07+00:00",
   "filings": [
    {
     "dii": 22.35,
@@ -69048,7 +69048,7 @@
   "source": "NSE XBRL"
  },
  "OBEROIRLTY": {
-  "fetched_at": "2026-12-16T07:17:45+00:00",
+  "fetched_at": "2026-12-16T22:28:09+00:00",
   "filings": [
    {
     "dii": 14.83,
@@ -69172,7 +69172,7 @@
   "source": "NSE XBRL"
  },
  "OFSS": {
-  "fetched_at": "2026-12-16T07:17:46+00:00",
+  "fetched_at": "2026-12-16T22:28:11+00:00",
   "filings": [
    {
     "dii": 7.77,
@@ -69240,7 +69240,7 @@
   "source": "NSE XBRL"
  },
  "OIL": {
-  "fetched_at": "2026-12-16T07:17:48+00:00",
+  "fetched_at": "2026-12-16T22:28:13+00:00",
   "filings": [
    {
     "dii": 20.67,
@@ -69412,7 +69412,7 @@
   "source": "NSE XBRL"
  },
  "OLAELEC": {
-  "fetched_at": "2026-12-16T07:17:50+00:00",
+  "fetched_at": "2026-12-16T22:28:15+00:00",
   "filings": [
    {
     "dii": 11.75,
@@ -69552,7 +69552,7 @@
   "source": "NSE XBRL"
  },
  "OLECTRA": {
-  "fetched_at": "2026-12-16T07:17:53+00:00",
+  "fetched_at": "2026-12-16T22:28:17+00:00",
   "filings": [
    {
     "dii": 0.6,
@@ -69596,7 +69596,7 @@
   "source": "NSE XBRL"
  },
  "ONESOURCE": {
-  "fetched_at": "2026-12-16T07:17:55+00:00",
+  "fetched_at": "2026-12-16T22:28:19+00:00",
   "filings": [
    {
     "dii": 24.21,
@@ -69888,7 +69888,7 @@
   "source": "NSE XBRL"
  },
  "ONGC": {
-  "fetched_at": "2026-12-16T07:17:56+00:00",
+  "fetched_at": "2026-12-16T22:28:21+00:00",
   "filings": [
    {
     "dii": 18.66,
@@ -70028,7 +70028,7 @@
   "source": "NSE XBRL"
  },
  "ORIENTBELL": {
-  "fetched_at": "2026-12-16T07:23:11+00:00",
+  "fetched_at": "2026-12-16T22:33:35+00:00",
   "filings": [
    {
     "dii": 0.21,
@@ -70200,7 +70200,7 @@
   "source": "NSE XBRL"
  },
  "PAGEIND": {
-  "fetched_at": "2026-12-16T07:17:58+00:00",
+  "fetched_at": "2026-12-16T22:28:23+00:00",
   "filings": [
    {
     "dii": 32.92,
@@ -70508,7 +70508,7 @@
   "source": "NSE XBRL"
  },
  "PANAMAPET": {
-  "fetched_at": "2026-12-16T07:23:13+00:00",
+  "fetched_at": "2026-12-16T22:33:37+00:00",
   "filings": [
    {
     "dii": 0.01,
@@ -70936,7 +70936,7 @@
   "source": "NSE XBRL"
  },
  "PARADEEP": {
-  "fetched_at": "2026-12-16T07:18:00+00:00",
+  "fetched_at": "2026-12-16T22:28:25+00:00",
   "filings": [
    {
     "dii": 20.26,
@@ -71108,7 +71108,7 @@
   "source": "NSE XBRL"
  },
  "PATANJALI": {
-  "fetched_at": "2026-12-16T07:18:03+00:00",
+  "fetched_at": "2026-12-16T22:28:27+00:00",
   "filings": [
    {
     "dii": 12.51,
@@ -71264,7 +71264,7 @@
   "source": "NSE XBRL"
  },
  "PAYTM": {
-  "fetched_at": "2026-12-16T07:18:05+00:00",
+  "fetched_at": "2026-12-16T22:28:29+00:00",
   "filings": [
    {
     "dii": 29.51,
@@ -71580,7 +71580,7 @@
   "source": "NSE XBRL"
  },
  "PCBL": {
-  "fetched_at": "2026-12-16T07:18:07+00:00",
+  "fetched_at": "2026-12-16T22:28:31+00:00",
   "filings": [
    {
     "dii": 13.71,
@@ -71776,7 +71776,7 @@
   "source": "NSE XBRL"
  },
  "PERSISTENT": {
-  "fetched_at": "2026-12-16T07:18:09+00:00",
+  "fetched_at": "2026-12-16T22:28:33+00:00",
   "filings": [
    {
     "dii": 31.96,
@@ -72020,7 +72020,7 @@
   "source": "NSE XBRL"
  },
  "PETRONET": {
-  "fetched_at": "2026-12-16T07:18:10+00:00",
+  "fetched_at": "2026-12-16T22:28:35+00:00",
   "filings": [
    {
     "dii": 14.21,
@@ -72192,7 +72192,7 @@
   "source": "NSE XBRL"
  },
  "PFC": {
-  "fetched_at": "2026-12-16T07:18:13+00:00",
+  "fetched_at": "2026-12-16T22:28:37+00:00",
   "filings": [
    {
     "dii": 15.75,
@@ -72544,7 +72544,7 @@
   "source": "NSE XBRL"
  },
  "PFOCUS": {
-  "fetched_at": "2026-12-16T07:18:15+00:00",
+  "fetched_at": "2026-12-16T22:28:39+00:00",
   "filings": [
    {
     "dii": 1.07,
@@ -72716,7 +72716,7 @@
   "source": "NSE XBRL"
  },
  "PGEL": {
-  "fetched_at": "2026-12-16T07:18:17+00:00",
+  "fetched_at": "2026-12-16T22:28:41+00:00",
   "filings": [
    {
     "dii": 26.59,
@@ -72928,7 +72928,7 @@
   "source": "NSE XBRL"
  },
  "PHOENIXLTD": {
-  "fetched_at": "2026-12-16T07:18:19+00:00",
+  "fetched_at": "2026-12-16T22:28:43+00:00",
   "filings": [
    {
     "dii": 17.31,
@@ -73148,7 +73148,7 @@
   "source": "NSE XBRL"
  },
  "PIDILITIND": {
-  "fetched_at": "2026-12-16T07:18:21+00:00",
+  "fetched_at": "2026-12-16T22:28:45+00:00",
   "filings": [
    {
     "dii": 9.21,
@@ -73480,7 +73480,7 @@
   "source": "NSE XBRL"
  },
  "PIIND": {
-  "fetched_at": "2026-12-16T07:18:23+00:00",
+  "fetched_at": "2026-12-16T22:28:47+00:00",
   "filings": [
    {
     "dii": 31.52,
@@ -73724,7 +73724,7 @@
   "source": "NSE XBRL"
  },
  "PINELABS": {
-  "fetched_at": "2026-12-16T07:18:24+00:00",
+  "fetched_at": "2026-12-16T22:28:49+00:00",
   "filings": [
    {
     "dii": 29.58,
@@ -74056,7 +74056,7 @@
   "source": "NSE XBRL"
  },
  "PIRAMALFIN": {
-  "fetched_at": "2026-12-16T07:18:27+00:00",
+  "fetched_at": "2026-12-16T22:28:51+00:00",
   "filings": [
    {
     "dii": 21.75,
@@ -74324,7 +74324,7 @@
   "source": "NSE XBRL"
  },
  "PNB": {
-  "fetched_at": "2026-12-16T07:18:28+00:00",
+  "fetched_at": "2026-12-16T22:28:53+00:00",
   "filings": [
    {
     "dii": 16.13,
@@ -74400,7 +74400,7 @@
   "source": "NSE XBRL"
  },
  "PNBHOUSING": {
-  "fetched_at": "2026-12-16T07:18:31+00:00",
+  "fetched_at": "2026-12-16T22:28:55+00:00",
   "filings": [
    {
     "dii": 49.29,
@@ -74716,7 +74716,7 @@
   "source": "NSE XBRL"
  },
  "POLICYBZR": {
-  "fetched_at": "2026-12-16T07:18:32+00:00",
+  "fetched_at": "2026-12-16T22:28:57+00:00",
   "filings": [
    {
     "dii": 44.86,
@@ -75088,7 +75088,7 @@
   "source": "NSE XBRL"
  },
  "POLYCAB": {
-  "fetched_at": "2026-12-16T07:18:34+00:00",
+  "fetched_at": "2026-12-16T22:28:59+00:00",
   "filings": [
    {
     "dii": 7.9,
@@ -75364,7 +75364,7 @@
   "source": "NSE XBRL"
  },
  "POLYMED": {
-  "fetched_at": "2026-12-16T07:18:37+00:00",
+  "fetched_at": "2026-12-16T22:29:01+00:00",
   "filings": [
    {
     "dii": 15.9,
@@ -75720,7 +75720,7 @@
   "source": "NSE XBRL"
  },
  "POONAWALLA": {
-  "fetched_at": "2026-12-16T07:18:39+00:00",
+  "fetched_at": "2026-12-16T22:29:03+00:00",
   "filings": [
    {
     "dii": 17.16,
@@ -75844,7 +75844,7 @@
   "source": "NSE XBRL"
  },
  "POWERGRID": {
-  "fetched_at": "2026-12-16T07:18:41+00:00",
+  "fetched_at": "2026-12-16T22:29:05+00:00",
   "filings": [
    {
     "dii": 20.91,
@@ -76048,7 +76048,7 @@
   "source": "NSE XBRL"
  },
  "POWERINDIA": {
-  "fetched_at": "2026-12-16T07:18:42+00:00",
+  "fetched_at": "2026-12-16T22:29:07+00:00",
   "filings": [
    {
     "dii": 6.54,
@@ -76092,7 +76092,7 @@
   "source": "NSE XBRL"
  },
  "PPLPHARMA": {
-  "fetched_at": "2026-12-16T07:18:44+00:00",
+  "fetched_at": "2026-12-16T22:29:10+00:00",
   "filings": [
    {
     "dii": 14.44,
@@ -76240,7 +76240,7 @@
   "source": "NSE XBRL"
  },
  "PREMIERENE": {
-  "fetched_at": "2026-12-16T07:18:46+00:00",
+  "fetched_at": "2026-12-16T22:29:11+00:00",
   "filings": [
    {
     "dii": 18.88,
@@ -76404,7 +76404,7 @@
   "source": "NSE XBRL"
  },
  "PRESTIGE": {
-  "fetched_at": "2026-12-16T07:18:49+00:00",
+  "fetched_at": "2026-12-16T22:29:13+00:00",
   "filings": [
    {
     "dii": 23.81,
@@ -76624,7 +76624,7 @@
   "source": "NSE XBRL"
  },
  "PRIVISCL": {
-  "fetched_at": "2026-12-16T07:18:50+00:00",
+  "fetched_at": "2026-12-16T22:29:15+00:00",
   "filings": [
    {
     "dii": 8.96,
@@ -76876,7 +76876,7 @@
   "source": "NSE XBRL"
  },
  "PTCIL": {
-  "fetched_at": "2026-12-16T07:18:53+00:00",
+  "fetched_at": "2026-12-16T22:29:17+00:00",
   "filings": [
    {
     "dii": 9.58,
@@ -77144,7 +77144,7 @@
   "source": "NSE XBRL"
  },
  "PVRINOX": {
-  "fetched_at": "2026-12-16T07:18:54+00:00",
+  "fetched_at": "2026-12-16T22:29:19+00:00",
   "filings": [
    {
     "dii": 33.56,
@@ -77404,7 +77404,7 @@
   "source": "NSE XBRL"
  },
  "PWL": {
-  "fetched_at": "2026-12-16T07:18:57+00:00",
+  "fetched_at": "2026-12-16T22:29:21+00:00",
   "filings": [
    {
     "dii": 14.89,
@@ -77552,7 +77552,7 @@
   "source": "NSE XBRL"
  },
  "RADICO": {
-  "fetched_at": "2026-12-16T07:18:59+00:00",
+  "fetched_at": "2026-12-16T22:29:23+00:00",
   "filings": [
    {
     "dii": 27.17,
@@ -77812,7 +77812,7 @@
   "source": "NSE XBRL"
  },
  "RAILTEL": {
-  "fetched_at": "2026-12-16T07:19:00+00:00",
+  "fetched_at": "2026-12-16T22:29:25+00:00",
   "filings": [
    {
     "dii": 1.03,
@@ -77856,7 +77856,7 @@
   "source": "NSE XBRL"
  },
  "RAINBOW": {
-  "fetched_at": "2026-12-15T11:48:37+00:00",
+  "fetched_at": "2026-12-16T22:29:27+00:00",
   "filings": [
    {
     "dii": 23.28,
@@ -78148,7 +78148,7 @@
   "source": "NSE XBRL"
  },
  "RAMCOCEM": {
-  "fetched_at": "2026-12-16T07:19:04+00:00",
+  "fetched_at": "2026-12-16T22:29:29+00:00",
   "filings": [
    {
     "dii": 30.06,
@@ -78440,7 +78440,7 @@
   "source": "NSE XBRL"
  },
  "RAYMOND": {
-  "fetched_at": "2026-12-16T07:23:15+00:00",
+  "fetched_at": "2026-12-16T22:33:39+00:00",
   "filings": [
    {
     "dii": 6.11,
@@ -78588,7 +78588,7 @@
   "source": "NSE XBRL"
  },
  "RBLBANK": {
-  "fetched_at": "2026-12-16T07:19:07+00:00",
+  "fetched_at": "2026-12-16T22:29:31+00:00",
   "filings": [
    {
     "dii": 18.52,
@@ -78744,7 +78744,7 @@
   "source": "NSE XBRL"
  },
  "RECLTD": {
-  "fetched_at": "2026-12-16T07:19:08+00:00",
+  "fetched_at": "2026-12-16T22:29:33+00:00",
   "filings": [
    {
     "dii": 16.55,
@@ -78860,7 +78860,7 @@
   "source": "NSE XBRL"
  },
  "REDINGTON": {
-  "fetched_at": "2026-12-16T07:19:10+00:00",
+  "fetched_at": "2026-12-16T22:29:35+00:00",
   "filings": [
    {
     "dii": 16.0,
@@ -79072,7 +79072,7 @@
   "source": "NSE XBRL"
  },
  "RELIANCE": {
-  "fetched_at": "2026-12-16T07:19:13+00:00",
+  "fetched_at": "2026-12-16T22:29:37+00:00",
   "filings": [
    {
     "dii": 21.72,
@@ -79292,7 +79292,7 @@
   "source": "NSE XBRL"
  },
  "RHIM": {
-  "fetched_at": "2026-12-16T07:19:15+00:00",
+  "fetched_at": "2026-12-16T22:29:39+00:00",
   "filings": [
    {
     "dii": 26.07,
@@ -79504,7 +79504,7 @@
   "source": "NSE XBRL"
  },
  "RITES": {
-  "fetched_at": "2026-12-16T07:19:16+00:00",
+  "fetched_at": "2026-12-16T22:29:41+00:00",
   "filings": [
    {
     "dii": 9.16,
@@ -79580,7 +79580,7 @@
   "source": "NSE XBRL"
  },
  "RKFORGE": {
-  "fetched_at": "2026-12-16T07:19:19+00:00",
+  "fetched_at": "2026-12-16T22:29:43+00:00",
   "filings": [
    {
     "dii": 5.73,
@@ -79888,7 +79888,7 @@
   "source": "NSE XBRL"
  },
  "RPOWER": {
-  "fetched_at": "2026-12-16T07:19:21+00:00",
+  "fetched_at": "2026-12-16T22:29:45+00:00",
   "filings": [
    {
     "dii": 4.34,
@@ -80004,7 +80004,7 @@
   "source": "NSE XBRL"
  },
  "RRKABEL": {
-  "fetched_at": "2026-12-16T07:19:23+00:00",
+  "fetched_at": "2026-12-16T22:29:47+00:00",
   "filings": [
    {
     "dii": 10.25,
@@ -80400,7 +80400,7 @@
   "source": "NSE XBRL"
  },
  "RSYSTEMS": {
-  "fetched_at": "2026-12-16T07:23:16+00:00",
+  "fetched_at": "2026-12-16T22:33:41+00:00",
   "filings": [
    {
     "dii": 4.66,
@@ -80516,7 +80516,7 @@
   "source": "NSE XBRL"
  },
  "RUBICON": {
-  "fetched_at": "2026-12-16T07:19:24+00:00",
+  "fetched_at": "2026-12-16T22:29:49+00:00",
   "filings": [
    {
     "dii": 15.72,
@@ -80784,7 +80784,7 @@
   "source": "NSE XBRL"
  },
  "RVNL": {
-  "fetched_at": "2026-12-16T07:19:27+00:00",
+  "fetched_at": "2026-12-16T22:29:51+00:00",
   "filings": [
    {
     "dii": 6.21,
@@ -80844,7 +80844,7 @@
   "source": "NSE XBRL"
  },
  "SAFARI": {
-  "fetched_at": "2026-12-16T07:23:18+00:00",
+  "fetched_at": "2026-12-16T22:33:43+00:00",
   "filings": [
    {
     "dii": 28.55,
@@ -81160,7 +81160,7 @@
   "source": "NSE XBRL"
  },
  "SAGILITY": {
-  "fetched_at": "2026-12-16T07:19:28+00:00",
+  "fetched_at": "2026-12-16T22:29:53+00:00",
   "filings": [
    {
     "dii": 22.59,
@@ -81316,7 +81316,7 @@
   "source": "NSE XBRL"
  },
  "SAIL": {
-  "fetched_at": "2026-12-16T07:19:31+00:00",
+  "fetched_at": "2026-12-16T22:29:55+00:00",
   "filings": [
    {
     "dii": 16.49,
@@ -81392,7 +81392,7 @@
   "source": "NSE XBRL"
  },
  "SAILIFE": {
-  "fetched_at": "2026-12-16T07:19:33+00:00",
+  "fetched_at": "2026-12-16T22:29:57+00:00",
   "filings": [
    {
     "dii": 32.32,
@@ -81692,7 +81692,7 @@
   "source": "NSE XBRL"
  },
  "SAMMAANCAP": {
-  "fetched_at": "2026-12-16T07:19:35+00:00",
+  "fetched_at": "2026-12-16T22:29:59+00:00",
   "filings": [
    {
     "dii": 4.17,
@@ -81904,7 +81904,7 @@
   "source": "NSE XBRL"
  },
  "SANGAMIND": {
-  "fetched_at": "2026-12-16T07:23:20+00:00",
+  "fetched_at": "2026-12-16T22:33:45+00:00",
   "filings": [
    {
     "dii": 10.18,
@@ -82276,7 +82276,7 @@
   "source": "NSE XBRL"
  },
  "SANSERA": {
-  "fetched_at": "2026-12-16T07:19:36+00:00",
+  "fetched_at": "2026-12-16T22:30:01+00:00",
   "filings": [
    {
     "dii": 29.59,
@@ -82908,7 +82908,7 @@
   "source": "NSE XBRL"
  },
  "SARDAEN": {
-  "fetched_at": "2026-12-16T07:19:38+00:00",
+  "fetched_at": "2026-12-16T22:30:03+00:00",
   "filings": [
    {
     "dii": 3.47,
@@ -83144,7 +83144,7 @@
   "source": "NSE XBRL"
  },
  "SAREGAMA": {
-  "fetched_at": "2026-12-16T07:23:38+00:00",
+  "fetched_at": "2026-12-16T22:34:03+00:00",
   "filings": [
    {
     "dii": 9.36,
@@ -83276,7 +83276,7 @@
   "source": "NSE XBRL"
  },
  "SBFC": {
-  "fetched_at": "2026-12-16T07:23:40+00:00",
+  "fetched_at": "2026-12-16T22:34:05+00:00",
   "filings": [
    {
     "dii": 22.24,
@@ -83448,7 +83448,7 @@
   "source": "NSE XBRL"
  },
  "SBICARD": {
-  "fetched_at": "2026-12-16T07:19:40+00:00",
+  "fetched_at": "2026-12-16T22:30:05+00:00",
   "filings": [
    {
     "dii": 20.2,
@@ -83564,7 +83564,7 @@
   "source": "NSE XBRL"
  },
  "SBILIFE": {
-  "fetched_at": "2026-12-16T07:19:43+00:00",
+  "fetched_at": "2026-12-16T22:30:07+00:00",
   "filings": [
    {
     "dii": 20.07,
@@ -83736,7 +83736,7 @@
   "source": "NSE XBRL"
  },
  "SBIN": {
-  "fetched_at": "2026-12-16T07:19:44+00:00",
+  "fetched_at": "2026-12-16T22:30:09+00:00",
   "filings": [
    {
     "dii": 26.34,
@@ -83892,7 +83892,7 @@
   "source": "NSE XBRL"
  },
  "SCHAEFFLER": {
-  "fetched_at": "2026-12-16T07:19:46+00:00",
+  "fetched_at": "2026-12-16T22:30:11+00:00",
   "filings": [
    {
     "dii": 16.35,
@@ -84064,7 +84064,7 @@
   "source": "NSE XBRL"
  },
  "SCHNEIDER": {
-  "fetched_at": "2026-12-16T07:19:49+00:00",
+  "fetched_at": "2026-12-16T22:30:13+00:00",
   "filings": [
    {
     "dii": 4.8,
@@ -84156,7 +84156,7 @@
   "source": "NSE XBRL"
  },
  "SCI": {
-  "fetched_at": "2026-12-16T07:19:50+00:00",
+  "fetched_at": "2026-12-16T22:30:15+00:00",
   "filings": [
    {
     "dii": 1.44,
@@ -84200,7 +84200,7 @@
   "source": "NSE XBRL"
  },
  "SHAILY": {
-  "fetched_at": "2026-12-16T07:23:23+00:00",
+  "fetched_at": "2026-12-16T22:33:47+00:00",
   "filings": [
    {
     "dii": 16.15,
@@ -84436,7 +84436,7 @@
   "source": "NSE XBRL"
  },
  "SHREECEM": {
-  "fetched_at": "2026-12-16T07:19:53+00:00",
+  "fetched_at": "2026-12-16T22:30:17+00:00",
   "filings": [
    {
     "dii": 16.48,
@@ -84728,7 +84728,7 @@
   "source": "NSE XBRL"
  },
  "SHRIPISTON": {
-  "fetched_at": "2026-12-16T07:19:54+00:00",
+  "fetched_at": "2026-12-16T22:30:19+00:00",
   "filings": [
    {
     "dii": 16.53,
@@ -84924,7 +84924,7 @@
   "source": "NSE XBRL"
  },
  "SHRIRAMFIN": {
-  "fetched_at": "2026-12-16T07:19:56+00:00",
+  "fetched_at": "2026-12-16T22:30:21+00:00",
   "filings": [
    {
     "dii": 19.01,
@@ -85128,7 +85128,7 @@
   "source": "NSE XBRL"
  },
  "SHYAMMETL": {
-  "fetched_at": "2026-12-16T07:19:59+00:00",
+  "fetched_at": "2026-12-16T22:30:23+00:00",
   "filings": [
    {
     "dii": 11.15,
@@ -85340,7 +85340,7 @@
   "source": "NSE XBRL"
  },
  "SIEMENS": {
-  "fetched_at": "2026-12-16T07:20:01+00:00",
+  "fetched_at": "2026-12-16T22:30:25+00:00",
   "filings": [
    {
     "dii": 9.04,
@@ -85448,7 +85448,7 @@
   "source": "NSE XBRL"
  },
  "SIGNATURE": {
-  "fetched_at": "2026-12-16T07:20:03+00:00",
+  "fetched_at": "2026-12-16T22:30:27+00:00",
   "filings": [
    {
     "dii": 5.48,
@@ -85804,7 +85804,7 @@
   "source": "NSE XBRL"
  },
  "SJVN": {
-  "fetched_at": "2026-12-16T07:20:04+00:00",
+  "fetched_at": "2026-12-16T22:30:29+00:00",
   "filings": [
    {
     "dii": 3.8,
@@ -85880,7 +85880,7 @@
   "source": "NSE XBRL"
  },
  "SOBHA": {
-  "fetched_at": "2026-12-16T07:20:07+00:00",
+  "fetched_at": "2026-12-16T22:30:31+00:00",
   "filings": [
    {
     "dii": 25.7,
@@ -86084,7 +86084,7 @@
   "source": "NSE XBRL"
  },
  "SOLARA": {
-  "fetched_at": "2026-12-16T07:23:24+00:00",
+  "fetched_at": "2026-12-16T22:33:49+00:00",
   "filings": [
    {
     "dii": 3.89,
@@ -86408,7 +86408,7 @@
   "source": "NSE XBRL"
  },
  "SOLARINDS": {
-  "fetched_at": "2026-12-16T07:20:08+00:00",
+  "fetched_at": "2026-12-16T22:30:33+00:00",
   "filings": [
    {
     "dii": 13.55,
@@ -86548,7 +86548,7 @@
   "source": "NSE XBRL"
  },
  "SONACOMS": {
-  "fetched_at": "2026-12-16T07:20:11+00:00",
+  "fetched_at": "2026-12-16T22:30:35+00:00",
   "filings": [
    {
     "dii": 41.22,
@@ -87232,7 +87232,7 @@
   "source": "NSE XBRL"
  },
  "SRF": {
-  "fetched_at": "2026-12-16T07:20:12+00:00",
+  "fetched_at": "2026-12-16T22:30:37+00:00",
   "filings": [
    {
     "dii": 22.51,
@@ -87396,7 +87396,7 @@
   "source": "NSE XBRL"
  },
  "STARHEALTH": {
-  "fetched_at": "2026-12-16T07:20:15+00:00",
+  "fetched_at": "2026-12-16T22:30:39+00:00",
   "filings": [
    {
     "dii": 18.77,
@@ -87600,7 +87600,7 @@
   "source": "NSE XBRL"
  },
  "STLTECH": {
-  "fetched_at": "2026-12-16T07:20:16+00:00",
+  "fetched_at": "2026-12-16T22:30:41+00:00",
   "filings": [
    {
     "dii": 13.74,
@@ -87716,7 +87716,7 @@
   "source": "NSE XBRL"
  },
  "SUMICHEM": {
-  "fetched_at": "2026-12-16T07:20:19+00:00",
+  "fetched_at": "2026-12-16T22:30:43+00:00",
   "filings": [
    {
     "dii": 9.69,
@@ -87816,7 +87816,7 @@
   "source": "NSE XBRL"
  },
  "SUNDARMFIN": {
-  "fetched_at": "2026-12-16T07:20:21+00:00",
+  "fetched_at": "2026-12-16T22:30:45+00:00",
   "filings": [
    {
     "dii": 8.88,
@@ -88212,7 +88212,7 @@
   "source": "NSE XBRL"
  },
  "SUNPHARMA": {
-  "fetched_at": "2026-12-16T07:20:23+00:00",
+  "fetched_at": "2026-12-16T22:30:47+00:00",
   "filings": [
    {
     "dii": 22.27,
@@ -88424,7 +88424,7 @@
   "source": "NSE XBRL"
  },
  "SUNTV": {
-  "fetched_at": "2026-12-16T07:20:24+00:00",
+  "fetched_at": "2026-12-16T22:30:49+00:00",
   "filings": [
    {
     "dii": 10.81,
@@ -88524,7 +88524,7 @@
   "source": "NSE XBRL"
  },
  "SUPREMEIND": {
-  "fetched_at": "2026-12-16T07:20:27+00:00",
+  "fetched_at": "2026-12-16T22:30:51+00:00",
   "filings": [
    {
     "dii": 19.71,
@@ -88760,7 +88760,7 @@
   "source": "NSE XBRL"
  },
  "SUZLON": {
-  "fetched_at": "2026-12-16T07:20:29+00:00",
+  "fetched_at": "2026-12-16T22:30:53+00:00",
   "filings": [
    {
     "dii": 10.25,
@@ -88964,7 +88964,7 @@
   "source": "NSE XBRL"
  },
  "SWANCORP": {
-  "fetched_at": "2026-12-16T07:20:31+00:00",
+  "fetched_at": "2026-12-16T22:30:55+00:00",
   "filings": [
    {
     "dii": 12.83,
@@ -89264,7 +89264,7 @@
   "source": "NSE XBRL"
  },
  "SWIGGY": {
-  "fetched_at": "2026-12-16T07:20:32+00:00",
+  "fetched_at": "2026-12-16T22:30:57+00:00",
   "filings": [
    {
     "dii": 34.49,
@@ -89556,7 +89556,7 @@
   "source": "NSE XBRL"
  },
  "SYNGENE": {
-  "fetched_at": "2026-12-16T07:20:34+00:00",
+  "fetched_at": "2026-12-16T22:30:59+00:00",
   "filings": [
    {
     "dii": 29.3,
@@ -89728,7 +89728,7 @@
   "source": "NSE XBRL"
  },
  "SYRMA": {
-  "fetched_at": "2026-12-16T07:20:36+00:00",
+  "fetched_at": "2026-12-16T22:31:01+00:00",
   "filings": [
    {
     "dii": 14.44,
@@ -89932,7 +89932,7 @@
   "source": "NSE XBRL"
  },
  "TALBROAUTO": {
-  "fetched_at": "2026-12-16T07:23:26+00:00",
+  "fetched_at": "2026-12-16T22:33:51+00:00",
   "filings": [
    {
     "dii": 0.19,
@@ -90120,7 +90120,7 @@
   "source": "NSE XBRL"
  },
  "TARIL": {
-  "fetched_at": "2026-12-16T07:20:39+00:00",
+  "fetched_at": "2026-12-16T22:31:03+00:00",
   "filings": [
    {
     "dii": 1.19,
@@ -90252,7 +90252,7 @@
   "source": "NSE XBRL"
  },
  "TATACAP": {
-  "fetched_at": "2026-12-16T07:20:41+00:00",
+  "fetched_at": "2026-12-16T22:31:05+00:00",
   "filings": [
    {
     "dii": 3.88,
@@ -90328,7 +90328,7 @@
   "source": "NSE XBRL"
  },
  "TATACHEM": {
-  "fetched_at": "2026-12-16T07:20:43+00:00",
+  "fetched_at": "2026-12-16T22:31:07+00:00",
   "filings": [
    {
     "dii": 19.65,
@@ -90452,7 +90452,7 @@
   "source": "NSE XBRL"
  },
  "TATACOMM": {
-  "fetched_at": "2026-12-16T07:20:44+00:00",
+  "fetched_at": "2026-12-16T22:31:09+00:00",
   "filings": [
    {
     "dii": 20.21,
@@ -90608,7 +90608,7 @@
   "source": "NSE XBRL"
  },
  "TATACONSUM": {
-  "fetched_at": "2026-12-16T07:20:46+00:00",
+  "fetched_at": "2026-12-16T22:31:11+00:00",
   "filings": [
    {
     "dii": 25.34,
@@ -90756,7 +90756,7 @@
   "source": "NSE XBRL"
  },
  "TATAELXSI": {
-  "fetched_at": "2026-12-16T07:20:48+00:00",
+  "fetched_at": "2026-12-16T22:31:13+00:00",
   "filings": [
    {
     "dii": 9.98,
@@ -90848,7 +90848,7 @@
   "source": "NSE XBRL"
  },
  "TATAINVEST": {
-  "fetched_at": "2026-12-16T07:20:51+00:00",
+  "fetched_at": "2026-12-16T22:31:15+00:00",
   "filings": [
    {
     "dii": 0.62,
@@ -90924,7 +90924,7 @@
   "source": "NSE XBRL"
  },
  "TATAPOWER": {
-  "fetched_at": "2026-12-16T07:20:53+00:00",
+  "fetched_at": "2026-12-16T22:31:17+00:00",
   "filings": [
    {
     "dii": 18.48,
@@ -91056,7 +91056,7 @@
   "source": "NSE XBRL"
  },
  "TATASTEEL": {
-  "fetched_at": "2026-12-16T07:20:54+00:00",
+  "fetched_at": "2026-12-16T22:31:19+00:00",
   "filings": [
    {
     "dii": 27.52,
@@ -91204,7 +91204,7 @@
   "source": "NSE XBRL"
  },
  "TATATECH": {
-  "fetched_at": "2026-12-16T07:20:56+00:00",
+  "fetched_at": "2026-12-16T22:31:21+00:00",
   "filings": [
    {
     "dii": 5.54,
@@ -91320,7 +91320,7 @@
   "source": "NSE XBRL"
  },
  "TBOTEK": {
-  "fetched_at": "2026-12-16T07:20:59+00:00",
+  "fetched_at": "2026-12-16T22:31:23+00:00",
   "filings": [
    {
     "dii": 27.2,
@@ -91572,7 +91572,7 @@
   "source": "NSE XBRL"
  },
  "TCS": {
-  "fetched_at": "2026-12-16T07:21:01+00:00",
+  "fetched_at": "2026-12-16T22:31:25+00:00",
   "filings": [
    {
     "dii": 13.57,
@@ -91656,7 +91656,7 @@
   "source": "NSE XBRL"
  },
  "TDPOWERSYS": {
-  "fetched_at": "2026-12-16T07:21:03+00:00",
+  "fetched_at": "2026-12-16T22:31:27+00:00",
   "filings": [
    {
     "dii": 27.93,
@@ -91940,7 +91940,7 @@
   "source": "NSE XBRL"
  },
  "TECHM": {
-  "fetched_at": "2026-12-16T07:21:06+00:00",
+  "fetched_at": "2026-12-16T22:31:29+00:00",
   "filings": [
    {
     "dii": 35.68,
@@ -92136,7 +92136,7 @@
   "source": "NSE XBRL"
  },
  "TECHNOE": {
-  "fetched_at": "2026-12-16T07:21:07+00:00",
+  "fetched_at": "2026-12-16T22:31:31+00:00",
   "filings": [
    {
     "dii": 21.33,
@@ -92372,7 +92372,7 @@
   "source": "NSE XBRL"
  },
  "TEGA": {
-  "fetched_at": "2026-12-16T07:21:09+00:00",
+  "fetched_at": "2026-12-16T22:31:33+00:00",
   "filings": [
    {
     "dii": 17.15,
@@ -92520,7 +92520,7 @@
   "source": "NSE XBRL"
  },
  "TEJASNET": {
-  "fetched_at": "2026-12-16T07:21:11+00:00",
+  "fetched_at": "2026-12-16T22:31:35+00:00",
   "filings": [
    {
     "dii": 4.0,
@@ -92580,7 +92580,7 @@
   "source": "NSE XBRL"
  },
  "TENNIND": {
-  "fetched_at": "2026-12-16T07:21:13+00:00",
+  "fetched_at": "2026-12-16T22:31:37+00:00",
   "filings": [
    {
     "dii": 22.69,
@@ -92784,7 +92784,7 @@
   "source": "NSE XBRL"
  },
  "THANGAMAYL": {
-  "fetched_at": "2026-12-16T07:21:15+00:00",
+  "fetched_at": "2026-12-16T22:31:39+00:00",
   "filings": [
    {
     "dii": 17.03,
@@ -93168,7 +93168,7 @@
   "source": "NSE XBRL"
  },
  "THERMAX": {
-  "fetched_at": "2026-12-16T07:21:17+00:00",
+  "fetched_at": "2026-12-16T22:31:41+00:00",
   "filings": [
    {
     "dii": 14.94,
@@ -93316,7 +93316,7 @@
   "source": "NSE XBRL"
  },
  "TIINDIA": {
-  "fetched_at": "2026-12-16T07:21:19+00:00",
+  "fetched_at": "2026-12-16T22:31:43+00:00",
   "filings": [
    {
     "dii": 21.63,
@@ -93397,7 +93397,7 @@
   "source": "NSE XBRL"
  },
  "TIMKEN": {
-  "fetched_at": "2026-12-16T07:21:20+00:00",
+  "fetched_at": "2026-12-16T22:31:45+00:00",
   "filings": [
    {
     "dii": 30.74,
@@ -93569,7 +93569,7 @@
   "source": "NSE XBRL"
  },
  "TITAGARH": {
-  "fetched_at": "2026-12-16T07:21:23+00:00",
+  "fetched_at": "2026-12-16T22:31:47+00:00",
   "filings": [
    {
     "dii": 15.95,
@@ -93741,7 +93741,7 @@
   "source": "NSE XBRL"
  },
  "TITAN": {
-  "fetched_at": "2026-12-16T07:21:25+00:00",
+  "fetched_at": "2026-12-16T22:31:49+00:00",
   "filings": [
    {
     "dii": 14.42,
@@ -93937,7 +93937,7 @@
   "source": "NSE XBRL"
  },
  "TMCV": {
-  "fetched_at": "2026-12-16T07:21:27+00:00",
+  "fetched_at": "2026-12-16T22:31:51+00:00",
   "filings": [
    {
     "dii": 18.6,
@@ -94101,7 +94101,7 @@
   "source": "NSE XBRL"
  },
  "TMPV": {
-  "fetched_at": "2026-12-16T07:21:29+00:00",
+  "fetched_at": "2026-12-16T22:31:53+00:00",
   "filings": [
    {
     "dii": 17.92,
@@ -94225,7 +94225,7 @@
   "source": "NSE XBRL"
  },
  "TORNTPHARM": {
-  "fetched_at": "2026-12-16T07:21:31+00:00",
+  "fetched_at": "2026-12-16T22:31:55+00:00",
   "filings": [
    {
     "dii": 13.46,
@@ -94317,7 +94317,7 @@
   "source": "NSE XBRL"
  },
  "TORNTPOWER": {
-  "fetched_at": "2026-12-16T07:21:32+00:00",
+  "fetched_at": "2026-12-16T22:31:57+00:00",
   "filings": [
    {
     "dii": 22.8,
@@ -94557,7 +94557,7 @@
   "source": "NSE XBRL"
  },
  "TRENT": {
-  "fetched_at": "2026-12-16T07:21:34+00:00",
+  "fetched_at": "2026-12-16T22:31:59+00:00",
   "filings": [
    {
     "dii": 23.33,
@@ -94753,7 +94753,7 @@
   "source": "NSE XBRL"
  },
  "TRIDENT": {
-  "fetched_at": "2026-12-16T07:21:37+00:00",
+  "fetched_at": "2026-12-16T22:32:01+00:00",
   "filings": [
    {
     "dii": 0.27,
@@ -94829,7 +94829,7 @@
   "source": "NSE XBRL"
  },
  "TRITURBINE": {
-  "fetched_at": "2026-12-16T07:21:38+00:00",
+  "fetched_at": "2026-12-16T22:32:03+00:00",
   "filings": [
    {
     "dii": 17.85,
@@ -95049,7 +95049,7 @@
   "source": "NSE XBRL"
  },
  "TTML": {
-  "fetched_at": "2026-12-16T07:21:41+00:00",
+  "fetched_at": "2026-12-16T22:32:05+00:00",
   "filings": [
    {
     "dii": 0.18,
@@ -95125,7 +95125,7 @@
   "source": "NSE XBRL"
  },
  "TVSMOTOR": {
-  "fetched_at": "2026-12-16T07:21:42+00:00",
+  "fetched_at": "2026-12-16T22:32:07+00:00",
   "filings": [
    {
     "dii": 20.29,
@@ -95225,7 +95225,7 @@
   "source": "NSE XBRL"
  },
  "TVTODAY": {
-  "fetched_at": "2026-12-16T07:23:28+00:00",
+  "fetched_at": "2026-12-16T22:33:53+00:00",
   "filings": [
    {
     "dii": 0.09,
@@ -95317,7 +95317,7 @@
   "source": "NSE XBRL"
  },
  "UBL": {
-  "fetched_at": "2026-12-16T07:21:44+00:00",
+  "fetched_at": "2026-12-16T22:32:09+00:00",
   "filings": [
    {
     "dii": 17.28,
@@ -95521,7 +95521,7 @@
   "source": "NSE XBRL"
  },
  "UCOBANK": {
-  "fetched_at": "2026-12-16T07:21:46+00:00",
+  "fetched_at": "2026-12-16T22:32:11+00:00",
   "filings": [
    {
     "dii": 4.14,
@@ -95581,7 +95581,7 @@
   "source": "NSE XBRL"
  },
  "ULTRACEMCO": {
-  "fetched_at": "2026-12-16T07:21:49+00:00",
+  "fetched_at": "2026-12-16T22:32:13+00:00",
   "filings": [
    {
     "dii": 20.86,
@@ -95713,7 +95713,7 @@
   "source": "NSE XBRL"
  },
  "UNIONBANK": {
-  "fetched_at": "2026-12-16T07:21:51+00:00",
+  "fetched_at": "2026-12-16T22:32:15+00:00",
   "filings": [
    {
     "dii": 11.64,
@@ -95805,7 +95805,7 @@
   "source": "NSE XBRL"
  },
  "UNITDSPR": {
-  "fetched_at": "2026-12-16T07:21:53+00:00",
+  "fetched_at": "2026-12-16T22:32:17+00:00",
   "filings": [
    {
     "dii": 17.65,
@@ -95953,7 +95953,7 @@
   "source": "NSE XBRL"
  },
  "UNOMINDA": {
-  "fetched_at": "2026-12-16T07:21:55+00:00",
+  "fetched_at": "2026-12-16T22:32:19+00:00",
   "filings": [
    {
     "dii": 17.11,
@@ -96189,7 +96189,7 @@
   "source": "NSE XBRL"
  },
  "UPL": {
-  "fetched_at": "2026-12-16T07:21:57+00:00",
+  "fetched_at": "2026-12-16T22:32:21+00:00",
   "filings": [
    {
     "dii": 14.31,
@@ -96481,7 +96481,7 @@
   "source": "NSE XBRL"
  },
  "URBANCO": {
-  "fetched_at": "2026-12-16T07:21:58+00:00",
+  "fetched_at": "2026-12-16T22:32:23+00:00",
   "filings": [
    {
     "dii": 15.17,
@@ -96797,7 +96797,7 @@
   "source": "NSE XBRL"
  },
  "USHAMART": {
-  "fetched_at": "2026-12-16T07:22:00+00:00",
+  "fetched_at": "2026-12-16T22:32:25+00:00",
   "filings": [
    {
     "dii": 17.34,
@@ -97049,7 +97049,7 @@
   "source": "NSE XBRL"
  },
  "UTIAMC": {
-  "fetched_at": "2026-12-16T07:22:03+00:00",
+  "fetched_at": "2026-12-16T22:32:27+00:00",
   "filings": [
    {
     "dii": 59.12,
@@ -97213,7 +97213,7 @@
   "source": "NSE XBRL"
  },
  "UTTAMSUGAR": {
-  "fetched_at": "2026-12-16T07:23:31+00:00",
+  "fetched_at": "2026-12-16T22:33:55+00:00",
   "filings": [
    {
     "dii": 0.18,
@@ -97385,7 +97385,7 @@
   "source": "NSE XBRL"
  },
  "VAIBHAVGBL": {
-  "fetched_at": "2026-12-16T07:23:32+00:00",
+  "fetched_at": "2026-12-16T22:33:57+00:00",
   "filings": [
    {
     "dii": 2.24,
@@ -97509,7 +97509,7 @@
   "source": "NSE XBRL"
  },
  "VAML": {
-  "fetched_at": "2026-12-16T07:22:05+00:00",
+  "fetched_at": "2026-12-16T22:32:29+00:00",
   "filings": [
    {
     "dii": 15.34,
@@ -97673,7 +97673,7 @@
   "source": "NSE XBRL"
  },
  "VBL": {
-  "fetched_at": "2026-12-16T07:22:07+00:00",
+  "fetched_at": "2026-12-16T22:32:31+00:00",
   "filings": [
    {
     "dii": 16.34,
@@ -97845,7 +97845,7 @@
   "source": "NSE XBRL"
  },
  "VEDL": {
-  "fetched_at": "2026-12-16T07:22:09+00:00",
+  "fetched_at": "2026-12-16T22:32:33+00:00",
   "filings": [
    {
     "dii": 10.69,
@@ -97969,7 +97969,7 @@
   "source": "NSE XBRL"
  },
  "VEDPOWER": {
-  "fetched_at": "2026-12-16T07:22:11+00:00",
+  "fetched_at": "2026-12-16T22:32:35+00:00",
   "filings": [
    {
     "dii": 10.72,
@@ -98093,7 +98093,7 @@
   "source": "NSE XBRL"
  },
  "VIJAYA": {
-  "fetched_at": "2026-12-16T07:22:13+00:00",
+  "fetched_at": "2026-12-16T22:32:37+00:00",
   "filings": [
    {
     "dii": 32.5,
@@ -98313,7 +98313,7 @@
   "source": "NSE XBRL"
  },
  "VISL": {
-  "fetched_at": "2026-12-16T07:22:14+00:00",
+  "fetched_at": "2026-12-16T22:32:39+00:00",
   "filings": [
    {
     "dii": 9.24,
@@ -98445,7 +98445,7 @@
   "source": "NSE XBRL"
  },
  "VMM": {
-  "fetched_at": "2026-12-16T07:22:16+00:00",
+  "fetched_at": "2026-12-16T22:32:41+00:00",
   "filings": [
    {
     "dii": 36.45,
@@ -98649,7 +98649,7 @@
   "source": "NSE XBRL"
  },
  "VOGL": {
-  "fetched_at": "2026-12-16T07:22:18+00:00",
+  "fetched_at": "2026-12-16T22:32:43+00:00",
   "filings": [
    {
     "dii": 5.94,
@@ -98757,7 +98757,7 @@
   "source": "NSE XBRL"
  },
  "VOLTAS": {
-  "fetched_at": "2026-12-16T07:22:21+00:00",
+  "fetched_at": "2026-12-16T22:32:45+00:00",
   "filings": [
    {
     "dii": 38.52,
@@ -99001,7 +99001,7 @@
   "source": "NSE XBRL"
  },
  "VSTIND": {
-  "fetched_at": "2026-12-16T07:23:35+00:00",
+  "fetched_at": "2026-12-16T22:33:59+00:00",
   "filings": [
    {
     "dii": 5.91,
@@ -99157,7 +99157,7 @@
   "source": "NSE XBRL"
  },
  "VTL": {
-  "fetched_at": "2026-12-16T07:22:23+00:00",
+  "fetched_at": "2026-12-16T22:32:47+00:00",
   "filings": [
    {
     "dii": 14.17,
@@ -99313,7 +99313,7 @@
   "source": "NSE XBRL"
  },
  "WAAREEENER": {
-  "fetched_at": "2026-12-16T07:22:24+00:00",
+  "fetched_at": "2026-12-16T22:32:49+00:00",
   "filings": [
    {
     "dii": 4.09,
@@ -99429,7 +99429,7 @@
   "source": "NSE XBRL"
  },
  "WELCORP": {
-  "fetched_at": "2026-12-16T07:22:27+00:00",
+  "fetched_at": "2026-12-16T22:32:51+00:00",
   "filings": [
    {
     "dii": 16.36,
@@ -99633,7 +99633,7 @@
   "source": "NSE XBRL"
  },
  "WELSPUNLIV": {
-  "fetched_at": "2026-12-16T07:22:28+00:00",
+  "fetched_at": "2026-12-16T22:32:53+00:00",
   "filings": [
    {
     "dii": 12.09,
@@ -99765,7 +99765,7 @@
   "source": "NSE XBRL"
  },
  "WHIRLPOOL": {
-  "fetched_at": "2026-12-16T07:22:31+00:00",
+  "fetched_at": "2026-12-16T22:32:55+00:00",
   "filings": [
    {
     "dii": 32.36,
@@ -99969,7 +99969,7 @@
   "source": "NSE XBRL"
  },
  "WIPRO": {
-  "fetched_at": "2026-12-16T07:22:33+00:00",
+  "fetched_at": "2026-12-16T22:32:57+00:00",
   "filings": [
    {
     "dii": 5.13,
@@ -100125,7 +100125,7 @@
   "source": "NSE XBRL"
  },
  "WOCKPHARMA": {
-  "fetched_at": "2026-12-16T07:22:35+00:00",
+  "fetched_at": "2026-12-16T22:32:59+00:00",
   "filings": [
    {
     "dii": 9.0,
@@ -100281,7 +100281,7 @@
   "source": "NSE XBRL"
  },
  "YESBANK": {
-  "fetched_at": "2026-12-16T07:22:37+00:00",
+  "fetched_at": "2026-12-16T22:33:01+00:00",
   "filings": [
    {
     "dii": 23.07,
@@ -100381,7 +100381,7 @@
   "source": "NSE XBRL"
  },
  "ZEEL": {
-  "fetched_at": "2026-12-16T07:22:39+00:00",
+  "fetched_at": "2026-12-16T22:33:03+00:00",
   "filings": [
    {
     "dii": 7.33,
@@ -100513,7 +100513,7 @@
   "source": "NSE XBRL"
  },
  "ZENSARTECH": {
-  "fetched_at": "2026-12-16T07:22:40+00:00",
+  "fetched_at": "2026-12-16T22:33:05+00:00",
   "filings": [
    {
     "dii": 21.71,
@@ -100685,7 +100685,7 @@
   "source": "NSE XBRL"
  },
  "ZENTEC": {
-  "fetched_at": "2026-12-16T07:22:42+00:00",
+  "fetched_at": "2026-12-16T22:33:07+00:00",
   "filings": [
    {
     "dii": 10.76,
@@ -100873,7 +100873,7 @@
   "source": "NSE XBRL"
  },
  "ZFCVINDIA": {
-  "fetched_at": "2026-12-16T07:22:45+00:00",
+  "fetched_at": "2026-12-16T22:33:09+00:00",
   "filings": [
    {
     "dii": 25.48,
@@ -100997,7 +100997,7 @@
   "source": "NSE XBRL"
  },
  "ZYDUSLIFE": {
-  "fetched_at": "2026-12-16T07:22:47+00:00",
+  "fetched_at": "2026-12-16T22:33:11+00:00",
   "filings": [
    {
     "dii": 11.28,
@@ -101097,7 +101097,7 @@
   "source": "NSE XBRL"
  },
  "ZYDUSWELL": {
-  "fetched_at": "2026-12-16T07:22:48+00:00",
+  "fetched_at": "2026-12-16T22:33:13+00:00",
   "filings": [
    {
     "dii": 19.39,

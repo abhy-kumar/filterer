@@ -3,593 +3,593 @@
   "ABREL": {
    "in_universe": true,
    "name": "Aditya Birla Real Estate Ltd.",
-   "price": 1231.8,
+   "price": 1242,
    "price_date": null,
    "sector": "Real Estate"
   },
   "AETHER": {
    "in_universe": true,
    "name": "Aether Industries Ltd.",
-   "price": 1905.3,
+   "price": 1889.7,
    "price_date": null,
    "sector": "Basic Materials"
   },
   "AFFLE": {
    "in_universe": true,
    "name": "Affle 3i Ltd.",
-   "price": 1453.9,
+   "price": 1500.8,
    "price_date": null,
    "sector": "Communication Services"
   },
   "AIAENG": {
    "in_universe": true,
    "name": "AIA Engineering Ltd.",
-   "price": 3120,
+   "price": 3184.2,
    "price_date": null,
    "sector": "Industrials"
   },
   "AMBER": {
    "in_universe": true,
    "name": "Amber Enterprises India Ltd.",
-   "price": 6680.5,
+   "price": 6774,
    "price_date": null,
    "sector": "Consumer Cyclical"
   },
   "APTUS": {
    "in_universe": true,
    "name": "Aptus Value Housing Finance India Ltd.",
-   "price": 164.1,
+   "price": 164.69,
    "price_date": null,
    "sector": "Financial Services"
   },
   "ARE&M": {
    "in_universe": true,
    "name": "Amara Raja Energy & Mobility Ltd.",
-   "price": 717.85,
+   "price": 726.4,
    "price_date": null,
    "sector": "Industrials"
   },
   "ASAHIINDIA": {
    "in_universe": true,
    "name": "Asahi India Glass Ltd.",
-   "price": 1214.2,
+   "price": 1224.9,
    "price_date": null,
    "sector": "Consumer Cyclical"
   },
   "ATULAUTO": {
    "in_universe": false,
    "name": "Atul Auto Limited",
-   "price": 386.05,
-   "price_date": "2026-12-15",
+   "price": 378.95,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "BEML": {
    "in_universe": true,
    "name": "BEML Ltd.",
-   "price": 2354.6,
+   "price": 2370.8,
    "price_date": null,
    "sector": "Industrials"
   },
   "BERGEPAINT": {
    "in_universe": true,
    "name": "Berger Paints India Ltd.",
-   "price": 440.95,
+   "price": 437.05,
    "price_date": null,
    "sector": "Basic Materials"
   },
   "CANBK": {
    "in_universe": true,
    "name": "Canara Bank",
-   "price": 125.29,
+   "price": 129.74,
    "price_date": null,
    "sector": "Financial Services"
   },
   "CANFINHOME": {
    "in_universe": true,
    "name": "Can Fin Homes Ltd.",
-   "price": 754.45,
+   "price": 762.65,
    "price_date": null,
    "sector": "Financial Services"
   },
   "CHENNPETRO": {
    "in_universe": true,
    "name": "Chennai Petroleum Corporation Ltd.",
-   "price": 1130.5,
+   "price": 1143.4,
    "price_date": null,
    "sector": "Energy"
   },
   "CHOICEIN": {
    "in_universe": true,
    "name": "Choice International Ltd.",
-   "price": 790.25,
+   "price": 778.1,
    "price_date": null,
    "sector": "Financial Services"
   },
   "CRISIL": {
    "in_universe": true,
    "name": "CRISIL Ltd.",
-   "price": 3886.1,
+   "price": 3880.9,
    "price_date": null,
    "sector": "Financial Services"
   },
   "DEEPAKFERT": {
    "in_universe": true,
    "name": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
-   "price": 1402.9,
+   "price": 1407.9,
    "price_date": null,
    "sector": "Basic Materials"
   },
   "DMART": {
    "in_universe": true,
    "name": "Avenue Supermarts Ltd.",
-   "price": 3543,
+   "price": 3477.4,
    "price_date": null,
    "sector": "Consumer Defensive"
   },
   "EIDPARRY": {
    "in_universe": true,
    "name": "E.I.D. Parry (India) Ltd.",
-   "price": 644.6,
+   "price": 642.85,
    "price_date": null,
    "sector": "Basic Materials"
   },
   "ELECON": {
    "in_universe": true,
    "name": "Elecon Engineering Co. Ltd.",
-   "price": 430,
+   "price": 430.45,
    "price_date": null,
    "sector": "Industrials"
   },
   "ELGIEQUIP": {
    "in_universe": true,
    "name": "Elgi Equipments Ltd.",
-   "price": 567.85,
+   "price": 579.65,
    "price_date": null,
    "sector": "Industrials"
   },
   "ESCORTS": {
    "in_universe": true,
    "name": "Escorts Kubota Ltd.",
-   "price": 2456.5,
+   "price": 2470.4,
    "price_date": null,
    "sector": "Industrials"
   },
   "FEDERALBNK": {
    "in_universe": true,
    "name": "Federal Bank Ltd.",
-   "price": 344.65,
+   "price": 350.25,
    "price_date": null,
    "sector": "Financial Services"
   },
   "FLUOROCHEM": {
    "in_universe": true,
    "name": "Gujarat Fluorochemicals Ltd.",
-   "price": 5522.7,
+   "price": 5565.2,
    "price_date": null,
    "sector": "Basic Materials"
   },
   "FORTIS": {
    "in_universe": true,
    "name": "Fortis Healthcare Ltd.",
-   "price": 890.6,
+   "price": 882,
    "price_date": null,
    "sector": "Healthcare"
   },
   "HAVELLS": {
    "in_universe": true,
    "name": "Havells India Ltd.",
-   "price": 1088.7,
+   "price": 1093.4,
    "price_date": null,
    "sector": "Industrials"
   },
   "HEGAM": {
    "in_universe": true,
    "name": "HEG Advanced Materials Ltd.",
-   "price": 339.15,
+   "price": 336.6,
    "price_date": null,
    "sector": "Industrials"
   },
   "IIFL": {
    "in_universe": true,
    "name": "IIFL Finance Ltd.",
-   "price": 532,
+   "price": 525.8,
    "price_date": null,
    "sector": "Financial Services"
   },
   "IKS": {
    "in_universe": true,
    "name": "Inventurus Knowledge Solutions Ltd.",
-   "price": 1552.9,
+   "price": 1560.7,
    "price_date": null,
    "sector": "Healthcare"
   },
   "INDHOTEL": {
    "in_universe": true,
    "name": "Indian Hotels Co. Ltd.",
-   "price": 904.95,
+   "price": 911.4,
    "price_date": null,
    "sector": "Consumer Cyclical"
   },
   "INDIAMART": {
    "in_universe": true,
    "name": "Indiamart Intermesh Ltd.",
-   "price": 1463.4,
+   "price": 1487,
    "price_date": null,
    "sector": "Consumer Cyclical"
   },
   "INOXINDIA": {
    "in_universe": true,
    "name": "INOX India Ltd.",
-   "price": 2335.1,
+   "price": 2391.3,
    "price_date": null,
    "sector": "Industrials"
   },
   "INOXWIND": {
    "in_universe": true,
    "name": "Inox Wind Ltd.",
-   "price": 49.53,
+   "price": 50.1,
    "price_date": null,
    "sector": "Industrials"
   },
   "INTELLECT": {
    "in_universe": true,
    "name": "Intellect Design Arena Ltd.",
-   "price": 518.85,
+   "price": 532.65,
    "price_date": null,
    "sector": "Technology"
   },
   "J&KBANK": {
    "in_universe": true,
    "name": "Jammu & Kashmir Bank Ltd.",
-   "price": 143.23,
+   "price": 142.56,
    "price_date": null,
    "sector": "Financial Services"
   },
   "JUBLINGREA": {
    "in_universe": true,
    "name": "Jubilant Ingrevia Ltd.",
-   "price": 563.9,
+   "price": 565.5,
    "price_date": null,
    "sector": "Basic Materials"
   },
   "JUBLPHARMA": {
    "in_universe": false,
    "name": "Jubilant Pharmova Limited",
-   "price": 1129.0,
-   "price_date": "2026-12-15",
+   "price": 1115.85,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "KARURVYSYA": {
    "in_universe": true,
    "name": "Karur Vysya Bank Ltd.",
-   "price": 323.8,
+   "price": 321.4,
    "price_date": null,
    "sector": "Financial Services"
   },
   "KCP": {
    "in_universe": false,
    "name": "KCP Limited",
-   "price": 149.43,
-   "price_date": "2026-12-15",
+   "price": 149.25,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "LAURUSLABS": {
    "in_universe": true,
    "name": "Laurus Labs Ltd.",
-   "price": 2747.2,
+   "price": 2826.5,
    "price_date": null,
    "sector": "Healthcare"
   },
   "LTFOODS": {
    "in_universe": true,
    "name": "LT Foods Ltd.",
-   "price": 430,
+   "price": 431.55,
    "price_date": null,
    "sector": "Consumer Defensive"
   },
   "MRF": {
    "in_universe": true,
    "name": "MRF Ltd.",
-   "price": 131030,
+   "price": 131280,
    "price_date": null,
    "sector": "Consumer Cyclical"
   },
   "NATCOPHARM": {
    "in_universe": true,
    "name": "NATCO Pharma Ltd.",
-   "price": 827.3,
+   "price": 821.2,
    "price_date": null,
    "sector": "Healthcare"
   },
   "NAUKRI": {
    "in_universe": true,
    "name": "Info Edge (India) Ltd.",
-   "price": 1267.1,
+   "price": 1300,
    "price_date": null,
    "sector": "Communication Services"
   },
   "NAVINFLUOR": {
    "in_universe": true,
    "name": "Navin Fluorine International Ltd.",
-   "price": 11702,
+   "price": 11776,
    "price_date": null,
    "sector": "Basic Materials"
   },
   "NCC": {
    "in_universe": true,
    "name": "NCC Ltd.",
-   "price": 117.63,
+   "price": 118.3,
    "price_date": null,
    "sector": "Industrials"
   },
   "NEULANDLAB": {
    "in_universe": true,
    "name": "Neuland Laboratories Ltd.",
-   "price": 22745,
+   "price": 23290,
    "price_date": null,
    "sector": "Healthcare"
   },
   "NUVAMA": {
    "in_universe": true,
    "name": "Nuvama Wealth Management Ltd.",
-   "price": 1754.7,
+   "price": 1770.2,
    "price_date": null,
    "sector": "Financial Services"
   },
   "ORIENTBELL": {
    "in_universe": false,
    "name": "Orient Bell Limited",
-   "price": 364.05,
-   "price_date": "2026-12-15",
+   "price": 350.55,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "PAGEIND": {
    "in_universe": true,
    "name": "Page Industries Ltd.",
-   "price": 30680,
+   "price": 31200,
    "price_date": null,
    "sector": "Consumer Cyclical"
   },
   "PANAMAPET": {
    "in_universe": false,
    "name": "Panama Petrochem Limited",
-   "price": 457.25,
-   "price_date": "2026-12-15",
+   "price": 460.4,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "PATANJALI": {
    "in_universe": true,
    "name": "Patanjali Foods Ltd.",
-   "price": 331,
+   "price": 329.5,
    "price_date": null,
    "sector": "Consumer Defensive"
   },
   "PAYTM": {
    "in_universe": true,
    "name": "One 97 Communications Ltd.",
-   "price": 1638.1,
+   "price": 1649,
    "price_date": null,
    "sector": "Technology"
   },
   "PTCIL": {
    "in_universe": true,
    "name": "PTC Industries Ltd.",
-   "price": 25370,
+   "price": 24875,
    "price_date": null,
    "sector": "Industrials"
   },
   "RAMCOCEM": {
    "in_universe": true,
    "name": "The Ramco Cements Ltd.",
-   "price": 769.5,
+   "price": 772.95,
    "price_date": null,
    "sector": "Basic Materials"
   },
   "REDINGTON": {
    "in_universe": true,
    "name": "Redington Ltd.",
-   "price": 308.85,
+   "price": 307.65,
    "price_date": null,
    "sector": "Technology"
   },
   "RKFORGE": {
    "in_universe": true,
    "name": "Ramkrishna Forgings Ltd.",
-   "price": 902.15,
+   "price": 913.7,
    "price_date": null,
    "sector": "Industrials"
   },
   "RSYSTEMS": {
    "in_universe": false,
    "name": "R Systems International Limited",
-   "price": 277.6,
-   "price_date": "2026-12-15",
+   "price": 265.35,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "SAFARI": {
    "in_universe": false,
    "name": "Safari Industries (India) Limited",
-   "price": 1642.0,
-   "price_date": "2026-12-15",
+   "price": 1647.3,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "SANGAMIND": {
    "in_universe": false,
    "name": "Sangam (India) Limited",
-   "price": 726.9,
-   "price_date": "2026-12-15",
+   "price": 730.35,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "SARDAEN": {
    "in_universe": true,
    "name": "Sarda Energy and Minerals Ltd.",
-   "price": 451.1,
+   "price": 449.9,
    "price_date": null,
    "sector": "Basic Materials"
   },
   "SAREGAMA": {
    "in_universe": false,
    "name": "Saregama India Limited",
-   "price": 563.7,
-   "price_date": "2026-12-15",
+   "price": 541.95,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "SBFC": {
    "in_universe": false,
    "name": "SBFC Finance Limited",
-   "price": 77.62,
-   "price_date": "2026-12-15",
+   "price": 78.93,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "SCHNEIDER": {
    "in_universe": true,
    "name": "Schneider Electric Infrastructure Ltd.",
-   "price": 1073.6,
+   "price": 1068.9,
    "price_date": null,
    "sector": "Industrials"
   },
   "SHAILY": {
    "in_universe": false,
    "name": "Shaily Engineering Plastics Limited",
-   "price": 3538.6,
-   "price_date": "2026-12-15",
+   "price": 3455.9,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "SIGNATURE": {
    "in_universe": true,
    "name": "Signatureglobal (India) Ltd.",
-   "price": 835,
+   "price": 836.75,
    "price_date": null,
    "sector": "Real Estate"
   },
   "STARHEALTH": {
    "in_universe": true,
    "name": "Star Health and Allied Insurance Company Ltd.",
-   "price": 611.15,
+   "price": 614.4,
    "price_date": null,
    "sector": "Financial Services"
   },
   "SUNDARMFIN": {
    "in_universe": true,
    "name": "Sundaram Finance Ltd.",
-   "price": 4218.9,
+   "price": 4214.5,
    "price_date": null,
    "sector": "Financial Services"
   },
   "SUPREMEIND": {
    "in_universe": true,
    "name": "Supreme Industries Ltd.",
-   "price": 2988.7,
+   "price": 2995,
    "price_date": null,
    "sector": "Industrials"
   },
   "TATACOMM": {
    "in_universe": true,
    "name": "Tata Communications Ltd.",
-   "price": 1807.1,
+   "price": 1825.9,
    "price_date": null,
    "sector": "Communication Services"
   },
   "TEGA": {
    "in_universe": true,
    "name": "Tega Industries Ltd.",
-   "price": 1537.5,
+   "price": 1536,
    "price_date": null,
    "sector": "Industrials"
   },
   "THERMAX": {
    "in_universe": true,
    "name": "Thermax Ltd.",
-   "price": 2692.8,
+   "price": 2701.6,
    "price_date": null,
    "sector": "Industrials"
   },
   "TITAN": {
    "in_universe": true,
    "name": "Titan Company Ltd.",
-   "price": 4747.1,
+   "price": 4784.5,
    "price_date": null,
    "sector": "Consumer Cyclical"
   },
   "TMCV": {
    "in_universe": true,
    "name": "Tata Motors Ltd.",
-   "price": 413.1,
+   "price": 410.3,
    "price_date": null,
    "sector": "Consumer Cyclical"
   },
   "TMPV": {
    "in_universe": true,
    "name": "Tata Motors Passenger Vehicles Ltd.",
-   "price": 257.6,
+   "price": 261.6,
    "price_date": null,
    "sector": "Consumer Cyclical"
   },
   "TRITURBINE": {
    "in_universe": true,
    "name": "Triveni Turbine Ltd.",
-   "price": 475.85,
+   "price": 464.65,
    "price_date": null,
    "sector": "Industrials"
   },
   "UBL": {
    "in_universe": true,
    "name": "United Breweries Ltd.",
-   "price": 1302.9,
+   "price": 1307.5,
    "price_date": null,
    "sector": "Consumer Defensive"
   },
   "USHAMART": {
    "in_universe": true,
    "name": "Usha Martin Ltd.",
-   "price": 454.75,
+   "price": 428.6,
    "price_date": null,
    "sector": "Basic Materials"
   },
   "UTTAMSUGAR": {
    "in_universe": false,
    "name": "Uttam Sugar Mills Limited",
-   "price": 389.45,
-   "price_date": "2026-12-15",
+   "price": 376.05,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "VAIBHAVGBL": {
    "in_universe": false,
    "name": "Vaibhav Global Limited",
-   "price": 158.64,
-   "price_date": "2026-12-15",
+   "price": 152.82,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "VSTIND": {
    "in_universe": false,
    "name": "VST Industries Limited",
-   "price": 183.78,
-   "price_date": "2026-12-15",
+   "price": 185.3,
+   "price_date": "2026-12-16",
    "sector": "Unclassified"
   },
   "WELSPUNLIV": {
    "in_universe": true,
    "name": "Welspun Living Ltd.",
-   "price": 285.7,
+   "price": 291.1,
    "price_date": null,
    "sector": "Consumer Cyclical"
   },
   "WOCKPHARMA": {
    "in_universe": true,
    "name": "Wockhardt Ltd.",
-   "price": 2285.9,
+   "price": 2339.2,
    "price_date": null,
    "sector": "Healthcare"
   },
   "ZFCVINDIA": {
    "in_universe": true,
    "name": "ZF Commercial Vehicle Control Systems India Ltd.",
-   "price": 2045.1,
+   "price": 2064.6,
    "price_date": null,
    "sector": "Consumer Cyclical"
   }
  },
- "generated_at": "2026-12-16T08:13:46+00:00",
+ "generated_at": "2026-12-16T23:24:07+00:00",
  "investors": [
   {
    "alias": "DMart founder",
@@ -613,7 +613,7 @@
       "Shrikantadevi Radhakishan Damani"
      ],
      "holding_pct": 51.83,
-     "holding_value_cr": 119740.9,
+     "holding_value_cr": 117523.85,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "promoter",
@@ -632,7 +632,7 @@
       "BRIGHT STAR INVESTMENTS PRIVATE LIMITED"
      ],
      "holding_pct": 2.37,
-     "holding_value_cr": 1109.75,
+     "holding_value_cr": 1108.6,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -652,7 +652,7 @@
       "Radhakishan Shivkishan Damani"
      ],
      "holding_pct": 29.1,
-     "holding_value_cr": 908.43,
+     "holding_value_cr": 915.94,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -671,7 +671,7 @@
       "DERIVE TRADING AND RESORTS PRIVATE LIMITED"
      ],
      "holding_pct": 1.23,
-     "holding_value_cr": 423.75,
+     "holding_value_cr": 425.25,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -688,7 +688,7 @@
     "Financial Services"
    ],
    "type": "Individual HNI",
-   "value_cr": 122182.83
+   "value_cr": 119973.64
   },
   {
    "alias": null,
@@ -707,7 +707,7 @@
       "REKHA JHUNJHUNWALA"
      ],
      "holding_pct": 5.31,
-     "holding_value_cr": 22398.94,
+     "holding_value_cr": 22575.41,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -726,7 +726,7 @@
       "REKHA JHUNJHUNWALA"
      ],
      "holding_pct": 4.02,
-     "holding_value_cr": 2702.98,
+     "holding_value_cr": 2676.88,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -745,7 +745,7 @@
       "REKHA JHUNJHUNWALA"
      ],
      "holding_pct": 2.41,
-     "holding_value_cr": 2034.47,
+     "holding_value_cr": 2067.53,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -764,7 +764,7 @@
       "Rekha Jhunjhunwala"
      ],
      "holding_pct": 1.32,
-     "holding_value_cr": 2013.79,
+     "holding_value_cr": 2000.14,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -783,7 +783,7 @@
       "REKHA JHUNJHUNWALA"
      ],
      "holding_pct": 1.38,
-     "holding_value_cr": 1571.36,
+     "holding_value_cr": 1627.17,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -802,32 +802,13 @@
       "REKHA JHUNJHUNWALA"
      ],
      "holding_pct": 5.19,
-     "holding_value_cr": 1476.33,
+     "holding_value_cr": 1474.35,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
      "sector": "Financial Services",
      "shares_count": 3799000,
      "symbol": "CRISIL"
-    },
-    {
-     "companyName": "Karur Vysya Bank Ltd.",
-     "delta": {
-      "change": "unchanged",
-      "delta_pct": 0.0,
-      "previous_quarter_holding": 4.16
-     },
-     "filed_names": [
-      "Rekha Jhunjhunwala"
-     ],
-     "holding_pct": 4.16,
-     "holding_value_cr": 1301.19,
-     "in_universe": true,
-     "quarter": "Sep 2026",
-     "role": "public",
-     "sector": "Financial Services",
-     "shares_count": 40185019,
-     "symbol": "KARURVYSYA"
     },
     {
      "companyName": "Indian Hotels Co. Ltd.",
@@ -840,13 +821,32 @@
       "REKHA JHUNJHUNWALA"
      ],
      "holding_pct": 1.0,
-     "holding_value_cr": 1292.97,
+     "holding_value_cr": 1302.19,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
      "sector": "Consumer Cyclical",
      "shares_count": 14287765,
      "symbol": "INDHOTEL"
+    },
+    {
+     "companyName": "Karur Vysya Bank Ltd.",
+     "delta": {
+      "change": "unchanged",
+      "delta_pct": 0.0,
+      "previous_quarter_holding": 4.16
+     },
+     "filed_names": [
+      "Rekha Jhunjhunwala"
+     ],
+     "holding_pct": 4.16,
+     "holding_value_cr": 1291.55,
+     "in_universe": true,
+     "quarter": "Sep 2026",
+     "role": "public",
+     "sector": "Financial Services",
+     "shares_count": 40185019,
+     "symbol": "KARURVYSYA"
     },
     {
      "companyName": "Tata Motors Passenger Vehicles Ltd.",
@@ -859,7 +859,7 @@
       "Rekha Jhunjhunwala"
      ],
      "holding_pct": 1.32,
-     "holding_value_cr": 1257.04,
+     "holding_value_cr": 1276.56,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -878,7 +878,7 @@
       "REKHA JHUNJHUNWALA"
      ],
      "holding_pct": 6.43,
-     "holding_value_cr": 1156.55,
+     "holding_value_cr": 1143.08,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -897,7 +897,7 @@
       "REKHA JHUNJHUNWALA"
      ],
      "holding_pct": 3.04,
-     "holding_value_cr": 1092.18,
+     "holding_value_cr": 1097.99,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "promoter",
@@ -916,7 +916,7 @@
       "REKHA JHUNJHUNWALA"
      ],
      "holding_pct": 12.48,
-     "holding_value_cr": 921.43,
+     "holding_value_cr": 926.68,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -935,7 +935,7 @@
       "Rekha Jhunjhunwala"
      ],
      "holding_pct": 1.58,
-     "holding_value_cr": 813.32,
+     "holding_value_cr": 821.78,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -954,7 +954,7 @@
       "Rekha Jhunjhunwala"
      ],
      "holding_pct": 1.75,
-     "holding_value_cr": 648.51,
+     "holding_value_cr": 663.63,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -973,7 +973,7 @@
       "REKHA JHUNJHUNWALA"
      ],
      "holding_pct": 1.53,
-     "holding_value_cr": 419.67,
+     "holding_value_cr": 422.04,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -992,7 +992,7 @@
       "REKHA JHUNJHUNWALA"
      ],
      "holding_pct": 2.97,
-     "holding_value_cr": 267.03,
+     "holding_value_cr": 267.79,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1010,7 +1010,7 @@
     "Healthcare"
    ],
    "type": "Individual HNI",
-   "value_cr": 41367.76
+   "value_cr": 41634.77
   },
   {
    "alias": null,
@@ -1031,7 +1031,7 @@
       "Gopikishan Shivkishan Damani"
      ],
      "holding_pct": 15.09,
-     "holding_value_cr": 34856.03,
+     "holding_value_cr": 34210.66,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "promoter",
@@ -1047,7 +1047,7 @@
     "Consumer Defensive"
    ],
    "type": "Individual HNI",
-   "value_cr": 34856.03
+   "value_cr": 34210.66
   },
   {
    "alias": "Nalanda Capital",
@@ -1066,7 +1066,7 @@
       "NALANDA INDIA EQUITY FUND LIMITED"
      ],
      "holding_pct": 4.07,
-     "holding_value_cr": 2780.18,
+     "holding_value_cr": 2792.18,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1085,7 +1085,7 @@
       "Nalanda India Equity Fund Limited"
      ],
      "holding_pct": 9.18,
-     "holding_value_cr": 2672.66,
+     "holding_value_cr": 2727.66,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1104,7 +1104,7 @@
       "NALANDA INDIA EQUITY FUND LIMITED"
      ],
      "holding_pct": 2.8,
-     "holding_value_cr": 2297.98,
+     "holding_value_cr": 2357.65,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1123,7 +1123,7 @@
       "NALANDA INDIA EQUITY FUND LIMITED"
      ],
      "holding_pct": 4.06,
-     "holding_value_cr": 2255.13,
+     "holding_value_cr": 2259.43,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1142,32 +1142,13 @@
       "NALANDA INDIA EQUITY FUND LIMITED"
      ],
      "holding_pct": 3.58,
-     "holding_value_cr": 1678.5,
+     "holding_value_cr": 1676.75,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
      "sector": "Financial Services",
      "shares_count": 3978532,
      "symbol": "SUNDARMFIN"
-    },
-    {
-     "companyName": "Thermax Ltd.",
-     "delta": {
-      "change": "unchanged",
-      "delta_pct": 0.0,
-      "previous_quarter_holding": 5.13
-     },
-     "filed_names": [
-      "NALANDA INDIA EQUITY FUND LIMITED"
-     ],
-     "holding_pct": 5.13,
-     "holding_value_cr": 1647.47,
-     "in_universe": true,
-     "quarter": "Sep 2026",
-     "role": "public",
-     "sector": "Industrials",
-     "shares_count": 6118073,
-     "symbol": "THERMAX"
     },
     {
      "companyName": "Page Industries Ltd.",
@@ -1180,13 +1161,32 @@
       "Nalanda India Fund Limited"
      ],
      "holding_pct": 4.81,
-     "holding_value_cr": 1645.54,
+     "holding_value_cr": 1673.43,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
      "sector": "Consumer Cyclical",
      "shares_count": 536357,
      "symbol": "PAGEIND"
+    },
+    {
+     "companyName": "Thermax Ltd.",
+     "delta": {
+      "change": "unchanged",
+      "delta_pct": 0.0,
+      "previous_quarter_holding": 5.13
+     },
+     "filed_names": [
+      "NALANDA INDIA EQUITY FUND LIMITED"
+     ],
+     "holding_pct": 5.13,
+     "holding_value_cr": 1652.86,
+     "in_universe": true,
+     "quarter": "Sep 2026",
+     "role": "public",
+     "sector": "Industrials",
+     "shares_count": 6118073,
+     "symbol": "THERMAX"
     },
     {
      "companyName": "Berger Paints India Ltd.",
@@ -1199,7 +1199,7 @@
       "Nalanda India Fund Limited"
      ],
      "holding_pct": 2.59,
-     "holding_value_cr": 1329.88,
+     "holding_value_cr": 1318.12,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1218,7 +1218,7 @@
       "NALANDA INDIA EQUITY FUND LIMITED"
      ],
      "holding_pct": 8.67,
-     "holding_value_cr": 1139.51,
+     "holding_value_cr": 1153.08,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1237,7 +1237,7 @@
       "NALANDA INDIA FUND LIMITED"
      ],
      "holding_pct": 2.97,
-     "holding_value_cr": 1127.38,
+     "holding_value_cr": 1129.75,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1257,7 +1257,7 @@
       "NALANDA INDIA FUND LIMITED"
      ],
      "holding_pct": 7.37,
-     "holding_value_cr": 1114.75,
+     "holding_value_cr": 1088.51,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1276,7 +1276,7 @@
       "NALANDA INDIA EQUITY FUND LIMITED"
      ],
      "holding_pct": 7.71,
-     "holding_value_cr": 678.52,
+     "holding_value_cr": 689.46,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1295,7 +1295,7 @@
       "Nalanda India Equity Fund Limited"
      ],
      "holding_pct": 2.64,
-     "holding_value_cr": 474.67,
+     "holding_value_cr": 484.53,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1314,7 +1314,7 @@
       "NALANDA INDIA FUND LIMITED"
      ],
      "holding_pct": 6.58,
-     "holding_value_cr": 175.12,
+     "holding_value_cr": 168.69,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1332,7 +1332,7 @@
     "Communication Services"
    ],
    "type": "Institutional / PMS",
-   "value_cr": 21017.29
+   "value_cr": 21172.1
   },
   {
    "alias": null,
@@ -1351,7 +1351,7 @@
       "Akash Bhanshali"
      ],
      "holding_pct": 4.75,
-     "holding_value_cr": 2882.58,
+     "holding_value_cr": 2904.76,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1370,7 +1370,7 @@
       "AKASH BHANSHALI"
      ],
      "holding_pct": 1.32,
-     "holding_value_cr": 1964.72,
+     "holding_value_cr": 2021.43,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1389,7 +1389,7 @@
       "Akash Bhanshali"
      ],
      "holding_pct": 1.23,
-     "holding_value_cr": 1297.57,
+     "holding_value_cr": 1306.2,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1408,7 +1408,7 @@
       "AKASH BHANSHALI"
      ],
      "holding_pct": 1.42,
-     "holding_value_cr": 383.85,
+     "holding_value_cr": 391.1,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1427,7 +1427,7 @@
       "AKASH BHANSHALI"
      ],
      "holding_pct": 2.18,
-     "holding_value_cr": 365.54,
+     "holding_value_cr": 370.22,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1446,7 +1446,7 @@
       "Akash Bhanshali"
      ],
      "holding_pct": 1.35,
-     "holding_value_cr": 347.73,
+     "holding_value_cr": 346.2,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1465,7 +1465,7 @@
       "Akash Bhanshali"
      ],
      "holding_pct": 1.15,
-     "holding_value_cr": 270.09,
+     "holding_value_cr": 273.87,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1484,7 +1484,7 @@
       "AKASH BHANSHALI"
      ],
      "holding_pct": 1.75,
-     "holding_value_cr": 150.02,
+     "holding_value_cr": 151.75,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1503,7 +1503,7 @@
       "AKASH BHANSHALI"
      ],
      "holding_pct": 1.01,
-     "holding_value_cr": 148.98,
+     "holding_value_cr": 147.88,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1522,7 +1522,7 @@
       "AKASH BHANSHALI"
      ],
      "holding_pct": 1.52,
-     "holding_value_cr": 124.91,
+     "holding_value_cr": 125.36,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1540,7 +1540,7 @@
     "Technology"
    ],
    "type": "Individual HNI",
-   "value_cr": 7935.99
+   "value_cr": 8038.77
   },
   {
    "alias": "Malabar Investments",
@@ -1559,7 +1559,7 @@
       "MALABAR INDIA FUND LIMITED"
      ],
      "holding_pct": 4.66,
-     "holding_value_cr": 1360.45,
+     "holding_value_cr": 1393.04,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1578,7 +1578,7 @@
       "MALABAR INDIA FUND LIMITED"
      ],
      "holding_pct": 2.16,
-     "holding_value_cr": 441.86,
+     "holding_value_cr": 456.12,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1597,7 +1597,7 @@
       "Malabar India Fund Limited"
      ],
      "holding_pct": 5.16,
-     "holding_value_cr": 414.8,
+     "holding_value_cr": 416.14,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1616,7 +1616,7 @@
       "MALABAR INDIA FUND LIMITED"
      ],
      "holding_pct": 4.43,
-     "holding_value_cr": 364.25,
+     "holding_value_cr": 365.56,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1635,7 +1635,7 @@
       "Malabar India Fund Limited"
      ],
      "holding_pct": 2.9,
-     "holding_value_cr": 315.36,
+     "holding_value_cr": 303.19,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1654,7 +1654,7 @@
       "MALABAR INDIA FUND LIMITED"
      ],
      "holding_pct": 5.4,
-     "holding_value_cr": 143.73,
+     "holding_value_cr": 138.46,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1673,7 +1673,7 @@
       "MALABAR INDIA FUND LIMITED"
      ],
      "holding_pct": 1.21,
-     "holding_value_cr": 104.58,
+     "holding_value_cr": 106.34,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1691,7 +1691,7 @@
     "Financial Services"
    ],
    "type": "Institutional / PMS",
-   "value_cr": 3145.03
+   "value_cr": 3178.85
   },
   {
    "alias": null,
@@ -1710,7 +1710,7 @@
       "MUKUL MAHAVIR AGRAWAL"
      ],
      "holding_pct": 3.12,
-     "holding_value_cr": 909.8,
+     "holding_value_cr": 931.6,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1729,7 +1729,7 @@
       "MUKUL MAHAVIR AGRAWAL"
      ],
      "holding_pct": 1.35,
-     "holding_value_cr": 438.68,
+     "holding_value_cr": 442.55,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1748,7 +1748,7 @@
       "MUKUL MAHAVIR AGRAWAL"
      ],
      "holding_pct": 1.07,
-     "holding_value_cr": 405.92,
+     "holding_value_cr": 398.0,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1767,7 +1767,7 @@
       "MUKUL MAHAVIR AGRAWAL"
      ],
      "holding_pct": 1.5,
-     "holding_value_cr": 236.33,
+     "holding_value_cr": 235.22,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1786,7 +1786,7 @@
       "MUKUL MAHAVIR AGRAWAL"
      ],
      "holding_pct": 1.19,
-     "holding_value_cr": 210.44,
+     "holding_value_cr": 211.19,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1805,7 +1805,7 @@
       "Mukul Mahavir Agrawal"
      ],
      "holding_pct": 1.14,
-     "holding_value_cr": 180.44,
+     "holding_value_cr": 179.96,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1824,7 +1824,7 @@
       "MUKUL MAHAVIR AGRAWAL"
      ],
      "holding_pct": 1.12,
-     "holding_value_cr": 167.7,
+     "holding_value_cr": 168.3,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1841,7 +1841,7 @@
       "Mukul Mahavir Agrawal"
      ],
      "holding_pct": 1.33,
-     "holding_value_cr": 153.75,
+     "holding_value_cr": 153.6,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1860,7 +1860,7 @@
       "MUKUL MAHAVIR AGRAWAL"
      ],
      "holding_pct": 1.07,
-     "holding_value_cr": 77.83,
+     "holding_value_cr": 79.9,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1878,7 +1878,7 @@
     "Industrials"
    ],
    "type": "Individual HNI",
-   "value_cr": 2780.89
+   "value_cr": 2800.32
   },
   {
    "alias": null,
@@ -1897,7 +1897,7 @@
       "Nemish S Shah"
      ],
      "holding_pct": 5.68,
-     "holding_value_cr": 1758.5,
+     "holding_value_cr": 1774.0,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1916,7 +1916,7 @@
       "Nemish S Shah"
      ],
      "holding_pct": 1.69,
-     "holding_value_cr": 304.37,
+     "holding_value_cr": 310.69,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1933,7 +1933,7 @@
     "Industrials"
    ],
    "type": "Individual HNI",
-   "value_cr": 2062.87
+   "value_cr": 2084.69
   },
   {
    "alias": "Singularity Holdings",
@@ -1952,7 +1952,7 @@
       "MADHUSUDAN MURLIDHAR KELA"
      ],
      "holding_pct": 7.21,
-     "holding_value_cr": 1268.73,
+     "holding_value_cr": 1249.23,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1970,7 +1970,7 @@
       "SINGULARITY LARGE VALUE FUND III"
      ],
      "holding_pct": 2.91,
-     "holding_value_cr": 324.91,
+     "holding_value_cr": 322.47,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1989,7 +1989,7 @@
       "MADHURI MADHUSUDAN KELA"
      ],
      "holding_pct": 4.86,
-     "holding_value_cr": 177.41,
+     "holding_value_cr": 178.26,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2006,7 +2006,7 @@
     "Industrials"
    ],
    "type": "Individual HNI",
-   "value_cr": 1771.05
+   "value_cr": 1749.96
   },
   {
    "alias": null,
@@ -2025,7 +2025,7 @@
       "PLUTUS WEALTH MANAGEMENT LLP"
      ],
      "holding_pct": 8.53,
-     "holding_value_cr": 1501.47,
+     "holding_value_cr": 1478.39,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2041,7 +2041,7 @@
     "Financial Services"
    ],
    "type": "Institutional / PMS",
-   "value_cr": 1501.47
+   "value_cr": 1478.39
   },
   {
    "alias": "Abakkus Asset Manager",
@@ -2058,7 +2058,7 @@
       "Abakkus Flexi Cap Fund"
      ],
      "holding_pct": 1.15,
-     "holding_value_cr": 292.05,
+     "holding_value_cr": 289.66,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2075,7 +2075,7 @@
       "ABAKKUS FLEXI CAP FUND"
      ],
      "holding_pct": 1.33,
-     "holding_value_cr": 282.55,
+     "holding_value_cr": 289.35,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2092,7 +2092,7 @@
       "ABAKKUS SMALL CAP FUND"
      ],
      "holding_pct": 1.05,
-     "holding_value_cr": 243.45,
+     "holding_value_cr": 245.77,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2109,7 +2109,7 @@
       "ABAKKUS FLEXI CAP FUND"
      ],
      "holding_pct": 1.08,
-     "holding_value_cr": 212.67,
+     "holding_value_cr": 214.14,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2128,7 +2128,7 @@
       "ABAKKUS EMERGING OPPORTUNITIES FUND-1"
      ],
      "holding_pct": 1.15,
-     "holding_value_cr": 207.17,
+     "holding_value_cr": 204.76,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2146,7 +2146,7 @@
     "Consumer Cyclical"
    ],
    "type": "Institutional / PMS",
-   "value_cr": 1237.89
+   "value_cr": 1243.68
   },
   {
    "alias": "3P Investment Managers",
@@ -2173,7 +2173,7 @@
       "3P INDIA EQUITY FUND 1M"
      ],
      "holding_pct": 4.88,
-     "holding_value_cr": 490.74,
+     "holding_value_cr": 496.07,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2192,7 +2192,7 @@
       "3p India Equity Fund 1"
      ],
      "holding_pct": 1.25,
-     "holding_value_cr": 333.5,
+     "holding_value_cr": 335.17,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2211,7 +2211,7 @@
       "3P INDIA EQUITY FUND 1"
      ],
      "holding_pct": 1.17,
-     "holding_value_cr": 159.61,
+     "holding_value_cr": 150.43,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2229,42 +2229,7 @@
     "Basic Materials"
    ],
    "type": "Institutional / PMS",
-   "value_cr": 983.85
-  },
-  {
-   "alias": null,
-   "avatar_initials": "BT",
-   "description": "Individual investor.",
-   "exits": [],
-   "holdings": [
-    {
-     "companyName": "R Systems International Limited",
-     "delta": {
-      "change": "unchanged",
-      "delta_pct": 0.0,
-      "previous_quarter_holding": 20.47
-     },
-     "filed_names": [
-      "BHAVOOK TRIPATHI"
-     ],
-     "holding_pct": 20.47,
-     "holding_value_cr": 673.33,
-     "in_universe": false,
-     "quarter": "Sep 2026",
-     "role": "public",
-     "sector": "Unclassified",
-     "shares_count": 24255235,
-     "symbol": "RSYSTEMS"
-    }
-   ],
-   "id": "bhavook-tripathi",
-   "name": "Bhavook Tripathi",
-   "origin": "curated",
-   "top_sectors": [
-    "Unclassified"
-   ],
-   "type": "Individual HNI",
-   "value_cr": 673.33
+   "value_cr": 981.67
   },
   {
    "alias": null,
@@ -2283,7 +2248,7 @@
       "KEDIA SECURITIES PRIVATE LIMITED"
      ],
      "holding_pct": 1.01,
-     "holding_value_cr": 295.69,
+     "holding_value_cr": 302.77,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2303,7 +2268,7 @@
       "VIJAY KEDIA"
      ],
      "holding_pct": 20.91,
-     "holding_value_cr": 223.99,
+     "holding_value_cr": 219.87,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2322,7 +2287,7 @@
       "Vijay Kishanlal Kedia"
      ],
      "holding_pct": 1.0,
-     "holding_value_cr": 96.75,
+     "holding_value_cr": 96.85,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2341,7 +2306,7 @@
       "VIJAY KEDIA"
      ],
      "holding_pct": 2.04,
-     "holding_value_cr": 54.33,
+     "holding_value_cr": 52.34,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2358,7 +2323,42 @@
     "Industrials"
    ],
    "type": "Individual HNI",
-   "value_cr": 670.76
+   "value_cr": 671.83
+  },
+  {
+   "alias": null,
+   "avatar_initials": "BT",
+   "description": "Individual investor.",
+   "exits": [],
+   "holdings": [
+    {
+     "companyName": "R Systems International Limited",
+     "delta": {
+      "change": "unchanged",
+      "delta_pct": 0.0,
+      "previous_quarter_holding": 20.47
+     },
+     "filed_names": [
+      "BHAVOOK TRIPATHI"
+     ],
+     "holding_pct": 20.47,
+     "holding_value_cr": 643.61,
+     "in_universe": false,
+     "quarter": "Sep 2026",
+     "role": "public",
+     "sector": "Unclassified",
+     "shares_count": 24255235,
+     "symbol": "RSYSTEMS"
+    }
+   ],
+   "id": "bhavook-tripathi",
+   "name": "Bhavook Tripathi",
+   "origin": "curated",
+   "top_sectors": [
+    "Unclassified"
+   ],
+   "type": "Individual HNI",
+   "value_cr": 643.61
   },
   {
    "alias": null,
@@ -2384,7 +2384,7 @@
       "ASHISH KACHOLIA"
      ],
      "holding_pct": 3.22,
-     "holding_value_cr": 523.35,
+     "holding_value_cr": 511.12,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2403,7 +2403,7 @@
       "ASHISH KACHOLIA"
      ],
      "holding_pct": 1.61,
-     "holding_value_cr": 129.72,
+     "holding_value_cr": 130.14,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2419,7 +2419,7 @@
     "Unclassified"
    ],
    "type": "Individual HNI",
-   "value_cr": 653.07
+   "value_cr": 641.26
   },
   {
    "alias": "Old Bridge Capital",
@@ -2438,7 +2438,7 @@
       "OLD BRIDGE FOCUSED FUND"
      ],
      "holding_pct": 1.51,
-     "holding_value_cr": 253.41,
+     "holding_value_cr": 256.66,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2455,7 +2455,7 @@
       "OLD BRIDGE FOCUSED FUND"
      ],
      "holding_pct": 1.04,
-     "holding_value_cr": 250.96,
+     "holding_value_cr": 249.98,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2472,7 +2472,7 @@
     "Technology"
    ],
    "type": "Institutional / PMS",
-   "value_cr": 504.37
+   "value_cr": 506.64
   },
   {
    "alias": null,
@@ -2498,7 +2498,7 @@
       "Ashish Dhawan"
      ],
      "holding_pct": 1.33,
-     "holding_value_cr": 301.83,
+     "holding_value_cr": 298.31,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2514,7 +2514,7 @@
     "Financial Services"
    ],
    "type": "Individual HNI",
-   "value_cr": 301.83
+   "value_cr": 298.31
   },
   {
    "alias": null,
@@ -2533,7 +2533,7 @@
       "DOLLY KHANNA"
      ],
      "holding_pct": 1.02,
-     "holding_value_cr": 171.12,
+     "holding_value_cr": 173.08,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2549,7 +2549,7 @@
     "Energy"
    ],
    "type": "Individual HNI",
-   "value_cr": 171.12
+   "value_cr": 173.08
   },
   {
    "alias": null,
@@ -2568,7 +2568,7 @@
       "Anil Kumar Goel"
      ],
      "holding_pct": 3.67,
-     "holding_value_cr": 54.52,
+     "holding_value_cr": 52.65,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2587,7 +2587,7 @@
       "ANIL KUMAR GOEL"
      ],
      "holding_pct": 1.07,
-     "holding_value_cr": 29.72,
+     "holding_value_cr": 29.93,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2603,7 +2603,7 @@
     "Unclassified"
    ],
    "type": "Individual HNI",
-   "value_cr": 84.24
+   "value_cr": 82.58
   },
   {
    "alias": null,
@@ -2622,7 +2622,7 @@
       "RAMESH DAMANI"
      ],
      "holding_pct": 1.22,
-     "holding_value_cr": 33.88,
+     "holding_value_cr": 34.11,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2638,7 +2638,7 @@
     "Unclassified"
    ],
    "type": "Individual HNI",
-   "value_cr": 33.88
+   "value_cr": 34.11
   },
   {
    "alias": "Equity Intelligence India",
@@ -2657,7 +2657,7 @@
       "EQUITY INTELLIGENCE INDIA PRIVATE LIMITED"
      ],
      "holding_pct": 3.82,
-     "holding_value_cr": 20.53,
+     "holding_value_cr": 19.76,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2673,7 +2673,7 @@
     "Unclassified"
    ],
    "type": "Institutional / PMS",
-   "value_cr": 20.53
+   "value_cr": 19.76
   },
   {
    "alias": null,
@@ -2692,7 +2692,7 @@
       "AJAY UPADHYAYA"
      ],
      "holding_pct": 1.01,
-     "holding_value_cr": 605.58,
+     "holding_value_cr": 609.41,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2711,7 +2711,7 @@
       "Ajay Upadhyaya"
      ],
      "holding_pct": 1.76,
-     "holding_value_cr": 169.85,
+     "holding_value_cr": 170.03,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2728,7 +2728,7 @@
     "Industrials"
    ],
    "type": "Individual HNI",
-   "value_cr": 775.43
+   "value_cr": 779.44
   },
   {
    "alias": null,
@@ -2747,7 +2747,7 @@
       "GOVINDLAL M PARIKH"
      ],
      "holding_pct": 2.56,
-     "holding_value_cr": 293.9,
+     "holding_value_cr": 293.1,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2766,7 +2766,7 @@
       "GOVINDLAL M PARIKH"
      ],
      "holding_pct": 1.53,
-     "holding_value_cr": 278.7,
+     "holding_value_cr": 279.95,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2785,7 +2785,7 @@
       "GOVINDLAL M PARIKH"
      ],
      "holding_pct": 1.56,
-     "holding_value_cr": 29.98,
+     "holding_value_cr": 29.94,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2801,7 +2801,7 @@
     "Basic Materials"
    ],
    "type": "Individual HNI",
-   "value_cr": 602.58
+   "value_cr": 602.99
   },
   {
    "alias": null,
@@ -2820,7 +2820,7 @@
       "PRADEEP KUMAR AGARWAL"
      ],
      "holding_pct": 1.25,
-     "holding_value_cr": 450.16,
+     "holding_value_cr": 448.12,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2839,7 +2839,7 @@
       "Pradeep Kumar Agarwal"
      ],
      "holding_pct": 1.21,
-     "holding_value_cr": 141.95,
+     "holding_value_cr": 142.25,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2856,7 +2856,7 @@
     "Real Estate"
    ],
    "type": "Individual HNI",
-   "value_cr": 592.11
+   "value_cr": 590.37
   },
   {
    "alias": null,
@@ -2875,7 +2875,7 @@
       "HITESH SATISHCHANDRA DOSHI"
      ],
      "holding_pct": 2.01,
-     "holding_value_cr": 230.09,
+     "holding_value_cr": 229.47,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2894,7 +2894,7 @@
       "Hitesh Satishchandra Doshi"
      ],
      "holding_pct": 1.48,
-     "holding_value_cr": 203.22,
+     "holding_value_cr": 204.91,
      "in_universe": true,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2911,10 +2911,10 @@
     "Real Estate"
    ],
    "type": "Individual HNI",
-   "value_cr": 433.31
+   "value_cr": 434.38
   }
  ],
  "latest_period": "Sep 2026",
- "price_date": "2026-12-15",
+ "price_date": "2026-12-16",
  "source": "NSE shareholding pattern filings (XBRL)"
 }
