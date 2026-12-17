@@ -20,7 +20,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1285,
     "low_52w": 929.25,
     "face_value": 10,
-    "volume": 837233,
+    "volume": 825112,
     "pe_ratio": 42.67,
     "industry_pe": 18.88,
     "pb_ratio": 4.96,
@@ -88,7 +88,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 870526
+    "avg_volume_30d": 870122
   },
   {
     "symbol": "AADHARHFC",
@@ -699,7 +699,7 @@ export const STOCKS_DATA: Stock[] = [
     "face_value": 10,
     "volume": 137072,
     "pe_ratio": null,
-    "industry_pe": 41.13,
+    "industry_pe": 41.21,
     "pb_ratio": 3.06,
     "dividend_yield": 0.19,
     "book_value": 412.76,
@@ -1206,7 +1206,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1741.6,
     "low_52w": 812.7,
     "face_value": 10,
-    "volume": 1785793,
+    "volume": 1735038,
     "pe_ratio": 42.16,
     "industry_pe": 21.13,
     "pb_ratio": 5.04,
@@ -1274,7 +1274,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 2070661
+    "avg_volume_30d": 2068969
   },
   {
     "symbol": "ADANIENT",
@@ -2309,7 +2309,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 5890,
     "low_52w": 4947,
     "face_value": 10,
-    "volume": 85583,
+    "volume": 83237,
     "pe_ratio": 30.18,
     "industry_pe": 53.54,
     "pb_ratio": 4.2,
@@ -2377,7 +2377,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 158464
+    "avg_volume_30d": 158386
   },
   {
     "symbol": "AMBER",
@@ -2394,7 +2394,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 8842.5,
     "low_52w": 5510,
     "face_value": 10,
-    "volume": 308565,
+    "volume": 307950,
     "pe_ratio": 475.8,
     "industry_pe": 40.95,
     "pb_ratio": 5.27,
@@ -2462,7 +2462,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 375404
+    "avg_volume_30d": 375384
   },
   {
     "symbol": "AMBUJACEM",
@@ -2651,7 +2651,7 @@ export const STOCKS_DATA: Stock[] = [
     "face_value": 10,
     "volume": 960097,
     "pe_ratio": 24.34,
-    "industry_pe": 41.13,
+    "industry_pe": 41.21,
     "pb_ratio": 2.43,
     "dividend_yield": 0.22,
     "book_value": 168.32,
@@ -4177,7 +4177,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1128.6,
     "low_52w": 842.7,
     "face_value": 10,
-    "volume": 1024880,
+    "volume": 1006003,
     "pe_ratio": 22.96,
     "industry_pe": 18.88,
     "pb_ratio": 3.29,
@@ -4245,7 +4245,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "standalone",
-    "avg_volume_30d": 2162912
+    "avg_volume_30d": 2162282
   },
   {
     "symbol": "AUROPHARMA",
@@ -4262,7 +4262,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1917.1,
     "low_52w": 1121.7,
     "face_value": 10,
-    "volume": 789615,
+    "volume": 780594,
     "pe_ratio": 27.75,
     "industry_pe": 53.54,
     "pb_ratio": 2.8,
@@ -4330,7 +4330,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 1380397
+    "avg_volume_30d": 1380096
   },
   {
     "symbol": "AVANTIFEED",
@@ -4680,16 +4680,16 @@ export const STOCKS_DATA: Stock[] = [
     "bse_code": "544758",
     "sector": "Real Estate",
     "industry": "REIT - Office",
-    "current_price": 107.35,
-    "change": -0.87,
-    "change_pct": -0.8,
-    "market_cap": 36501,
+    "current_price": 107.56,
+    "change": -0.66,
+    "change_pct": -0.61,
+    "market_cap": 36572,
     "high_52w": 111.48,
     "low_52w": 102.38,
     "face_value": 10,
     "volume": 5067,
-    "pe_ratio": 41.13,
-    "industry_pe": 41.13,
+    "pe_ratio": 41.21,
+    "industry_pe": 41.21,
     "pb_ratio": 1.08,
     "dividend_yield": 5.84,
     "book_value": 99.61,
@@ -4723,7 +4723,7 @@ export const STOCKS_DATA: Stock[] = [
     "interest_coverage": 4.41,
     "current_ratio": null,
     "piotroski_score": 8,
-    "altman_z_score": 4438.5,
+    "altman_z_score": 4444.86,
     "debtor_days": null,
     "inventory_days": null,
     "days_payable": null,
@@ -4746,9 +4746,9 @@ export const STOCKS_DATA: Stock[] = [
     "public_holding": 47.88,
     "dma_50": 106.05,
     "dma_200": null,
-    "rsi_14": 56.43,
-    "distance_52w_high": -3.7,
-    "distance_52w_low": 4.85,
+    "rsi_14": 58.24,
+    "distance_52w_high": -3.52,
+    "distance_52w_low": 5.06,
     "piotroski_assessed": 8,
     "nse_industry": "Realty",
     "isin": "INE2OVN25015",
@@ -4854,7 +4854,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 2105,
     "low_52w": 1631.8,
     "face_value": 10,
-    "volume": 640934,
+    "volume": 628453,
     "pe_ratio": 29.13,
     "industry_pe": 18.88,
     "pb_ratio": 3.54,
@@ -4922,7 +4922,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 1200395
+    "avg_volume_30d": 1199979
   },
   {
     "symbol": "BAJAJHFL",
@@ -6888,7 +6888,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 2016.7,
     "low_52w": 1445.3,
     "face_value": 10,
-    "volume": 185687,
+    "volume": 182021,
     "pe_ratio": 67.53,
     "industry_pe": 40.75,
     "pb_ratio": 10.34,
@@ -6956,7 +6956,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 484243
+    "avg_volume_30d": 484121
   },
   {
     "symbol": "BOSCHLTD",
@@ -7145,7 +7145,7 @@ export const STOCKS_DATA: Stock[] = [
     "face_value": 10,
     "volume": 120685,
     "pe_ratio": 27.04,
-    "industry_pe": 41.13,
+    "industry_pe": 41.21,
     "pb_ratio": 2.74,
     "dividend_yield": 0.33,
     "book_value": 219.52,
@@ -7228,7 +7228,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 6185,
     "low_52w": 4537.9,
     "face_value": 10,
-    "volume": 245575,
+    "volume": 238274,
     "pe_ratio": 44.96,
     "industry_pe": 46.8,
     "pb_ratio": 27.66,
@@ -7296,7 +7296,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 359217
+    "avg_volume_30d": 358974
   },
   {
     "symbol": "BSE",
@@ -10281,7 +10281,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 2408.2,
     "low_52w": 1673.7,
     "face_value": 10,
-    "volume": 231811,
+    "volume": 228511,
     "pe_ratio": 39.59,
     "industry_pe": 27.81,
     "pb_ratio": 4.6,
@@ -10349,7 +10349,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 261949
+    "avg_volume_30d": 261839
   },
   {
     "symbol": "CPPLUS",
@@ -10875,7 +10875,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 6027.5,
     "low_52w": 3928.3,
     "face_value": 10,
-    "volume": 347192,
+    "volume": 334197,
     "pe_ratio": 52.62,
     "industry_pe": 40.75,
     "pb_ratio": 14.28,
@@ -10943,7 +10943,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 917837
+    "avg_volume_30d": 917403
   },
   {
     "symbol": "CUPID",
@@ -11897,7 +11897,7 @@ export const STOCKS_DATA: Stock[] = [
     "face_value": 10,
     "volume": 1402549,
     "pe_ratio": 43.89,
-    "industry_pe": 41.13,
+    "industry_pe": 41.21,
     "pb_ratio": 4.39,
     "dividend_yield": 1,
     "book_value": 183.91,
@@ -13250,7 +13250,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 3872.1,
     "low_52w": 2125.4,
     "face_value": 10,
-    "volume": 654190,
+    "volume": 647321,
     "pe_ratio": 69.11,
     "industry_pe": 40.75,
     "pb_ratio": 20.53,
@@ -13317,7 +13317,7 @@ export const STOCKS_DATA: Stock[] = [
     "isin": "INE1NPP01017",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "standalone",
-    "avg_volume_30d": 772430
+    "avg_volume_30d": 772201
   },
   {
     "symbol": "ESCORTS",
@@ -15284,7 +15284,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 114.98,
     "low_52w": 84.75,
     "face_value": 10,
-    "volume": 9057641,
+    "volume": 8976861,
     "pe_ratio": 226.59,
     "industry_pe": 40.75,
     "pb_ratio": null,
@@ -15352,7 +15352,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 25279489
+    "avg_volume_30d": 25276796
   },
   {
     "symbol": "GODFRYPHLP",
@@ -15626,7 +15626,7 @@ export const STOCKS_DATA: Stock[] = [
     "face_value": 10,
     "volume": 920667,
     "pe_ratio": 41.52,
-    "industry_pe": 41.13,
+    "industry_pe": 41.21,
     "pb_ratio": 2.89,
     "dividend_yield": 0.55,
     "book_value": 642.98,
@@ -17574,7 +17574,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 499.05,
     "low_52w": 319.15,
     "face_value": 10,
-    "volume": 2148469,
+    "volume": 2055993,
     "pe_ratio": 57.89,
     "industry_pe": 10.86,
     "pb_ratio": 1.58,
@@ -17642,7 +17642,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 4909046
+    "avg_volume_30d": 4905963
   },
   {
     "symbol": "HINDUNILVR",
@@ -18589,7 +18589,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 688.45,
     "low_52w": 407,
     "face_value": 10,
-    "volume": 2042772,
+    "volume": 2033753,
     "pe_ratio": 37.59,
     "industry_pe": 18.88,
     "pb_ratio": 4.84,
@@ -18654,7 +18654,7 @@ export const STOCKS_DATA: Stock[] = [
     "piotroski_assessed": 8,
     "nse_industry": "Financial Services",
     "isin": "INE726G01019",
-    "avg_volume_30d": 1625096
+    "avg_volume_30d": 1624796
   },
   {
     "symbol": "IDBI",
@@ -19689,7 +19689,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 991.55,
     "low_52w": 772.4,
     "face_value": 10,
-    "volume": 1237700,
+    "volume": 1220475,
     "pe_ratio": 9.13,
     "industry_pe": 18.88,
     "pb_ratio": 1.39,
@@ -19757,7 +19757,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 1821183
+    "avg_volume_30d": 1820609
   },
   {
     "symbol": "INDIGO",
@@ -19774,7 +19774,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 5820,
     "low_52w": 3943.5,
     "face_value": 10,
-    "volume": 851304,
+    "volume": 841769,
     "pe_ratio": null,
     "industry_pe": 40.75,
     "pb_ratio": 44.2,
@@ -19842,7 +19842,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 880246
+    "avg_volume_30d": 879928
   },
   {
     "symbol": "INDUSINDBK",
@@ -19859,7 +19859,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1069.3,
     "low_52w": 752.45,
     "face_value": 10,
-    "volume": 1895225,
+    "volume": 1855206,
     "pe_ratio": 25.64,
     "industry_pe": 18.88,
     "pb_ratio": 1.13,
@@ -19927,7 +19927,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 3822700
+    "avg_volume_30d": 3821366
   },
   {
     "symbol": "INDUSTOWER",
@@ -19944,7 +19944,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 477.75,
     "low_52w": 360,
     "face_value": 10,
-    "volume": 2001046,
+    "volume": 1914246,
     "pe_ratio": 13.95,
     "industry_pe": 38.07,
     "pb_ratio": 2.51,
@@ -20012,7 +20012,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 3074425
+    "avg_volume_30d": 3071532
   },
   {
     "symbol": "INFY",
@@ -21643,7 +21643,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1288.8,
     "low_52w": 986,
     "face_value": 10,
-    "volume": 302501,
+    "volume": 298244,
     "pe_ratio": 39.36,
     "industry_pe": 27.81,
     "pb_ratio": 2.15,
@@ -21711,7 +21711,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 865530
+    "avg_volume_30d": 865388
   },
   {
     "symbol": "JIOFIN",
@@ -22322,7 +22322,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 602.05,
     "low_52w": 440.05,
     "face_value": 10,
-    "volume": 782580,
+    "volume": 773445,
     "pe_ratio": 38.7,
     "industry_pe": 21.13,
     "pb_ratio": 2.47,
@@ -22390,7 +22390,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 2352922
+    "avg_volume_30d": 2352618
   },
   {
     "symbol": "JSWINFRA",
@@ -22492,7 +22492,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1358.6,
     "low_52w": 1079.3,
     "face_value": 10,
-    "volume": 1487383,
+    "volume": 1455302,
     "pe_ratio": 11.28,
     "industry_pe": 27.81,
     "pb_ratio": 2.83,
@@ -22560,7 +22560,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 2056316
+    "avg_volume_30d": 2055246
   },
   {
     "symbol": "JUBLFOOD",
@@ -22577,7 +22577,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 568.5,
     "low_52w": 404,
     "face_value": 10,
-    "volume": 1685469,
+    "volume": 1658965,
     "pe_ratio": 75.58,
     "industry_pe": 40.95,
     "pb_ratio": 11.3,
@@ -22645,7 +22645,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 2020974
+    "avg_volume_30d": 2020091
   },
   {
     "symbol": "JUBLINGREA",
@@ -24954,7 +24954,7 @@ export const STOCKS_DATA: Stock[] = [
     "face_value": 10,
     "volume": 1201291,
     "pe_ratio": 28.42,
-    "industry_pe": 41.13,
+    "industry_pe": 41.21,
     "pb_ratio": 4.88,
     "dividend_yield": 0.34,
     "book_value": 253.12,
@@ -25887,7 +25887,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 2822.1,
     "low_52w": 1927.4,
     "face_value": 10,
-    "volume": 620582,
+    "volume": 616101,
     "pe_ratio": 51.82,
     "industry_pe": 53.54,
     "pb_ratio": 6.6,
@@ -25955,7 +25955,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 472036
+    "avg_volume_30d": 471886
   },
   {
     "symbol": "MARICO",
@@ -26057,7 +26057,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 17292,
     "low_52w": 11170,
     "face_value": 10,
-    "volume": 225150,
+    "volume": 220968,
     "pe_ratio": 31.57,
     "industry_pe": 40.95,
     "pb_ratio": 3.9,
@@ -26125,7 +26125,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 608888
+    "avg_volume_30d": 608749
   },
   {
     "symbol": "MAXHEALTH",
@@ -27838,7 +27838,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1378.4,
     "low_52w": 925.95,
     "face_value": 10,
-    "volume": 411605,
+    "volume": 401529,
     "pe_ratio": 46.46,
     "industry_pe": 38.07,
     "pb_ratio": 1.77,
@@ -27906,7 +27906,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 1214996
+    "avg_volume_30d": 1214660
   },
   {
     "symbol": "NAVA",
@@ -28263,7 +28263,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1540,
     "low_52w": 1166.8,
     "face_value": 10,
-    "volume": 1062050,
+    "volume": 967015,
     "pe_ratio": 61.56,
     "industry_pe": 46.8,
     "pb_ratio": 43.43,
@@ -28330,7 +28330,7 @@ export const STOCKS_DATA: Stock[] = [
     "isin": "INE239A01024",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 1324060
+    "avg_volume_30d": 1320892
   },
   {
     "symbol": "NETWEB",
@@ -29448,9 +29448,9 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1985.9,
     "low_52w": 1411.5,
     "face_value": 10,
-    "volume": 242586,
+    "volume": 227799,
     "pe_ratio": 25.6,
-    "industry_pe": 41.13,
+    "industry_pe": 41.21,
     "pb_ratio": 3.53,
     "dividend_yield": 0.41,
     "book_value": 525.09,
@@ -29516,7 +29516,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 509864
+    "avg_volume_30d": 509372
   },
   {
     "symbol": "OFSS",
@@ -30465,7 +30465,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 6563.5,
     "low_52w": 4298.5,
     "face_value": 10,
-    "volume": 280667,
+    "volume": 272961,
     "pe_ratio": 54.19,
     "industry_pe": 30.83,
     "pb_ratio": 11.38,
@@ -30533,7 +30533,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 495901
+    "avg_volume_30d": 495644
   },
   {
     "symbol": "PETRONET",
@@ -30892,7 +30892,7 @@ export const STOCKS_DATA: Stock[] = [
     "face_value": 10,
     "volume": 385393,
     "pe_ratio": 63.18,
-    "industry_pe": 41.13,
+    "industry_pe": 41.21,
     "pb_ratio": 9.06,
     "dividend_yield": 11,
     "book_value": 254.5,
@@ -32162,9 +32162,9 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1891.9,
     "low_52w": 1126.5,
     "face_value": 10,
-    "volume": 1337170,
+    "volume": 1328228,
     "pe_ratio": 78.43,
-    "industry_pe": 41.13,
+    "industry_pe": 41.21,
     "pb_ratio": 4.4,
     "dividend_yield": 11,
     "book_value": 386.27,
@@ -32230,7 +32230,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 927556
+    "avg_volume_30d": 927258
   },
   {
     "symbol": "PRIVISCL",
@@ -32586,7 +32586,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 4808.6,
     "low_52w": 2541.2,
     "face_value": 10,
-    "volume": 428777,
+    "volume": 404245,
     "pe_ratio": 74.43,
     "industry_pe": 46.8,
     "pb_ratio": 16.15,
@@ -32654,7 +32654,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 414267
+    "avg_volume_30d": 413449
   },
   {
     "symbol": "RAILTEL",
@@ -34368,7 +34368,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 901.55,
     "low_52w": 525,
     "face_value": 10,
-    "volume": 523110,
+    "volume": 475954,
     "pe_ratio": 20.44,
     "industry_pe": 18.88,
     "pb_ratio": 3.1,
@@ -34436,7 +34436,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "standalone",
-    "avg_volume_30d": 1170836
+    "avg_volume_30d": 1169264
   },
   {
     "symbol": "SBILIFE",
@@ -34453,7 +34453,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 2109.6,
     "low_52w": 1633,
     "face_value": 10,
-    "volume": 1140454,
+    "volume": 1122984,
     "pe_ratio": 68.5,
     "industry_pe": 18.88,
     "pb_ratio": 8.86,
@@ -34518,7 +34518,7 @@ export const STOCKS_DATA: Stock[] = [
     "piotroski_assessed": 8,
     "nse_industry": "Financial Services",
     "isin": "INE123W01016",
-    "avg_volume_30d": 1019745
+    "avg_volume_30d": 1019163
   },
   {
     "symbol": "SBIN",
@@ -34875,7 +34875,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 27840,
     "low_52w": 21600,
     "face_value": 10,
-    "volume": 34786,
+    "volume": 34573,
     "pe_ratio": 53.17,
     "industry_pe": 27.81,
     "pb_ratio": 3.53,
@@ -34943,7 +34943,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 20478
+    "avg_volume_30d": 20471
   },
   {
     "symbol": "SHRIPISTON",
@@ -35302,7 +35302,7 @@ export const STOCKS_DATA: Stock[] = [
     "face_value": 10,
     "volume": 292845,
     "pe_ratio": 10.56,
-    "industry_pe": 41.13,
+    "industry_pe": 41.21,
     "pb_ratio": 6.37,
     "dividend_yield": 0,
     "book_value": 136.56,
@@ -35472,7 +35472,7 @@ export const STOCKS_DATA: Stock[] = [
     "face_value": 10,
     "volume": 81570,
     "pe_ratio": 73.63,
-    "industry_pe": 41.13,
+    "industry_pe": 41.21,
     "pb_ratio": 2.97,
     "dividend_yield": 0.45,
     "book_value": 442.54,
@@ -35555,7 +35555,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 22455,
     "low_52w": 11772,
     "face_value": 10,
-    "volume": 68987,
+    "volume": 68432,
     "pe_ratio": 78.78,
     "industry_pe": 27.81,
     "pb_ratio": 23.47,
@@ -35623,7 +35623,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 124501
+    "avg_volume_30d": 124483
   },
   {
     "symbol": "SONACOMS",
@@ -36147,7 +36147,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 2084.3,
     "low_52w": 1589.3,
     "face_value": 10,
-    "volume": 3213443,
+    "volume": 3105367,
     "pe_ratio": 45.4,
     "industry_pe": 53.54,
     "pb_ratio": 5.57,
@@ -36215,7 +36215,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 2505786
+    "avg_volume_30d": 2502184
   },
   {
     "symbol": "SUNTV",
@@ -37165,7 +37165,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1271,
     "low_52w": 936.5,
     "face_value": 10,
-    "volume": 729658,
+    "volume": 691343,
     "pe_ratio": 66.92,
     "industry_pe": 46.8,
     "pb_ratio": 5.14,
@@ -37233,7 +37233,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 1340408
+    "avg_volume_30d": 1339131
   },
   {
     "symbol": "TATAELXSI",
@@ -38524,7 +38524,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 3307.9,
     "low_52w": 2080,
     "face_value": 10,
-    "volume": 213091,
+    "volume": 211242,
     "pe_ratio": 61.09,
     "industry_pe": 40.75,
     "pb_ratio": 5.03,
@@ -38592,7 +38592,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 370201
+    "avg_volume_30d": 370139
   },
   {
     "symbol": "TIMKEN",
@@ -39033,7 +39033,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 5184.5,
     "low_52w": 3759.5,
     "face_value": 10,
-    "volume": 171148,
+    "volume": 164387,
     "pe_ratio": 89.28,
     "industry_pe": 53.54,
     "pb_ratio": 10.71,
@@ -39101,7 +39101,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 408129
+    "avg_volume_30d": 407904
   },
   {
     "symbol": "TORNTPOWER",
@@ -39798,7 +39798,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 13052,
     "low_52w": 10362,
     "face_value": 10,
-    "volume": 162015,
+    "volume": 158642,
     "pe_ratio": 40.75,
     "industry_pe": 27.81,
     "pb_ratio": 4.82,
@@ -39866,7 +39866,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 260645
+    "avg_volume_30d": 260532
   },
   {
     "symbol": "UNIONBANK",
@@ -39968,7 +39968,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1556,
     "low_52w": 1218.8,
     "face_value": 10,
-    "volume": 224945,
+    "volume": 211072,
     "pe_ratio": 59.29,
     "industry_pe": 46.8,
     "pb_ratio": 11.01,
@@ -40036,7 +40036,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 639656
+    "avg_volume_30d": 639193
   },
   {
     "symbol": "UNOMINDA",
@@ -40053,7 +40053,7 @@ export const STOCKS_DATA: Stock[] = [
     "high_52w": 1451.6,
     "low_52w": 1013.2,
     "face_value": 10,
-    "volume": 731791,
+    "volume": 714949,
     "pe_ratio": 62.01,
     "industry_pe": 40.95,
     "pb_ratio": 10.98,
@@ -40121,7 +40121,7 @@ export const STOCKS_DATA: Stock[] = [
     "annual_source": "NSE XBRL",
     "quarterly_source": "NSE XBRL",
     "quarterly_basis": "consolidated",
-    "avg_volume_30d": 1282971
+    "avg_volume_30d": 1282409
   },
   {
     "symbol": "UPL",
