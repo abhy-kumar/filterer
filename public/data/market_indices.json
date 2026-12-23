@@ -19,9 +19,9 @@
       "symbol": "^BSESN",
       "name": "SENSEX",
       "exchange": "BSE",
-      "price": 82965.33,
-      "change": -689.07,
-      "changePct": -0.82,
+      "price": 82815.05,
+      "change": -839.35,
+      "changePct": -1.0,
       "previousClose": 83654.4,
       "dayHigh": 83070.55,
       "dayLow": 82347.31,
@@ -85,6 +85,6 @@
       "low52w": 23560.1
     }
   ],
-  "lastUpdated": "2026-12-23T10:41:02.451042Z",
+  "lastUpdated": "2026-12-23T17:15:35.583019Z",
   "source": "Yahoo Finance (yfinance)"
 }
