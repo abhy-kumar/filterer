@@ -59,8 +59,8 @@
   "ATULAUTO": {
    "in_universe": false,
    "name": "Atul Auto Limited",
-   "price": 381.35,
-   "price_date": "2026-12-24",
+   "price": 374.5,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "BEML": {
@@ -255,8 +255,8 @@
   "JUBLPHARMA": {
    "in_universe": false,
    "name": "Jubilant Pharmova Limited",
-   "price": 1173.35,
-   "price_date": "2026-12-24",
+   "price": 1170.35,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "KARURVYSYA": {
@@ -269,8 +269,8 @@
   "KCP": {
    "in_universe": false,
    "name": "KCP Limited",
-   "price": 140.65,
-   "price_date": "2026-12-24",
+   "price": 139.91,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "LAURUSLABS": {
@@ -339,8 +339,8 @@
   "ORIENTBELL": {
    "in_universe": false,
    "name": "Orient Bell Limited",
-   "price": 321.8,
-   "price_date": "2026-12-24",
+   "price": 313.5,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "PAGEIND": {
@@ -353,8 +353,8 @@
   "PANAMAPET": {
    "in_universe": false,
    "name": "Panama Petrochem Limited",
-   "price": 429.25,
-   "price_date": "2026-12-24",
+   "price": 431.95,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "PATANJALI": {
@@ -402,22 +402,22 @@
   "RSYSTEMS": {
    "in_universe": false,
    "name": "R Systems International Limited",
-   "price": 253.19,
-   "price_date": "2026-12-24",
+   "price": 252.38,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "SAFARI": {
    "in_universe": false,
    "name": "Safari Industries (India) Limited",
-   "price": 1688.9,
-   "price_date": "2026-12-24",
+   "price": 1641.4,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "SANGAMIND": {
    "in_universe": false,
    "name": "Sangam (India) Limited",
-   "price": 719.0,
-   "price_date": "2026-12-24",
+   "price": 699.95,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "SARDAEN": {
@@ -430,15 +430,15 @@
   "SAREGAMA": {
    "in_universe": false,
    "name": "Saregama India Limited",
-   "price": 565.65,
-   "price_date": "2026-12-24",
+   "price": 554.5,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "SBFC": {
    "in_universe": false,
    "name": "SBFC Finance Limited",
-   "price": 80.0,
-   "price_date": "2026-12-24",
+   "price": 79.5,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "SCHNEIDER": {
@@ -451,8 +451,8 @@
   "SHAILY": {
    "in_universe": false,
    "name": "Shaily Engineering Plastics Limited",
-   "price": 3868.3,
-   "price_date": "2026-12-24",
+   "price": 3789.8,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "SIGNATURE": {
@@ -549,22 +549,22 @@
   "UTTAMSUGAR": {
    "in_universe": false,
    "name": "Uttam Sugar Mills Limited",
-   "price": 353.6,
-   "price_date": "2026-12-24",
+   "price": 339.1,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "VAIBHAVGBL": {
    "in_universe": false,
    "name": "Vaibhav Global Limited",
-   "price": 152.08,
-   "price_date": "2026-12-24",
+   "price": 148.57,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "VSTIND": {
    "in_universe": false,
    "name": "VST Industries Limited",
-   "price": 186.67,
-   "price_date": "2026-12-24",
+   "price": 185.45,
+   "price_date": "2026-12-28",
    "sector": "Unclassified"
   },
   "WELSPUNLIV": {
@@ -589,7 +589,7 @@
    "sector": "Consumer Cyclical"
   }
  },
- "generated_at": "2026-12-26T20:07:38+00:00",
+ "generated_at": "2026-12-29T01:01:48+00:00",
  "investors": [
   {
    "alias": "DMart founder",
@@ -652,7 +652,7 @@
       "Radhakishan Shivkishan Damani"
      ],
      "holding_pct": 29.1,
-     "holding_value_cr": 922.71,
+     "holding_value_cr": 916.68,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -688,7 +688,7 @@
     "Financial Services"
    ],
    "type": "Individual HNI",
-   "value_cr": 118306.73
+   "value_cr": 118300.7
   },
   {
    "alias": null,
@@ -878,7 +878,7 @@
       "REKHA JHUNJHUNWALA"
      ],
      "holding_pct": 6.43,
-     "holding_value_cr": 1201.98,
+     "holding_value_cr": 1198.91,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1010,7 +1010,7 @@
     "Healthcare"
    ],
    "type": "Individual HNI",
-   "value_cr": 41366.3
+   "value_cr": 41363.23
   },
   {
    "alias": null,
@@ -1314,7 +1314,7 @@
       "NALANDA INDIA FUND LIMITED"
      ],
      "holding_pct": 6.58,
-     "holding_value_cr": 167.88,
+     "holding_value_cr": 164.0,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1332,7 +1332,7 @@
     "Communication Services"
    ],
    "type": "Institutional / PMS",
-   "value_cr": 20430.34
+   "value_cr": 20426.46
   },
   {
    "alias": null,
@@ -1597,7 +1597,7 @@
       "Malabar India Fund Limited"
      ],
      "holding_pct": 5.16,
-     "holding_value_cr": 426.64,
+     "holding_value_cr": 414.64,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1635,7 +1635,7 @@
       "Malabar India Fund Limited"
      ],
      "holding_pct": 2.9,
-     "holding_value_cr": 316.45,
+     "holding_value_cr": 310.21,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1654,7 +1654,7 @@
       "MALABAR INDIA FUND LIMITED"
      ],
      "holding_pct": 5.4,
-     "holding_value_cr": 137.79,
+     "holding_value_cr": 134.61,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1673,7 +1673,7 @@
       "MALABAR INDIA FUND LIMITED"
      ],
      "holding_pct": 1.21,
-     "holding_value_cr": 107.78,
+     "holding_value_cr": 107.11,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -1691,7 +1691,7 @@
     "Financial Services"
    ],
    "type": "Institutional / PMS",
-   "value_cr": 3232.94
+   "value_cr": 3210.85
   },
   {
    "alias": null,
@@ -1993,25 +1993,6 @@
      "symbol": "ZFCVINDIA"
     },
     {
-     "companyName": "Jubilant Pharmova Limited",
-     "delta": {
-      "change": "unchanged",
-      "delta_pct": 0.0,
-      "previous_quarter_holding": 1.15
-     },
-     "filed_names": [
-      "ABAKKUS EMERGING OPPORTUNITIES FUND-1"
-     ],
-     "holding_pct": 1.15,
-     "holding_value_cr": 215.31,
-     "in_universe": false,
-     "quarter": "Sep 2026",
-     "role": "public",
-     "sector": "Unclassified",
-     "shares_count": 1835028,
-     "symbol": "JUBLPHARMA"
-    },
-    {
      "companyName": "BEML Ltd.",
      "delta": {
       "change": "new"
@@ -2027,6 +2008,25 @@
      "sector": "Industrials",
      "shares_count": 903225,
      "symbol": "BEML"
+    },
+    {
+     "companyName": "Jubilant Pharmova Limited",
+     "delta": {
+      "change": "unchanged",
+      "delta_pct": 0.0,
+      "previous_quarter_holding": 1.15
+     },
+     "filed_names": [
+      "ABAKKUS EMERGING OPPORTUNITIES FUND-1"
+     ],
+     "holding_pct": 1.15,
+     "holding_value_cr": 214.76,
+     "in_universe": false,
+     "quarter": "Sep 2026",
+     "role": "public",
+     "sector": "Unclassified",
+     "shares_count": 1835028,
+     "symbol": "JUBLPHARMA"
     }
    ],
    "id": "sunil-singhania",
@@ -2038,7 +2038,7 @@
     "Consumer Cyclical"
    ],
    "type": "Institutional / PMS",
-   "value_cr": 1307.5
+   "value_cr": 1306.95
   },
   {
    "alias": "Singularity Holdings",
@@ -2094,7 +2094,7 @@
       "MADHURI MADHUSUDAN KELA"
      ],
      "holding_pct": 4.86,
-     "holding_value_cr": 175.49,
+     "holding_value_cr": 170.84,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2111,7 +2111,7 @@
     "Industrials"
    ],
    "type": "Individual HNI",
-   "value_cr": 1073.02
+   "value_cr": 1068.37
   },
   {
    "alias": "3P Investment Managers",
@@ -2198,67 +2198,6 @@
   },
   {
    "alias": null,
-   "avatar_initials": "AK",
-   "description": "Individual investor.",
-   "exits": [
-    {
-     "companyName": "Fineotex Chemical Limited",
-     "previous_quarter_holding": 2.06,
-     "quarter": "Jun 2026",
-     "symbol": "FCL"
-    }
-   ],
-   "holdings": [
-    {
-     "companyName": "Shaily Engineering Plastics Limited",
-     "delta": {
-      "change": "unchanged",
-      "delta_pct": 0.0,
-      "previous_quarter_holding": 3.22
-     },
-     "filed_names": [
-      "ASHISH KACHOLIA"
-     ],
-     "holding_pct": 3.22,
-     "holding_value_cr": 572.11,
-     "in_universe": false,
-     "quarter": "Sep 2026",
-     "role": "public",
-     "sector": "Unclassified",
-     "shares_count": 1478980,
-     "symbol": "SHAILY"
-    },
-    {
-     "companyName": "Safari Industries (India) Limited",
-     "delta": {
-      "change": "decreased",
-      "delta_pct": -0.23,
-      "previous_quarter_holding": 1.84
-     },
-     "filed_names": [
-      "ASHISH KACHOLIA"
-     ],
-     "holding_pct": 1.61,
-     "holding_value_cr": 133.42,
-     "in_universe": false,
-     "quarter": "Sep 2026",
-     "role": "public",
-     "sector": "Unclassified",
-     "shares_count": 790000,
-     "symbol": "SAFARI"
-    }
-   ],
-   "id": "ashish-kacholia",
-   "name": "Ashish Kacholia",
-   "origin": "curated",
-   "top_sectors": [
-    "Unclassified"
-   ],
-   "type": "Individual HNI",
-   "value_cr": 705.53
-  },
-  {
-   "alias": null,
    "avatar_initials": "PW",
    "description": "Portfolio manager.",
    "exits": [],
@@ -2291,6 +2230,67 @@
    ],
    "type": "Institutional / PMS",
    "value_cr": 695.68
+  },
+  {
+   "alias": null,
+   "avatar_initials": "AK",
+   "description": "Individual investor.",
+   "exits": [
+    {
+     "companyName": "Fineotex Chemical Limited",
+     "previous_quarter_holding": 2.06,
+     "quarter": "Jun 2026",
+     "symbol": "FCL"
+    }
+   ],
+   "holdings": [
+    {
+     "companyName": "Shaily Engineering Plastics Limited",
+     "delta": {
+      "change": "unchanged",
+      "delta_pct": 0.0,
+      "previous_quarter_holding": 3.22
+     },
+     "filed_names": [
+      "ASHISH KACHOLIA"
+     ],
+     "holding_pct": 3.22,
+     "holding_value_cr": 560.5,
+     "in_universe": false,
+     "quarter": "Sep 2026",
+     "role": "public",
+     "sector": "Unclassified",
+     "shares_count": 1478980,
+     "symbol": "SHAILY"
+    },
+    {
+     "companyName": "Safari Industries (India) Limited",
+     "delta": {
+      "change": "decreased",
+      "delta_pct": -0.23,
+      "previous_quarter_holding": 1.84
+     },
+     "filed_names": [
+      "ASHISH KACHOLIA"
+     ],
+     "holding_pct": 1.61,
+     "holding_value_cr": 129.67,
+     "in_universe": false,
+     "quarter": "Sep 2026",
+     "role": "public",
+     "sector": "Unclassified",
+     "shares_count": 790000,
+     "symbol": "SAFARI"
+    }
+   ],
+   "id": "ashish-kacholia",
+   "name": "Ashish Kacholia",
+   "origin": "curated",
+   "top_sectors": [
+    "Unclassified"
+   ],
+   "type": "Individual HNI",
+   "value_cr": 690.17
   },
   {
    "alias": null,
@@ -2329,7 +2329,7 @@
       "VIJAY KEDIA"
      ],
      "holding_pct": 20.91,
-     "holding_value_cr": 221.26,
+     "holding_value_cr": 217.29,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2367,7 +2367,7 @@
       "VIJAY KEDIA"
      ],
      "holding_pct": 2.04,
-     "holding_value_cr": 52.09,
+     "holding_value_cr": 50.89,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2384,7 +2384,7 @@
     "Industrials"
    ],
    "type": "Individual HNI",
-   "value_cr": 673.23
+   "value_cr": 668.06
   },
   {
    "alias": null,
@@ -2403,7 +2403,7 @@
       "BHAVOOK TRIPATHI"
      ],
      "holding_pct": 20.47,
-     "holding_value_cr": 614.12,
+     "holding_value_cr": 612.15,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2419,7 +2419,7 @@
     "Unclassified"
    ],
    "type": "Individual HNI",
-   "value_cr": 614.12
+   "value_cr": 612.15
   },
   {
    "alias": "Old Bridge Capital",
@@ -2568,7 +2568,7 @@
       "Anil Kumar Goel"
      ],
      "holding_pct": 3.67,
-     "holding_value_cr": 49.5,
+     "holding_value_cr": 47.47,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2587,7 +2587,7 @@
       "ANIL KUMAR GOEL"
      ],
      "holding_pct": 1.07,
-     "holding_value_cr": 27.9,
+     "holding_value_cr": 28.08,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2603,7 +2603,7 @@
     "Unclassified"
    ],
    "type": "Individual HNI",
-   "value_cr": 77.4
+   "value_cr": 75.55
   },
   {
    "alias": null,
@@ -2622,7 +2622,7 @@
       "RAMESH DAMANI"
      ],
      "holding_pct": 1.22,
-     "holding_value_cr": 31.81,
+     "holding_value_cr": 32.01,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2638,7 +2638,7 @@
     "Unclassified"
    ],
    "type": "Individual HNI",
-   "value_cr": 31.81
+   "value_cr": 32.01
   },
   {
    "alias": "Equity Intelligence India",
@@ -2657,7 +2657,7 @@
       "EQUITY INTELLIGENCE INDIA PRIVATE LIMITED"
      ],
      "holding_pct": 3.82,
-     "holding_value_cr": 18.14,
+     "holding_value_cr": 17.68,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2673,7 +2673,7 @@
     "Unclassified"
    ],
    "type": "Institutional / PMS",
-   "value_cr": 18.14
+   "value_cr": 17.68
   },
   {
    "alias": null,
@@ -2785,7 +2785,7 @@
       "GOVINDLAL M PARIKH"
      ],
      "holding_pct": 1.56,
-     "holding_value_cr": 28.22,
+     "holding_value_cr": 28.07,
      "in_universe": false,
      "quarter": "Sep 2026",
      "role": "public",
@@ -2801,7 +2801,7 @@
     "Basic Materials"
    ],
    "type": "Individual HNI",
-   "value_cr": 568.22
+   "value_cr": 568.07
   },
   {
    "alias": null,
@@ -2915,6 +2915,6 @@
   }
  ],
  "latest_period": "Sep 2026",
- "price_date": "2026-12-24",
+ "price_date": "2026-12-28",
  "source": "NSE shareholding pattern filings (XBRL)"
 }
